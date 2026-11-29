@@ -1,5 +1,8 @@
 # 2026-11 Global Daily Index
 
+- [2026-11-29 F1–F7 Native / PARTIAL](2026-11-29.md)｜[pack](2026-11-29/)；2026-11-29T11:54:47+08:00｜11-28 #345 merged；W48 main 6/7, proposed 7/7; November OPEN; 11-16 original Native receipt gap retained. Day N proposal is not merged.
+
+
 - [2026-11-28 F1–F7 Native / PARTIAL](2026-11-28.md)｜[pack](2026-11-28/)；main 26 original Native，proposed 27；11-16 retrospective / original receipt gap；W48 5/7 main、6/7 proposed；November OPEN；以下为历史截点
 
 ## 2026-11-27 forward reconciliation / current reading
