@@ -1,5 +1,9 @@
 # 2026 Monthly Canonical Index
 
+## 2026-11-29｜Current coverage
+November OPEN; 27 original Native main, 28 proposed; Nov16 receipt gap preserved; Nov30 NOT_DUE. [November](2026-11.md).
+
+
 ## 2026-11-27 forward reconciliation / current reading
 
 2026-11-27 post-merge projection: Native [PR #341](https://github.com/lostlight530/agentic-frontier-observatory/pull/341) actually merged at `25a02637b646cb3ee75695c073abccdb71090635`; current inspected main `a7796901cabe0cf4df3c0abfcfe149e72d9ef118`. W48 = 5/7 original Native, 28–29 NOT_DUE; November = 26/27 original Native, 28–30 NOT_DUE, OPEN. November 16 remains retrospective with zero original Native credit. Earlier proposed/NOT_MERGED wording below is retained solely as a historical producer checkpoint.
