@@ -1,5 +1,13 @@
 # Presentation Layer / 展示层
 
+## Recorded-state parsing / 记录状态解析
+
+Daily discovery accepts canonical local dated Markdown links in both tables and bullet checkpoints; directory links, external URLs and prose dates do not count. Monthly checkpoint headings and both heading/bullet hypothesis formats are supported. Link presence is discovery evidence, not original Native execution credit.
+
+Weekly state is read from explicit recorded headings or state fields, including `Weekly FINAL` and `W48 FINAL`; the reader does not infer closure from today's date. The first explicit current state takes precedence over retained later-in-file historical checkpoints. An unrecognized hypothesis state is `UNVERIFIED`, never an invented `OPEN` state. This parser does not close or rewrite any research record.
+
+页面只投影原文明确记录的状态，无法识别时保留未核实，不根据日历或缺省值替周报结算
+
 This directory is the **read-only web projection** for `agentic-frontier-observatory`.
 
 It does not create a second research database and does not own Daily, Weekly, Monthly, Source Registry, Watchlist, workstream, evidence, maturity, or correction state.
