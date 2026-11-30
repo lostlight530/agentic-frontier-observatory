@@ -1,5 +1,9 @@
 # 2026-11 Global Daily Index
 
+## 2026-11-30｜当前覆盖
+- [2026-11-30 F1–F7 Native / PARTIAL](2026-11-30.md)｜[pack](2026-11-30/)；main 28 original Native，proposal 29；11-16 原生回执缺口保留；W48 FINAL 7/7；W49 OPEN 0/7 main、1/7 proposed；November OPEN
+- 11-29 [#349](https://github.com/lostlight530/agentic-frontier-observatory/pull/349) 已合并；以下旧检查点保留历史语义
+
 - [2026-11-29 F1–F7 Native / PARTIAL](2026-11-29.md)｜[pack](2026-11-29/)；2026-11-29T11:54:47+08:00｜11-28 #345 merged；W48 main 6/7, proposed 7/7; November OPEN; 11-16 original Native receipt gap retained. Day N proposal is not merged.
 
 
