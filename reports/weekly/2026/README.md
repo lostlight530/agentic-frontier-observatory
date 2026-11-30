@@ -1,5 +1,8 @@
 # 2026 Weekly Canonical Index / 2026 周报规范索引
 
+## 2026-11-30｜当前覆盖
+[W48](2026-W48.md) FINAL 7/7，H1/H3 STRENGTHENED BUT OPEN，H2/H4 OPEN；[W49](2026-W49.md) OPEN，main 0/7，proposal 1/7；November OPEN；以下日期化检查点为历史
+
 ## 2026-11-29｜Current coverage
 2026-11-29T11:54:47+08:00｜11-28 #345 merged；W48 main 6/7, proposed 7/7; November OPEN; 11-16 original Native receipt gap retained. Day N proposal is not merged. [W48](2026-W48.md) OPEN / AS_OF; historical checkpoints below.
 
