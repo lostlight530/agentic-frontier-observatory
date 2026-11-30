@@ -137,11 +137,12 @@ function monthCandidates(count = 4) {
 
 function dailyIndexDates(markdown) {
   const dates = [];
-  for (const line of markdown.split(/\r?\n/)) {
-    const match = line.match(/^\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]+)\|/);
-    if (!match) continue;
+  // Canonical local Daily links may appear in tables or bullet checkpoints.
+  // A prose date, pack directory or external URL is not a Daily file.
+  for (const match of markdown.matchAll(/\[[^\]]*\]\((?:\.\/)?(\d{4}-\d{2}-\d{2})\.md(?:#[^)]*)?\)/g)) {
     const date = match[1];
-    if (match[2].includes(`](./${date}.md)`)) dates.push(date);
+    const parsed = new Date(`${date}T00:00:00Z`);
+    if (!Number.isNaN(parsed.valueOf()) && parsed.toISOString().slice(0, 10) === date) dates.push(date);
   }
   return [...new Set(dates)].sort();
 }
@@ -152,7 +153,7 @@ async function latestDailyContext(r, ref) {
     const indexPath = `reports/daily/${year}/${mm}/README.md`;
     try {
       const index = await fetchText(r, indexPath, ref);
-      // Only dated index rows linked to the matching Daily file count; prose dates are not Daily records.
+      // Only canonical local Daily links count; prose dates are not Daily records.
       const unique = dailyIndexDates(index);
       if (!unique.length) continue;
       const latest = unique.at(-1);
@@ -197,12 +198,23 @@ function parseMarkdownTable(markdown) {
 }
 
 function parseWeeklyState(markdown) {
-  const stateLine = markdown.split('\n').find(line => /State:|状态：|Weekly state/i.test(line));
-  if (!stateLine) return 'UNVERIFIED';
-  return plainMarkdown(stateLine.replace(/^#+\s*/, '').replace(/^State:\s*/i, '')).trim();
+  // Read explicit current headings before retained historical checkpoints.
+  // Only recorded states count; no state is inferred from the calendar.
+  for (const line of markdown.split(/\r?\n/)) {
+    const text = line.replace(/^#+\s*/, '').replace(/[*`]/g, '');
+    const match = text.match(/(?:Weekly(?:\s+state)?|W\d{2}|状态|State)\s*[:：/—–-]?\s*(WEEK_IN_PROGRESS|IN_PROGRESS|FINAL|OPEN|PARTIAL|PROVISIONAL|CLOSED)\b/i);
+    if (match) return match[1].toUpperCase();
+  }
+  return 'UNVERIFIED';
 }
 
 function parseMonthlyState(markdown) {
+  for (const line of markdown.split(/\r?\n/)) {
+    const text = line.replace(/[*`]/g, '');
+    if (!/Monthly|月度/i.test(text)) continue;
+    const recorded = text.match(/(?:\/|[:：])\s*(CLOSED_WITH_GAPS|CLOSED|FINAL|OPEN|PARTIAL|PROVISIONAL|MONTH_OPEN)\b/i);
+    if (recorded) return recorded[1].toUpperCase();
+  }
   const match = markdown.match(/\*\*Monthly state[^*]*\*\*\s*[:：]\s*\*\*([^*]+)\*\*/i) || markdown.match(/Monthly state[^\n]*[:：]\s*([A-Z_-]+)/i);
   return match ? plainMarkdown(match[1]) : 'UNVERIFIED';
 }
@@ -216,12 +228,18 @@ function parseHypotheses(markdown) {
   const lines = markdown.split('\n');
   const items = [];
   for (const line of lines) {
-    if (!/^###\s+H\d{2}-\d+/.test(line.trim())) continue;
-    const cleaned = plainMarkdown(line.replace(/^###\s+/, ''));
+    if (!/^(?:###\s+|-\s+)H\d{2}-\d+/.test(line.trim())) continue;
+    const cleaned = plainMarkdown(line.trim().replace(/^(?:###\s+|-\s+)/, ''));
     const id = (cleaned.match(/^H\d{2}-\d+/) || ['H?'])[0];
+    const leading = cleaned.slice(id.length).trim().match(/^(STRENGTHENED BUT OPEN|STRENGTHENED|REFUTED|DURABLE|CLOSED|OPEN)\b/i);
+    if (leading) {
+      const title = cleaned.slice(id.length).trim().slice(leading[0].length).replace(/^[\s/:：—–-]+/, '').trim();
+      items.push({id, title, status:leading[1].toUpperCase()});
+      continue;
+    }
     const parts = cleaned.split(/\s+[—–-]\s+/);
     const statusCandidate = parts.at(-1) || '';
-    const status = /OPEN|CLOSED|REFUTED|STRENGTHENED|DURABLE/i.test(statusCandidate) ? statusCandidate : 'OPEN';
+    const status = /\b(?:OPEN|CLOSED|REFUTED|STRENGTHENED|DURABLE)\b/i.test(statusCandidate) ? statusCandidate : 'UNVERIFIED';
     const title = parts.slice(1, status === statusCandidate ? -1 : undefined).join(' — ') || cleaned.replace(id, '').trim();
     items.push({id, title, status});
   }
