@@ -1,5 +1,11 @@
 # 2026-11 Global Daily Index
 
+## 2026-12-01｜November main readback
+- Nov30 原生交付已合并，November 29/30 original Native + 11-16 retrospective content (zero original credit)
+- [Month settlement](../../../monthly/2026/2026-11.md) CLOSED_WITH_GAPS for calendar/delivery only；[December index](../12/README.md)
+- 下方proposal与OPEN数字是各原作者截点，不再作为当前main状态
+
+
 ## 2026-11-30｜当前覆盖
 - [2026-11-30 F1–F7 Native / PARTIAL](2026-11-30.md)｜[pack](2026-11-30/)；main 28 original Native，proposal 29；11-16 原生回执缺口保留；W48 FINAL 7/7；W49 OPEN 0/7 main、1/7 proposed；November OPEN
 - 11-29 [#349](https://github.com/lostlight530/agentic-frontier-observatory/pull/349) 已合并；以下旧检查点保留历史语义

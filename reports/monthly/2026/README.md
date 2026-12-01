@@ -1,5 +1,11 @@
 # 2026 Monthly Canonical Index
 
+## 2026-12-01｜当前月度路由
+- [November](2026-11.md): CLOSED_WITH_GAPS, 29 original dates + one retrospective content date；source/semantic quality limits remain
+- [December](2026-12.md): OPEN through Dec01 candidate；W49 crosses Nov30..Dec06 and remains OPEN
+- 上述closure不是研究有效性、外部运行、独立复现或自动化成功证明，以下旧截点保留
+
+
 ## 2026-11-30｜当前覆盖
 October CLOSED_WITH_GAPS 30/31；November OPEN，28 original Native main，29 proposed；11-16 原生回执缺口保留；W48 FINAL 7/7，W49 OPEN；以下旧检查点为历史
 

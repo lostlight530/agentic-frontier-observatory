@@ -1,4 +1,10 @@
 > [!NOTE]
+
+## 2026-12-01｜Current version/status anchors
+- G-OPENAI-AGENTS-PYTHON-V0261｜G2｜published 2026-11-30T18:53:08Z｜https://github.com/openai/openai-agents-python/releases/tag/v0.26.1 ｜first-party release, not independent SDK execution or adoption
+- G-IETF-AGENTPROTO-UCREQ-00｜G1 WG metadata｜document 2026-11-20, page updated 11-29, observed 12-01｜https://datatracker.ietf.org/doc/draft-ietf-agentproto-usecases-requirements/ ｜Active Internet-Draft / WG Document / Intended Informational；replaces individual draft-07, not RFC
+- Current route correction: older active draft-07 references below are historical observations, not the current canonical route；precise replacement transition time UNKNOWN
+
 > **Current architecture interpretation — 2026-09-18**
 > - **Subject class:** `SOURCE REGISTRY`
 > - **Role:** Current admitted source-identity registry and bounded current-state notes for recurring observatory evidence surfaces
