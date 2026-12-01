@@ -1,5 +1,11 @@
 # Active Watchlist / 活跃观察清单
 
+## 2026-12-01｜Current bounded follow-up
+- G-W07/G-W14/G-W50/G-W73 remain OPEN at their existing question scope；SDK v0.26.1 release and IETF successor metadata do not close conformance, authority/revocation or effect-recovery questions
+- Recheck exact accepted/released code against independent runtime receipts; archive old draft identity but follow WG successor for current document status
+- Same-source repeats are coverage, not independent strengthening；no duplicate watch identity created
+
+
 - 2026-11-25 10:20:00 Asia/Shanghai current successor: IETF Agentic AI Use Cases and Requirements draft-07 (published 11-02, first observed 11-25) explicitly specifies credential validity, revoked-credential signaling, delegation-chain revocation, dialog resume validation and fail-closed behavior; it remains an Informational Active Internet-Draft, not an IETF standard. OpenAI Agents SDK v1.0.0-alpha.2 documents cross-worker resumable session/pending-approval restore, but partial external effects require reconciliation and the 250ms cancellation cleanup window does not guarantee long-tool termination; ADK Python v2.15.1 fixes a RemoteA2aAgent streamed-output persistence edge. W48-H1 and H3 are STRENGTHENED BUT OPEN; H2/H4 remain OPEN; G-W07/G-W50 remain open for actual traces, G-W14 still needs implementation/incident evidence
 
 
