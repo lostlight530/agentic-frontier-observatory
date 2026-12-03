@@ -311,3 +311,17 @@ No runtime, Actions, scheduler, dependency, permission, frontend, formal scienti
 Rollback: normal revert of this new review, preserving original Native/Independent history.
 After merge, verify final original head/additions/merge and retained blob on current main.
 Next daily cycle starts with fresh remote facts rather than yesterday's local working-tree assumptions.
+
+## Three-day reconciliation — corrected on 2026-12-03
+
+This is a later documentary alignment, not another Native execution, original A1/A2 delivery or periodic settlement. Original final-merged PR additions are counted separately; no correction lines backfill an earlier numerical gate.
+
+| Logical date | Original Independent A1 / final additions | Original Independent A2 / final additions | Legal review windows |
+| --- | --- | --- | --- |
+| Dec01 | [#362](https://github.com/lostlight530/agentic-frontier-observatory/pull/362) / 515 | [#363](https://github.com/lostlight530/agentic-frontier-observatory/pull/363) / 177 | A1: empty December window, authorized Nov30 exception kept separate; A2: Dec01 |
+| Dec02 | [#365](https://github.com/lostlight530/agentic-frontier-observatory/pull/365) / 182 | [#366](https://github.com/lostlight530/agentic-frontier-observatory/pull/366) / 246 | A1: Dec01; A2: Dec01–02 AS_OF |
+| Dec03 | [#368](https://github.com/lostlight530/agentic-frontier-observatory/pull/368) / 243 | [#369](https://github.com/lostlight530/agentic-frontier-observatory/pull/369) / 313 | A1: Dec01–02; A2: Dec01–03 AS_OF |
+
+Dec01/02 SDK release observations and Dec03 merged patch/control-object comparisons are different source cuts. Seven facet files per date remain one integrated Daily, not seven producers; W49 includes retained Nov30 context while December only covers Dec01–03 AS_OF, not a closed month.
+
+A merged original PR is delivery evidence only. Historical candidate wording, source dates, failed attempts, unknowns and same-producer limitations remain time-scoped; Dec04 onward and closed-week/month acceptance are not supplied by this correction.
