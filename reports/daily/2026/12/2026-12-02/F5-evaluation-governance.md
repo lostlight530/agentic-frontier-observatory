@@ -15,5 +15,7 @@
 - [S4](https://www.nccoe.nist.gov/projects/software-and-si-agent-identity-and-authorization)
 - [S2](https://github.com/openai/openai-agents-python/pull/6293)
 
+Later source retrieval: 2026-12-04 Asia/Shanghai, separate from original observation and publisher date. The UK AISI [monitorability primer](https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems) is listed Dec02. Its distinctions between action/output/infrastructure monitoring and layered review vulnerabilities are research/governance evidence. It does not establish this repository's monitor effectiveness, a local incident or an independently measured causal trend.
+
 ## Current and historical identity
 Observation date is not publication/effective/transition date. Yesterday's accepted Daily remains predecessor, not rewritten by this candidate.
