@@ -20,6 +20,8 @@ Classification: PARTIAL / NO_NEW_MODEL_MEASUREMENT
 Source IDs: S1 in [integrated primary-source list](../2026-12-01.md#8primary-sources--一手来源)
 This workstream inherits the named source lineage; it does not add an independent source by being a separate file
 
+Later source retrieval: 2026-12-04 Asia/Shanghai, separate from original observation and publisher date. Ai2's [DR Tulu 2 announcement](https://allenai.org/blog/dr-tulu2) is dated Dec01. It describes RL on a Qwen3.5-4B base using simulated search environments and reports an average 49.3 versus 30.8 across its ten benchmarks. This is a publisher result, not independent model execution, benchmark replication or scientific truth. Original cut did not search the complete model population.
+
 ## Judgment and Next Trigger / 判断与下一触发
 要求对象层级与模型/SDK版本分开
 
