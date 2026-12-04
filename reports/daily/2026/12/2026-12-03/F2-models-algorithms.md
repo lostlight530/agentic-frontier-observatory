@@ -9,12 +9,12 @@
 - delivery: candidate at authoring; final PR/merge readback separate
 
 ## Finding
-Classification: UNKNOWN_RETAINED
+Classification: PARTIAL_SOURCE_COVERAGE / MODEL_POPULATION_NOT_SEARCHED at original cut
 The inspected objects are SDK/parser/project patches, not base-model weights or measured model capability.
 
 ## Evidence and counterevidence
 Source identities: S1/S4/S5, listed in [integrated Daily](../2026-12-03.md).
-No benchmark, training-data or new-model population inspected.
+No benchmark, training-data or new-model population inspected. This records a collection gap, not unavailable information or a verified absence of model developments.
 Source existence/merged code != execution != semantic validation.
 Upstream tests and author reports retain upstream attribution.
 Same-source pages and this facet do not add independent corroboration.
