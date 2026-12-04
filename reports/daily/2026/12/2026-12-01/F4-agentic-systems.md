@@ -20,6 +20,8 @@ v0.26.1 说明列入 PR6258 占位 response ID/续接修复、PR6259 SQLite 内�
 Source IDs: S1 in [integrated primary-source list](../2026-12-01.md#8primary-sources--一手来源)
 This workstream inherits the named source lineage; it does not add an independent source by being a separate file
 
+Later source retrieval: 2026-12-04 Asia/Shanghai, separate from original observation and publisher date. Ai2's [DR Tulu 2 / DR-Anything announcement](https://allenai.org/blog/dr-tulu2) links training infrastructure, code, weights and data; source availability and a learned search policy do not establish actual authorization or durable-effect recovery. No external run or source-independent scientific replication.
+
 ## Judgment and Next Trigger / 判断与下一触发
 为 source→release→runtime→effect 四层分别寻找版本匹配证据
 
