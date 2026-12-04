@@ -19,6 +19,8 @@ Source existence/merged code != execution != semantic validation.
 Upstream tests and author reports retain upstream attribution.
 Same-source pages and this facet do not add independent corroboration.
 
+Later source retrieval: 2026-12-04 Asia/Shanghai, separate from original observation and publisher date. Anthropic's [Claude Science announcement](https://www.anthropic.com/news/claude-science-ai-workbench), originally dated Jun30, explicitly records a Dec03 edit to availability inside Claude. Its configured compute, auditable artifacts and reviewer-agent descriptions are publisher statements. No access entitlement, local execution, independently reproducible result or authority enforcement was verified.
+
 ## Continuity and next trigger
 December1..2 original cuts and failures remain intact.
 Seek object/version-matched primary evidence before promoting the unknown dimension.
