@@ -2,7 +2,7 @@
 
 - Native identity: global-native-daily-20261204 / facet F7.
 - Producer: Codex; Asia/Shanghai; bounded AS_OF source cut after 2026-12-04T04:12:59Z.
-- State: UNCHANGED_BOUNDARY.
+- Original early-cut state: UNCHANGED_BOUNDARY.
 - This facet is coverage within one integrated Daily, not a separate producer.
 
 ## Observation
@@ -23,3 +23,10 @@ Missing source coverage remains UNKNOWN rather than a positive no-change asserti
 UNCHANGED_BOUNDARY: New documentation sharpens principal/effect separation while existing W49 authority and recovery questions remain OPEN.
 Existing W49/December hypotheses remain OPEN. Source existence does not prove adoption, compliance, scientific validity or independent replication.
 [Integrated Daily](../2026-12-04.md); [facet index](README.md).
+
+## Later Dec04 correction
+
+- Observation cutoff: 2026-12-04T08:09:48Z; current disposition: CORRECTED_SOURCE_COVERAGE.
+- [Pinned model/source evidence](SOURCE_SUPPLEMENT.md) supplements the original collection, not an external benchmark execution.
+- Original early-cut text above remains historical; current source facts are not UNKNOWN solely because earlier collection omitted them.
+- No extra Daily, producer, replication or weekly closure credit.

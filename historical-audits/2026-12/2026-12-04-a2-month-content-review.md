@@ -331,3 +331,12 @@ Only this new A2 record. No runtime, formal data, archive, dependencies, Actions
 Rollback is an ordinary scoped revert; no history rewrite.
 After validation and explicit authorization, merge this exact head and fresh-read its full retained body from main.
 Next daily cycle reopens eligibility and fresh remote facts rather than reusing this as perpetual health evidence.
+
+## Later same-day correction / 后续同日纠正
+
+- Later collection cutoff: 2026-12-04T08:09:48Z; original A1/A2 cutoffs, merge identities and original additions remain unchanged.
+- The original per-file blob inventory above is an author-time inventory, not the final current bytes after this correction.
+- Corrected owner: [Dec04 integrated Daily](../../reports/daily/2026/12/2026-12-04.md), [facet index](../../reports/daily/2026/12/2026-12-04/README.md), [source supplement](../../reports/daily/2026/12/2026-12-04/SOURCE_SUPPLEMENT.md), and [current month navigation](../../reports/daily/2026/12/README.md).
+- F2/F3/F6/F7 receive later pinned model/source evidence; missing collection is separated from unavailable validation.
+- Main delivery was accepted; research scope remains bounded, with no external model/benchmark/deployment execution.
+- This correction is not another Independent A1/A2, does not backfill original >=100 additions, and does not multiply Daily producers or close W49/December.
