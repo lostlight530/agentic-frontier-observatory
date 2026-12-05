@@ -24,3 +24,12 @@
 - [Dec04 integrated Daily](2026-12-04.md) · [facet index](2026-12-04/README.md) · [same-day source correction](2026-12-04/SOURCE_SUPPLEMENT.md)
 - Original Dec04 [#372](https://github.com/lostlight530/agentic-frontier-observatory/pull/372) accepted; later source correction is the same Daily, not a fifth integrated date or another producer.
 - Four December Daily dates retained. Earlier candidate / NOT_DUE wording describes historical cuts, not current delivery. Dec05–31 NOT_DUE; W49 and December OPEN.
+
+
+## Current continuation — 2026-12-05 AS_OF
+
+- [Dec05 integrated Daily](2026-12-05.md), 7 facets as one Daily, plus owning facet index.
+- Prior Dec01–04 retained from exact preflight main d0418d40afa2e67db4fc92576e949643a2dcd8f5; this delivery adds fifth December date upon acceptance.
+- Calendar coverage upon acceptance: December5/31; W49 Nov30–Dec05 =6/7; Dec06 NOT_DUE. Week and month OPEN, not FINAL.
+- 恢复调用上下文与逐项重放策略有新实现来源；模型对象状态复核不构成独立执行.
+- Existing hypotheses remain OPEN; no new durable H, experiment or Special credit from this navigation update.
