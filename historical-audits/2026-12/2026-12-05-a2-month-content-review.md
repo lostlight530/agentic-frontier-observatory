@@ -457,7 +457,7 @@ Every unchanged path/blob inherits a source body already read; all changed/new o
 - Current blob: 30746e1c2ee17ebc8c3d57bfbf4173603a901bf4; initial A1-cut blob: 56ec691d92522daecad524bc63ae7759b40765a1.
 - Relation: DATED_CURRENT_CORRECTION_OR_NAVIGATION.
 - Owning title: # 2026-12 Global Daily Index.
-- Selected statement at its own cutoff: - [2026-12-01 F1–F7 Native / PARTIAL](2026-12-01.md) · [pack](2026-12-01/) · [W49 OPEN](../../../weekly/2026/2026-W49.md)
+- Selected statement at its own cutoff: - [2026-12-01 F1–F7 Native / PARTIAL](https://github.com/lostlight530/agentic-frontier-observatory/blob/575bb3076009b2f679a1b153bdf0649551714565/reports/daily/2026/12/2026-12-01.md) · [pack](https://github.com/lostlight530/agentic-frontier-observatory/tree/575bb3076009b2f679a1b153bdf0649551714565/reports/daily/2026/12/2026-12-01) · [W49 OPEN](https://github.com/lostlight530/agentic-frontier-observatory/blob/575bb3076009b2f679a1b153bdf0649551714565/reports/weekly/2026/2026-W49.md)
 - Credit boundary: facets, source supplements, indices and corrections are not separate integrated producers or empirical replications.
 
 ### reports/monthly/2026/2026-12.md
@@ -506,3 +506,7 @@ Every unchanged path/blob inherits a source body already read; all changed/new o
 - Exact PR final heads, original additions, merge commits and current blob custody are separate facts.
 - A2 final acceptance and retention require fresh read after its last write.
 - Risk: bounded documentary interpretation; normally revert this exact focused change if needed.
+
+## Same-day excerpt navigation correction
+
+Relative links inside selected source statements above are now pinned to the original owning source main and path. Moving an excerpt into the audit directory does not move its targets. No source observation, A1/A2 execution identity, numeric gate, acceptance date or scientific judgment is changed; this is zero additional research credit.
