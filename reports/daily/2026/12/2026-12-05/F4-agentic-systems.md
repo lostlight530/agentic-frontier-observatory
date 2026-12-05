@@ -27,3 +27,19 @@ Existing W49 hypotheses remain OPEN; no new durable hypothesis allocated just fo
 ## Handoff / 下一步
 Retest requires fixed implementation/version, applicable authority, actual negative controls and an effect receipt appropriate to the claim.
 [Integrated Daily](../2026-12-05.md) · [facet index](README.md).
+
+## Same-day cloud continuation / 五日机制关系
+
+ChatGPT cloud reviewer, 2026-12-05. This extends the existing F4 proposition, not the original observation cut or a new facet producer.
+
+| Owning date | Observed source-level transition | Separate proof obligation |
+| --- | --- | --- |
+| [Dec01](../2026-12-01.md) | OpenAI SDK v0.26.1 release acceptance for continuation and transaction-copy fixes | usable continuation, committed copy, caller outcome |
+| [Dec02](../2026-12-02.md) | v0.26.2 exact tool decision versus default-policy representation | restore exact decisions under later defaults |
+| [Dec03](../2026-12-03.md) | selected sandbox/index/terminal-status changes; domestic task-dependency source comparison | resource incarnation, pre-allocation bound, terminal predecessor evidence |
+| [Dec04](../2026-12-04.md) | principal and retry-effect documentation | authenticated scope, authority and effect identity |
+| Dec05 | ADK restore/copy and OpenAI response diagnostic changes | invocation membership, explicit item-policy provenance, external effect outcome |
+
+These are distinct source propositions, not five executions of a common runtime. The permissive missing-invocation check in the ADK duplicate-input guard and the invocation filter in anchor selection are separate conditions. A duplicate skip is not an authentication or causal-provenance receipt. A copied wrapper preserving its public policy can still change a child's replay eligibility.
+
+Candidate retest: use fixed versions, actual state/recovery records and receiver-side effect receipts; vary missing versus mismatched invocation, exact versus descendant anchor, explicit versus implicit item policy and lost response after commitment. Record each outcome independently. External execution NOT_EXECUTED; no host or ecosystem adoption claim.

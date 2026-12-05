@@ -27,3 +27,15 @@ Existing W49 hypotheses remain OPEN; no new durable hypothesis allocated just fo
 ## Handoff / 下一步
 Retest requires fixed implementation/version, applicable authority, actual negative controls and an effect receipt appropriate to the claim.
 [Integrated Daily](../2026-12-05.md) · [facet index](README.md).
+
+## Same-day cloud continuation / 来源序列与去重
+
+Read the five integrated owners and the Dec03/04 corrections #370, #374 and #375. Preserve each source's publication, original observation and later retrieval dates. The Dec04 later retrieval adds named objects to earlier dated reports; it does not turn them into Dec04 releases or make their original collection exhaustive.
+
+- [Dec01](../2026-12-01.md): released SDK fixes and an IETF WG successor are distinct software/protocol objects; later retrieval adds Ai2 DR Tulu 2 publisher results, not a local research-agent benchmark.
+- [Dec02](../2026-12-02.md): SDK decision/default changes, Ai2 MolmoWeb 2 and Google Gemini 4 Live are separate propositions; the later-retrieved UK AISI monitorability primer is governance evidence with publication date not confirmed.
+- [Dec03](../2026-12-03.md): selected implementation deltas and later Claude Science access-state update (Dec03 edit, original Jun30 announcement) do not establish installation, access entitlement or operational durability.
+- [Dec04](../2026-12-04.md): project model status and attributed systems claims must be kept separate from SDK documentation evidence. [Dec04 supplement](../2026-12-04/SOURCE_SUPPLEMENT.md) pins MiniMax 8ec83a2; Dec05 pins d9eb072 with the same weights-to-be-released boundary. Two snapshots of one project do not corroborate its performance.
+- Dec05: source-level recovery/policy/diagnostic refinements do not change the independent execution evidence state.
+
+Compare propositions by evidence class (normative document, release metadata, source diff, author-reported benchmark, actual independently observed execution), not document count or aggregate heterogeneous benchmark scores. Remaining unsurveyed populations are NOT_SEARCHED / PARTIAL_SOURCE_COVERAGE. No new W49 hypothesis, closure, weekly update, additional Daily or source identity credit.
