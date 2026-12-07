@@ -198,9 +198,13 @@ function parseMarkdownTable(markdown) {
 }
 
 function parseWeeklyState(markdown) {
-  // Read explicit current headings before retained historical checkpoints.
-  // Only recorded states count; no state is inferred from the calendar.
-  for (const line of markdown.split(/\r?\n/)) {
+  const lines = markdown.split(/\r?\n/);
+  const title = lines.find(line => /^#\s+\d{4}-W\d{2}\b/i.test(line)) || '';
+  // A settled week can still have OPEN research hypotheses.
+  if (/^#\s+\d{4}-W\d{2}(?:\s+\w+)?\s+[—–-]\s+Final settlement\b/i.test(title)) return 'FINAL';
+  const explicitTitle = title.match(/\/\s*(WEEK_IN_PROGRESS|IN_PROGRESS|FINAL|OPEN|PARTIAL|PROVISIONAL|CLOSED)\s*$/i);
+  if (explicitTitle) return explicitTitle[1].toUpperCase();
+  for (const line of lines) {
     const text = line.replace(/^#+\s*/, '').replace(/[*`]/g, '');
     const match = text.match(/(?:Weekly(?:\s+state)?|W\d{2}|状态|State)\s*[:：/—–-]?\s*(WEEK_IN_PROGRESS|IN_PROGRESS|FINAL|OPEN|PARTIAL|PROVISIONAL|CLOSED)\b/i);
     if (match) return match[1].toUpperCase();
@@ -211,6 +215,8 @@ function parseWeeklyState(markdown) {
 function parseMonthlyState(markdown) {
   for (const line of markdown.split(/\r?\n/)) {
     const text = line.replace(/[*`]/g, '');
+    const canonicalHeading = text.match(/^##\s+(?:Coverage and Closure State|\d{4}-\d{2}-\d{2}｜[A-Za-z]+ calendar\/delivery settlement)\s*\/\s*(CLOSED_WITH_GAPS|CLOSED|FINAL|OPEN|PARTIAL|PROVISIONAL|MONTH_OPEN)\s*$/i);
+    if (canonicalHeading) return canonicalHeading[1].toUpperCase();
     if (!/Monthly|月度/i.test(text)) continue;
     const recorded = text.match(/(?:\/|[:：])\s*(CLOSED_WITH_GAPS|CLOSED|FINAL|OPEN|PARTIAL|PROVISIONAL|MONTH_OPEN)\b/i);
     if (recorded) return recorded[1].toUpperCase();
@@ -225,25 +231,43 @@ function parseRegistryCutoff(markdown) {
 }
 
 function parseHypotheses(markdown) {
-  const lines = markdown.split('\n');
-  const items = [];
+  const lines = markdown.split(/\r?\n/);
+  const known = /^(STRENGTHENED BUT OPEN|STRENGTHENED|REFUTED|DURABLE|CLOSED|OPEN)$/i;
+  const canonical = new Map();
+  let table = null;
   for (const line of lines) {
-    if (!/^(?:###\s+|-\s+)H\d{2}-\d+/.test(line.trim())) continue;
-    const cleaned = plainMarkdown(line.trim().replace(/^(?:###\s+|-\s+)/, ''));
-    const id = (cleaned.match(/^H\d{2}-\d+/) || ['H?'])[0];
-    const leading = cleaned.slice(id.length).trim().match(/^(STRENGTHENED BUT OPEN|STRENGTHENED|REFUTED|DURABLE|CLOSED|OPEN)\b/i);
-    if (leading) {
-      const title = cleaned.slice(id.length).trim().slice(leading[0].length).replace(/^[\s/:：—–-]+/, '').trim();
-      items.push({id, title, status:leading[1].toUpperCase()});
+    if (!/^\s*\|.*\|\s*$/.test(line)) {
+      table = null;
       continue;
     }
-    const parts = cleaned.split(/\s+[—–-]\s+/);
-    const statusCandidate = parts.at(-1) || '';
-    const status = /\b(?:OPEN|CLOSED|REFUTED|STRENGTHENED|DURABLE)\b/i.test(statusCandidate) ? statusCandidate : 'UNVERIFIED';
-    const title = parts.slice(1, status === statusCandidate ? -1 : undefined).join(' — ') || cleaned.replace(id, '').trim();
-    items.push({id, title, status});
+    const cells = line.trim().slice(1, -1).split('|').map(x => plainMarkdown(x.trim()));
+    if (/^(Hypothesis|W\d{2} identity)$/i.test(cells[0])) {
+      const state = cells.findIndex(cell => /^(Final disposition|Status)$/i.test(cell));
+      const title = cells.findIndex(cell => /^(Evidence\/gap carried|Inherited question)$/i.test(cell));
+      table = state > 0 ? {state, title} : null;
+      continue;
+    }
+    if (!table || !/^H\d{2}-\d+$/.test(cells[0]) || !cells[table.state]) continue;
+    const id = cells[0];
+    const rawStatus = cells[table.state];
+    canonical.set(id, {id, title:cells[table.title] || '', status:known.test(rawStatus) ? rawStatus.toUpperCase() : 'UNVERIFIED'});
   }
-  return items;
+  if (canonical.size) return [...canonical.values()];
+
+  const legacy = new Map();
+  for (const line of lines) {
+    const entry = line.trim().match(/^(###\s+|-\s+)(H\d{2}-\d+)(?=$|\s)(.*)/);
+    if (!entry) continue;
+    const [, tag, id, body] = entry;
+    const text = plainMarkdown(body);
+    const prefix = text.match(/^(STRENGTHENED BUT OPEN|STRENGTHENED|REFUTED|DURABLE|CLOSED|OPEN)\s*[:：/—–-]\s*/i);
+    const tail = text.match(/\s+[—–-]\s+(STRENGTHENED BUT OPEN|STRENGTHENED|REFUTED|DURABLE|CLOSED|OPEN)$/i);
+    if (tag.startsWith('-') && !prefix && !tail) continue; // Don't turn summary prose into hypotheses.
+    const status = (prefix?.[1] || tail?.[1] || 'UNVERIFIED').toUpperCase();
+    const title = (prefix ? text.slice(prefix[0].length) : tail ? text.slice(0, tail.index) : text).replace(/^[\s/:：—–-]+/, '');
+    if (!legacy.has(id) || status !== 'UNVERIFIED') legacy.set(id, {id, title, status});
+  }
+  return [...legacy.values()];
 }
 
 function statusClass(status = '') {
@@ -284,7 +308,7 @@ function renderTimeline(ctx) {
 }
 
 function renderHypotheses(hypotheses) {
-  el('hypothesis-list').innerHTML = hypotheses.length ? hypotheses.map(h => `<article class="hypothesis"><span class="status-chip ${statusClass(h.status)}">${escapeHtml(h.status)}</span><div><h3>${escapeHtml(h.id)} · ${escapeHtml(h.title)}</h3><p>Weekly hypothesis state projected from the canonical Weekly.</p></div></article>`).join('') : '<p class="empty-note">No hypothesis headings were parsed from the current Weekly.</p>';
+  el('hypothesis-list').innerHTML = hypotheses.length ? hypotheses.map(h => `<article class="hypothesis"><span class="status-chip ${statusClass(h.status)}">${escapeHtml(h.status)}</span><div><h3>${escapeHtml(h.id)} · ${escapeHtml(h.title)}</h3><p>Weekly hypothesis state projected from the canonical Weekly.</p></div></article>`).join('') : '<p class="empty-note">No explicit hypothesis records were parsed from the current Weekly.</p>';
 }
 
 async function renderWorkstreams(daily, revision) {
