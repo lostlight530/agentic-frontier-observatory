@@ -56,6 +56,10 @@ Every workstream is checked. A workstream may explicitly report `NO MATERIAL CHA
 7. no strong evidence → write unchanged / no material change
 8. never invent H-numbers or trends to make a daily look important
 
+**观察日不等于发布日**：每日记录可收录近期相关对象，不要求对象在当天首次发布。分开记来源发布／生效时点、本次观察时点和已有记录；首次取得一手证据或证据改变判断时说明增量。原样复核、同源转载及跨仓引用归为复核或对照，不重复计新增。无实质增量时照实记，不为填满分面制造变化
+
+**Observation date is not a publication-date filter:** Admit relevant recent objects with separately attributed publication/effective and observation times. Distinguish first-seen primary evidence and revised judgments from unchanged rechecks, same-lineage republication and shared cross-repository comparators. Record no material change when warranted rather than forcing a new signal in each facet
+
 ## Required daily pack / 每日交付
 
 ```text

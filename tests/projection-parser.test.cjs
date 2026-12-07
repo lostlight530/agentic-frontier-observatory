@@ -35,12 +35,27 @@ test('canonical bullet index discovers November 30 without counting prose or ext
   assert.equal(context.dailyIndexDates(text).at(-1), '2026-11-30');
   assert.equal(context.dailyIndexDates('2026-12-01 [external](https://example.org/2026-12-01.md) [bad](2026-02-30.md)').length, 0);
 });
-test('current monthly checkpoint and W49 bullet hypotheses are projected', () => {
-  const month = fs.readFileSync(path.join(root, 'reports/monthly/2026/2026-11.md'), 'utf8');
-  assert.equal(context.parseMonthlyState(month), 'OPEN');
-  const week = fs.readFileSync(path.join(root, 'reports/weekly/2026/2026-W49.md'), 'utf8');
-  assert.equal(context.parseWeeklyState(week), 'OPEN');
-  const hypotheses = context.parseHypotheses(week);
-  assert.equal(hypotheses.length, 4);
-  assert.equal(hypotheses[0].status, 'OPEN');
+test('canonical weekly settlement stays separate from hypothesis dispositions', () => {
+  for (const [week, status] of [[49, 'FINAL'], [50, 'OPEN']]) {
+    const text = fs.readFileSync(path.join(root, 'reports/weekly/2026/2026-W' + week + '.md'), 'utf8');
+    assert.equal(context.parseWeeklyState(text), status);
+    const hypotheses = context.parseHypotheses(text);
+    assert.equal(hypotheses.length, 4);
+    assert.equal(hypotheses.map(item => item.id).join(','), [1, 2, 3, 4].map(n => 'H' + week + '-' + n).join(','));
+    assert.ok(hypotheses.every(item => item.status === 'OPEN'));
+  }
+});
+test('December monthly is OPEN and historical November checkpoint does not mask settlement', () => {
+  for (const [month, status] of [['11', 'CLOSED_WITH_GAPS'], ['12', 'OPEN']]) {
+    const text = fs.readFileSync(path.join(root, 'reports/monthly/2026/2026-' + month + '.md'), 'utf8');
+    assert.equal(context.parseMonthlyState(text), status);
+  }
+  assert.equal(context.parseMonthlyState('## Monthly research\nDecember is an open question.'), 'UNVERIFIED');
+});
+test('hypothesis summaries do not create rows or promote unknown statuses', () => {
+  assert.equal(context.parseHypotheses('- H49-1..4 remain OPEN\n- H49-2 remains OPEN in this paragraph.').length, 0);
+  const text = '### H49-1 — Earlier fixture — REFUTED\n| Hypothesis | Final disposition | Evidence/gap carried |\n| --- | --- | --- |\n| H49-1 | pending | Named evidence gap |';
+  const [item] = context.parseHypotheses(text);
+  assert.equal(item.status, 'UNVERIFIED');
+  assert.equal(item.title, 'Named evidence gap');
 });
