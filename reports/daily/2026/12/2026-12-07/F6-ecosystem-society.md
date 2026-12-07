@@ -9,7 +9,7 @@
 Two publisher lineages (OpenAI implementation and Anthropic analysis) address different propositions. More sources do not establish adoption share, safety assurance or a universal ecosystem transition.
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

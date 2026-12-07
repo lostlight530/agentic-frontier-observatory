@@ -9,7 +9,7 @@
 A metric's domain and a record's identity must stay explicit; today's engineering and scaling sources are different evidence populations, not one capability score.
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

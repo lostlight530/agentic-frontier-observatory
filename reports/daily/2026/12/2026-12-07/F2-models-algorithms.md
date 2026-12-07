@@ -9,7 +9,7 @@
 Anthropic's Dec04 article distinguishes pretraining loss from post-training capability; it says the labs' loss scales use different codebases and cannot be directly compared. Read as a dated vendor analysis, not today's model release.
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

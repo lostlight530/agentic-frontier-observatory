@@ -9,7 +9,7 @@
 Exact-class batch admission and explicit MCP discovery refresh after reconnect are concrete source/documentation predicates. Custom equality can still execute or raise after tool effects; no SDK execution occurred here.
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

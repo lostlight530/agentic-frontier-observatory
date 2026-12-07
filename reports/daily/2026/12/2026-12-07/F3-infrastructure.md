@@ -9,7 +9,7 @@
 The reviewed session persistence patch uses restricted native record types and unique IDs to avoid repeated searches. Complexity intent is not a measured workload speedup; no chip, compute capacity or availability delta is established in this selected review.
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

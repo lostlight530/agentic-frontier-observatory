@@ -9,7 +9,7 @@
 Add domain-qualified projection, multiplicity and post-effect persistence to the retest checklist; retain W49 hypotheses OPEN. New source observations do not close identity/recovery or scientific-execution gaps.
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证

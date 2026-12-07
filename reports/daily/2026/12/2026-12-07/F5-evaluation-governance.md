@@ -9,7 +9,7 @@
 The scaling article identifies gaming and training-stage blind spots for a single loss metric. The SDK case separately shows why a saved session is not an effect receipt. Neither produces an independently verified safety result.
 
 ## Evidence custody / 证据身份
-[Exact sources and access boundary](../2026-12-07.md#10一手来源)
+[Exact sources and access boundary](../2026-12-07.md)
 No external project executed; source publication, observation, transition and effectiveness remain separate
 
 ## Continuity and falsifier / 承接与反证
