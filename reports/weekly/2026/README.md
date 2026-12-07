@@ -161,3 +161,7 @@ Current primary-month file count: September 10, October 10, November 10 = 30. 7 
 | 2026-11-23 | [OpenAI Agents SDK alpha.2：跨 Worker 审批与检查点迁移](./2026-11-23-special-agents-sdk-alpha2-checkpoint-approval.md) | 2026-W48 |
 | 2026-11-23 | [量子算法 Agent 团队：共享笔记与形式验证](./2026-11-23-special-quantum-agent-teams-formal-verification.md) | 2026-W48 |
 | 2026-11-25 | [Google ADK 2.15.1：工具校验、跨 Agent 流与发布证据](./2026-11-25-special-google-adk-2151-release-boundaries.md) | 2026-W48 |
+
+## Actual Dec07 weekly transition
+- [W49](2026-W49.md): bounded settlement completed with all four hypotheses OPEN and gaps explicit
+- [W50](2026-W50.md): Monday opening after actual accepted Dec07 Daily; later dates NOT_DUE
