@@ -73,3 +73,10 @@ Targeted document/source/link review and actual remote reads only
 Unavailable independent Human Review is not claimed
 D7 has no borrowed >=100 additions credit from A1/A2
 Documentary risk only; normal focused revert without deleting history
+
+## Later documentary reconciliation 2026-12-07
+
+- 追加记录时间：2026-12-07T05:00:00Z；复核使用已合并基线 `a0b0c4fdf20a93ac63818412d0eccdd3502f93a2`，不是原 D7 的实际观测时刻
+- 原 D7 只有上海逻辑日与 AS_OF 窗口，精确 `checked_at` 未记录。保留 `AS_OF_AUDIT_COMPLETED / OPEN_DAY_WINDOW`，不从合并时间反推，也不改原 13 行交付回执
+- 原 D7 截点之后，[当日 Independent A2 #391](https://github.com/lostlight530/agentic-frontier-observatory/pull/391) 已合并，基线留存[对应 A2 文档](2026-12-07-a2-month-content-review.md)。这是后续交付状态，不更正原截点的未执行记录，不给 D7 增添 A2 信用
+- 当前补全以[日报目录](../../reports/daily/2026/12/README.md#coverage-reconciliation-2026-12-07)和 [W50 证据交接](../../reports/weekly/2026/2026-W50.md#evidence-handoff-for-open-hypotheses)定位；原 W49 外部审计、A1/A2、数据账本不改。没有以此次文档复核补造过去运行、独立复验或全天结论

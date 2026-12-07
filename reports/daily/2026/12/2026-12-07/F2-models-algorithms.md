@@ -19,3 +19,10 @@ Missing stronger evidence is not measured zero or confirmed absence
 
 ## Handoff / 交接
 Retain applicable W49 questions for W50; no source independence from repeating this facet or translating it
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[Anthropic 图 1、图 2](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)、[OpenAI 原分析](https://openai.com/index/perplexity-and-intelligence/)
+- 判断与改判条件：Anthropic 图 1 使用不同语料与单位，只比较各自曲线的形态；图 2 的 AECI 也不是同条件横评，Claude 用内部最佳设置而 OpenAI 用公开设置。对照 OpenAI 原文可查测量口径，不能算第三方复验

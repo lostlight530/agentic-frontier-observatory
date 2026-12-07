@@ -39,3 +39,19 @@
 - [Dec07 integrated Daily](2026-12-07.md) · [facet index](2026-12-07/README.md) proposed in this original Daily PR
 - December 7/31 logical dates on acceptance; all 7 facets remain one producer per date
 - Earlier Dec05 and Dec06 NOT_DUE text is historical; December OPEN, no full-day/month-final certificate
+
+## Coverage reconciliation 2026-12-07
+
+在本轮固定的已合并基线 a0b0c4fdf20a93ac63818412d0eccdd3502f93a2，12/01–07 的 7 份综合日报与 49 个分面均已留存；[12/07 原始 Daily PR #388](https://github.com/lostlight530/agentic-frontier-observatory/pull/388) 已合并，「proposed」是原交付语境
+
+| 日期 | 综合日报与分面入口 | 复核处置 |
+| --- | --- | --- |
+| 2026-12-01 | [Daily](2026-12-01.md) · [分面](2026-12-01/README.md) | 发行与工作组草案的对象状态分开，保留已有来源锚点 |
+| 2026-12-02 | [Daily](2026-12-02.md) · [分面](2026-12-02/README.md) | 逐次授权与状态保留已按对象列源，后补来源不回填 |
+| 2026-12-03 | [Daily](2026-12-03.md) · [分面](2026-12-03/README.md) | 补成员限制、终态与项目对象的证据定位 |
+| 2026-12-04 | [Daily](2026-12-04.md) · [分面](2026-12-04/README.md) | 已有带原截点的补查及分面回链，不复制 |
+| 2026-12-05 | [Daily](2026-12-05.md) · [分面](2026-12-05/README.md) | 已有恢复、复制策略和错误边界对账，保留原证据 |
+| 2026-12-06 | [Daily](2026-12-06.md) · [分面](2026-12-06/README.md) | 补每分面的来源适用范围，避免把共用链接当 corroboration |
+| 2026-12-07 | [Daily](2026-12-07.md) · [分面](2026-12-07/README.md) | 补逐项改判条件，保留原 as-of 状态 |
+
+日期覆盖不是信源穷尽、实验次数或验证比例；每个日期仍只有一个综合日报
