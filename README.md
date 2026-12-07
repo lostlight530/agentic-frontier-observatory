@@ -1,5 +1,13 @@
 # Agentic Frontier Observatory
 
+## Current observation entry — 2026-12-07 AS_OF
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-07.md), one producer with F1–F7 coverage
+- [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 Monday opening](reports/weekly/2026/2026-W50.md)
+- [December rolling view](reports/monthly/2026/2026-12.md): seven observed dates, month OPEN
+- [Current external Weekly](governance/external-audit/weekly/2026-W50.md) is governance, not another research Weekly
+- Prior dated navigation/count paragraphs retain their original cut; no external execution or full-day-final inference
+
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22791334.svg)](https://doi.org/10.5281/zenodo.22791334)
 
 ### 全球人工智能与智能体前沿观察站

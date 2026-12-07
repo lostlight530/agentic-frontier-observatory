@@ -73,3 +73,8 @@ Twelve native F1–F7 Daily packs are present for 2026-10-01..11 and 2026-10-13.
 ## 2026-10-17 current-index checkpoint
 本轮拟交付 2026-10-17 native Daily 后，十月 1–11、13–17 共 16 个真实原生日期，10-12 缺口仍在，W42 H42-1~3 OPEN，October Monthly OPEN，18–31 NOT_DUE
 该检查点在 Draft PR 合并前仅属于提案分支，不冒充已合并 main
+
+## Current December entry — 2026-12-07 AS_OF
+- [December](2026-12.md): seven integrated dates on acceptance, month OPEN
+- W49 settled-with-open-gaps and W50 Monday opening are distinct periods
+- Old October/November checkpoints remain historical, not current December counts
