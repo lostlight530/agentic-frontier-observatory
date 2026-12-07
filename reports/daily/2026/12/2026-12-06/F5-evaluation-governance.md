@@ -28,3 +28,10 @@ Known source reuse does not add independent corroboration.
 Coverage is selected and bounded; unsearched populations remain UNKNOWN, not proven unchanged.
 Retest requires exact object/version and direct run/state/acceptance evidence for any proposed maturity promotion.
 This file is a facet of one integrated Daily, not another producer or execution window.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[SQLite 空值提交](https://github.com/openai/openai-agents-python/commit/f5b9a6e8a1efd5d8fe8f3407ac1bce84775ae158)
+- 判断与改判条件：应区分 null、false、0、空列表和空字符串；上游控制设计有定位价值，执行回执仍未知

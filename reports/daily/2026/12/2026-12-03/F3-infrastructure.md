@@ -24,3 +24,10 @@ December1..2 original cuts and failures remain intact.
 Seek object/version-matched primary evidence before promoting the unknown dimension.
 [W49](../../../../weekly/2026/2026-W49.md) remains OPEN; no duplicated weekly producer.
 No runtime, formal data, Actions, frontend, source registry or historical-body changes.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[ZIP 成员限制](https://github.com/openai/openai-agents-python/pull/6365)
+- 判断与改判条件：只有成员数受限；压缩后、解压后字节与峰值资源是不同量，须另有测量才能改判

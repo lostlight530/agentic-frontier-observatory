@@ -24,3 +24,10 @@ December1..2 original cuts and failures remain intact.
 Seek object/version-matched primary evidence before promoting the unknown dimension.
 [W49](../../../../weekly/2026/2026-W49.md) remains OPEN; no duplicated weekly producer.
 No runtime, formal data, Actions, frontend, source registry or historical-body changes.
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[Claude Science 后补来源](https://www.anthropic.com/news/claude-science-ai-workbench)、[Molmo 3 后补来源](https://allenai.org/blog/molmo3)
+- 判断与改判条件：后补的 Claude Science 可用性与 Molmo 3 项目公告是具名对象，不是原截点的模型能力横评；比较需同任务与同配置

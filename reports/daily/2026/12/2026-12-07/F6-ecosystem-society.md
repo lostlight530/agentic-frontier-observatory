@@ -19,3 +19,10 @@ Missing stronger evidence is not measured zero or confirmed absence
 
 ## Handoff / 交接
 Retain applicable W49 questions for W50; no source independence from repeating this facet or translating it
+
+## Evidence recheck 2026-12-07
+
+后续文档复核，不改变原观察截点或执行归属，不计为新日报或独立实验
+
+- 对应证据：[Anthropic 图 1、图 2](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)、[会话批次提交](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92)
+- 判断与改判条件：两发布者回答不同问题；只有具名下游、版本与采用口径才能上调采用判断
