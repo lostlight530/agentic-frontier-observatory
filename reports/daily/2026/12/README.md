@@ -55,3 +55,11 @@
 | 2026-12-07 | [Daily](2026-12-07.md) · [分面](2026-12-07/README.md) | 补逐项改判条件，保留原 as-of 状态 |
 
 日期覆盖不是信源穷尽、实验次数或验证比例；每个日期仍只有一个综合日报
+
+## Current accepted handoff — 2026-12-08 AS_OF
+
+- [Dec08 integrated Daily](2026-12-08.md) merged in #395, head e448062abcc0c34bccd6051ec7c1cc59b169891c, merge ec3b199dd9c2ace5a1d1327bd8e16c665ceb764c
+- December has eight retained logical-date records; today's record is AS_OF, not a complete day or a month-final success
+- W50 has Dec07 and Dec08 observations, 2/7 dates with the second partial; Dec09–13 NOT_DUE
+- Existing questions remain OPEN; new ordinary/delegated and callback/effect predicates do not create an independent experiment, adoption or compliance result
+- Older candidate and NOT_DUE wording above retains its original dated cutoff, not current status
