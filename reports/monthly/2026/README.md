@@ -78,3 +78,9 @@ Twelve native F1–F7 Daily packs are present for 2026-10-01..11 and 2026-10-13.
 - [December](2026-12.md): seven integrated dates on acceptance, month OPEN
 - W49 settled-with-open-gaps and W50 Monday opening are distinct periods
 - Old October/November checkpoints remain historical, not current December counts
+
+## Current navigation — 2026-12-09 AS_OF
+- [Current owning record](2026-12.md); December nine dated integrated artifacts upon acceptance, W50 Dec07–09 with latest partial
+- One producer per Daily, not one per facet; W50 and December OPEN
+- Earlier dated candidate/NOT_DUE/count checkpoints retain their original meaning, not current delivery
+- This index adds no new experiment, independent source or settlement

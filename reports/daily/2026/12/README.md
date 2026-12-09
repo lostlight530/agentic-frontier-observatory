@@ -63,3 +63,9 @@
 - W50 has Dec07 and Dec08 observations, 2/7 dates with the second partial; Dec09–13 NOT_DUE
 - Existing questions remain OPEN; new ordinary/delegated and callback/effect predicates do not create an independent experiment, adoption or compliance result
 - Older candidate and NOT_DUE wording above retains its original dated cutoff, not current status
+
+## Current navigation — 2026-12-09 AS_OF
+- [Current owning record](2026-12-09.md); December nine dated integrated artifacts upon acceptance, W50 Dec07–09 with latest partial
+- One producer per Daily, not one per facet; W50 and December OPEN
+- Earlier dated candidate/NOT_DUE/count checkpoints retain their original meaning, not current delivery
+- This index adds no new experiment, independent source or settlement
