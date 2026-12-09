@@ -65,7 +65,8 @@
 - Older candidate and NOT_DUE wording above retains its original dated cutoff, not current status
 
 ## Current navigation — 2026-12-09 AS_OF
-- [Current owning record](2026-12-09.md); December nine dated integrated artifacts upon acceptance, W50 Dec07–09 with latest partial
+- [Current owning record](2026-12-09.md); nine December Daily dates retained on main; W50 covers Dec07–09 (3/7), latest AS_OF
+- Dec09 Daily accepted in [#399](https://github.com/lostlight530/agentic-frontier-observatory/pull/399) at 2026-12-09 01:43:45 UTC; [merge `f37db11`](https://github.com/lostlight530/agentic-frontier-observatory/commit/f37db119e728937e4c4211be14f113f38d93c24c) records repository acceptance, not full-day closure or independent validation
 - One producer per Daily, not one per facet; W50 and December OPEN
 - Earlier dated candidate/NOT_DUE/count checkpoints retain their original meaning, not current delivery
 - This index adds no new experiment, independent source or settlement

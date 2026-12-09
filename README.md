@@ -3,7 +3,8 @@
 ## Current observation entry — 2026-12-09 AS_OF
 - [Latest integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with F1–F7 coverage
 - [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 OPEN](reports/weekly/2026/2026-W50.md)
-- [December rolling view](reports/monthly/2026/2026-12.md): nine date artifacts upon acceptance, month OPEN
+- [December rolling view](reports/monthly/2026/2026-12.md): nine integrated Daily dates retained, latest AS_OF; month OPEN
+- Dec09 Daily accepted in [#399](https://github.com/lostlight530/agentic-frontier-observatory/pull/399) at 2026-12-09 01:43:45 UTC; [merge `f37db11`](https://github.com/lostlight530/agentic-frontier-observatory/commit/f37db119e728937e4c4211be14f113f38d93c24c) records repository acceptance, not full-day closure or independent validation
 - [Current source/index coverage successor](history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a correction, not Native production
 - Current routing does not retroactively alter old source or execution observations
 
