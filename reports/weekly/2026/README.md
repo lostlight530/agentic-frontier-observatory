@@ -165,3 +165,9 @@ Current primary-month file count: September 10, October 10, November 10 = 30. 7 
 ## Actual Dec07 weekly transition
 - [W49](2026-W49.md): bounded settlement completed with all four hypotheses OPEN and gaps explicit
 - [W50](2026-W50.md): Monday opening after actual accepted Dec07 Daily; later dates NOT_DUE
+
+## Current navigation — 2026-12-09 AS_OF
+- [Current owning record](2026-W50.md); December nine dated integrated artifacts upon acceptance, W50 Dec07–09 with latest partial
+- One producer per Daily, not one per facet; W50 and December OPEN
+- Earlier dated candidate/NOT_DUE/count checkpoints retain their original meaning, not current delivery
+- This index adds no new experiment, independent source or settlement
