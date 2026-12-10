@@ -1,5 +1,12 @@
 # Agentic Frontier Observatory
 
+## Current observation / 当前观察 — 2026-12-10
+
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-10.md)
+- [W50 current rolling report](reports/weekly/2026/2026-W50.md), OPEN
+- [December current view](reports/monthly/2026/2026-12.md), OPEN
+
+
 ## Current observation entry — 2026-12-09 AS_OF
 - [Latest integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with F1–F7 coverage
 - [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 OPEN](reports/weekly/2026/2026-W50.md)
@@ -131,3 +138,7 @@ MIT License
 ## Archived checkpoint — 2026-10-14
 
 [v2026.10-fourteen-day-evidence-checkpoint](https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.10-fourteen-day-evidence-checkpoint) is archived as [10.5281/zenodo.23365543](https://doi.org/10.5281/zenodo.23365543). For the software-family concept DOI, earlier versions and exact-checkpoint citation, see [Release and Archival Policy](RELEASE_POLICY.md).
+
+## 2026-12-10 current handoff
+
+[Dec10 integrated Daily](reports/daily/2026/12/2026-12-10.md) retains F1–F7 coverage. One Daily; W50/December OPEN. Earlier dated routing remains its original cut.

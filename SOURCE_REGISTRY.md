@@ -273,3 +273,14 @@ Actual later source reading; original access and issuer independence not inferre
 - G-MCP-SERVERS-V2-6-0 | G2 | modelcontextprotocol/servers | published_at 2026-11-27T09:51:35Z / 2026-11-27 17:51:35+08:00 | first observed in this Native 2026-11-28T08:31:27+08:00 (cutoff-bound, exact request time unknown) | 发行方报告三类 server 的八项漏洞修复及补齐 v2.5.0 两项修复；建议更新 git、memory、fetch，Windows filesystem 另有版本；未执行安全回归 | https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0
 
 发行事实、部署及独立验证分离；同一上游多版本不形成独立 corroboration；旧 release 观察不回写
+
+## 2026-12-10 exact-object anchors
+
+- [OpenAI approval source](https://github.com/openai/openai-agents-python/commit/2cfb142f25edf88acab0ed29d6d08ec1b102cff7)
+- [OpenAI trace source](https://github.com/openai/openai-agents-python/commit/0b61afb89e726bc9d9e45b6a4d6299d4020a9b6e)
+- [MS-Agent commit, Dec10 04:36:27 Shanghai](https://github.com/modelscope/ms-agent/commit/0d581a39ce653c6601e5a163cf9e8d265f8d664d)
+- [NDA original notice, Dec08](https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_mobile.html)
+- [arXiv 2612.05127v2, revised Dec04](https://arxiv.org/abs/2612.05127v2)
+- [Official directory, observed Dec10; secondary to listed issuers](https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/)
+
+Known families retain their original lineage. New fixed objects and one process notice do not multiply independent corroboration. The paper is a preprint/versioned abstract observation, not peer-review or implementation acceptance.
