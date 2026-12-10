@@ -187,3 +187,7 @@ G-W73 OPEN after first-party Poppy Draft 0.1 observed 2026-10-11. Sierra announc
 - [AlphaProof Code](../reports/weekly/2026/2026-11-10-special-alphaproof-code-verified-software.md): revision-bound proof and specification acceptance.
 
 All 23 added Specials are linked through the [2026 Special index](../reports/weekly/2026/README.md). This is evidence/verification planning, not retroactive hypothesis strengthening or closure.
+
+## 2026-12-10 scoped evidence follow-up
+
+Within the existing recovery/implementation questions, obtain current owner scope and an authoritative receiver outcome alongside pending/held markers. Require original standard/model/clinical objects for directory leads; consultation receipt does not settle final normative status. No new canonical H number is assigned by this handoff.

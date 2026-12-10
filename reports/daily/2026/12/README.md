@@ -70,3 +70,7 @@
 - One producer per Daily, not one per facet; W50 and December OPEN
 - Earlier dated candidate/NOT_DUE/count checkpoints retain their original meaning, not current delivery
 - This index adds no new experiment, independent source or settlement
+
+## 2026-12-10 current handoff
+
+[Dec10 integrated Daily](2026-12-10.md) retains F1–F7 coverage. One Daily; W50/December OPEN. Earlier dated routing remains its original cut.
