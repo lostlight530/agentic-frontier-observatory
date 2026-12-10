@@ -65,9 +65,10 @@ A downstream misclassification is evidence about the classifier or metadata proj
 - Logical date or period:
 - Actual execution date:
 - Execution window:
-- Record provenance:
-- Base revision:
-- Observed branch/ref snapshot:
+- Record provenance (public producer role; scheduled or on-demand, and the owning workflow or durable surface):
+- Base revision (full commit SHA when available):
+- Observed repository / path / ref and resolved revision (a branch name alone is movable):
+- Review scope (reviewer role and exact revision checked; do not place private identities or logs in a public record):
 - Research object identity:
 - Evidence/source identity:
 - Runtime/environment identity:
@@ -75,6 +76,10 @@ A downstream misclassification is evidence about the classifier or metadata proj
 - Prior related record:
 
 Use `UNKNOWN`, `NOT_APPLICABLE`, `NOT_EXECUTED`, or `NOT_OBSERVED` instead of inference from neighboring fields
+
+Use public roles rather than personal identifiers. Label document inspection, executed checks and independent reproduction separately. If a source or validation record is restricted, give only a permitted stable reference or mark it unavailable; do not publish the payload or upgrade the verification level. Analytical updates do not satisfy a periodic obligation unless the owning workflow accepts them
+
+只记可公开的角色，不抄个人身份。文献核对、实际运行和独立复现分开写；受限来源只提供获准公开的定位信息，否则标为不可获取，不公开原始内容、不提高核验等级。按需补充不自动抵扣周期任务
 
 ## Research question / 研究问题
 
