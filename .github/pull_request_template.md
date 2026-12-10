@@ -28,6 +28,9 @@ State whether the change affects event date, publication date, effective date, o
 
 ## Verification performed
 
+- Scope and reviewed revision (path/workflow, on-demand or scheduled, and exact reviewed commit; mark stale if the head moves):
+- Review role (same producer / independent reviewer / not reviewed; use a public role label):
+
 List source checks, repository checks, link/version checks, or other review actually performed.
 
 ## Known limits / unresolved evidence
