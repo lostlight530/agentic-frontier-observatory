@@ -1,8 +1,8 @@
 # Agentic Frontier Observatory
 
-## Current observation / 当前观察 — 2026-12-10
+## Current observation / 当前观察 — 2026-12-11
 
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-10.md)
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-11.md)
 - [W50 current rolling report](reports/weekly/2026/2026-W50.md), OPEN
 - [December current view](reports/monthly/2026/2026-12.md), OPEN
 

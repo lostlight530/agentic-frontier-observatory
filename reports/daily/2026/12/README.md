@@ -74,3 +74,5 @@
 ## 2026-12-10 current handoff
 
 [Dec10 integrated Daily](2026-12-10.md) retains F1–F7 coverage. One Daily; W50/December OPEN. Earlier dated routing remains its original cut.
+
+- [2026-12-11 integrated Daily](2026-12-11.md) — source identity, lifecycle and release-state boundaries
