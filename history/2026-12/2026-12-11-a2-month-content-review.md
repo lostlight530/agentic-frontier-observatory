@@ -741,8 +741,8 @@ W50 covers five retained dates Dec07–11 AS_OF, not seven completed dates. Dece
 - NUMERIC_GATE: original final-head additions must independently reach >=100 before merge; corrections never backfill another PR's count
 - SEMANTIC_QUALITY: five repository-specific month relations above carry source/execution/custody differences; this register does not claim one discovery per line
 - DEPENDENCY: original A1 actual head, merge, additions and retained blob are named above, rather than a guessed number or local-only candidate
-- DELIVERY: this original A2 PR/head/merge will be recorded only after actual acceptance, not predicted inside the report
-- MAIN_RETENTION: exact body comparison on fresh main remains a separate post-merge condition
+- DELIVERY: Original A2 [#412](https://github.com/lostlight530/agentic-frontier-observatory/pull/412) merged at 2026-12-11T01:43:52Z; final head `4f5dee4b63348ad58df58763ae091b314cb82c8e`, merge `51f23e5f4e12d154ec0f5dd786b71fb602ea4247`, 749 original additions (numeric gate met; not a scientific acceptance result)
+- MAIN_RETENTION: Before this follow-up, main at [`51f23e5`](https://github.com/lostlight530/agentic-frontier-observatory/commit/51f23e5f4e12d154ec0f5dd786b71fb602ea4247) retained the original A2 body byte-for-byte (Git blob `032b0380339457421c6b6dfb7717bb8f4d1a903b`). This receipt changes only the handoff, not the period, findings or original submission
 - EXECUTION_VALIDATION: reuse retained same-day actual local results only for their named inputs; no unexecuted external SDK, production effect or scientific test is labelled PASS
 - W50/December remain OPEN; D7/D10 keep original cut and delivery. D14/D30 are not due and are not created early
 - No historical body, archive, dependency, lock, workflow, permission, frontend, database or other contributor PR is changed by this report
