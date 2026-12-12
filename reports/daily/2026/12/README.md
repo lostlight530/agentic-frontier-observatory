@@ -1,5 +1,11 @@
 # 2026-12 Global Daily Index
 
+## Current retained coverage — 2026-12-12 AS_OF
+- [Latest integrated Daily](2026-12-12.md) · [facet pack](2026-12-12/README.md)
+- Dec01–12: twelve integrated Daily dates; facet views do not multiply producers or independent evidence
+- W50 and December OPEN; Dec12 is an observation cut, not full-day completion
+- Earlier handoffs below preserve original candidate/NOT_DUE wording, not current inventory
+
 - [2026-12-01 F1–F7 Native / PARTIAL](2026-12-01.md) · [pack](2026-12-01/) · [W49 OPEN](../../../weekly/2026/2026-W49.md)
 - Main baseline contains Nov30; Dec01 remains candidate until merged; Dec02–31 NOT_DUE
 
