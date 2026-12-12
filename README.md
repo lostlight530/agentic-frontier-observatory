@@ -1,10 +1,12 @@
 # Agentic Frontier Observatory
 
-## Current observation / 当前观察 — 2026-12-11
+## Current observation / 当前观察 — 2026-12-12
 
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-11.md)
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-12.md)
 - [W50 current rolling report](reports/weekly/2026/2026-W50.md), OPEN
 - [December current view](reports/monthly/2026/2026-12.md), OPEN
+
+Earlier dated handoffs below retain their own historical cuts; their candidate, NOT_DUE and latest-at-the-time statements are not the present inventory
 
 
 ## Current observation entry — 2026-12-09 AS_OF
