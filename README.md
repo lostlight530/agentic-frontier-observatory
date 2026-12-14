@@ -3,7 +3,7 @@
 ## Current observation / 当前观察 — 2026-12-14 AS_OF
 
 - [Latest integrated Daily](reports/daily/2026/12/2026-12-14.md)
-- [W50 prior-week evidence](reports/weekly/2026/2026-W50.md): calendar closed; research settlement pending; W51 opening not yet recorded
+- [W50 bounded weekly settlement](reports/weekly/2026/2026-W50.md#12-月-14-日复核结算--december-14-settlement): seven retained dates, Sunday coverage gap, four OPEN hypotheses; W51 opening not yet recorded
 - [December current view](reports/monthly/2026/2026-12.md), OPEN
 
 Earlier dated handoffs below retain their own historical cuts; their candidate, NOT_DUE and latest-at-the-time statements are not the present inventory
@@ -11,7 +11,7 @@ Earlier dated handoffs below retain their own historical cuts; their candidate, 
 
 ## Current observation entry — 2026-12-09 AS_OF
 - [Latest integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with F1–F7 coverage
-- [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 OPEN](reports/weekly/2026/2026-W50.md)
+- [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 bounded settlement](reports/weekly/2026/2026-W50.md)
 - [December rolling view](reports/monthly/2026/2026-12.md): nine integrated Daily dates retained, latest AS_OF; month OPEN
 - Dec09 Daily accepted in [#399](https://github.com/lostlight530/agentic-frontier-observatory/pull/399) at 2026-12-09 01:43:45 UTC; [merge `f37db11`](https://github.com/lostlight530/agentic-frontier-observatory/commit/f37db119e728937e4c4211be14f113f38d93c24c) records repository acceptance, not full-day closure or independent validation
 - [Current source/index coverage successor](history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a correction, not Native production

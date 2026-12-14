@@ -1,5 +1,9 @@
 # 2026 Weekly Canonical Index / 2026 周报规范索引
 
+## 2026-12-14｜当前周度结算 / Latest settlement
+
+[W50](2026-W50.md#12-月-14-日复核结算--december-14-settlement) 已对保管证据结算：7/7 个日期各有一份集成日报，周日 20:25:27 后未覆盖，4 项假设 OPEN；W51 待在唯一正式周报中登记，以下日期化检查点保留
+
 ## 2026-11-30｜当前覆盖
 [W48](2026-W48.md) FINAL 7/7，H1/H3 STRENGTHENED BUT OPEN，H2/H4 OPEN；[W49](2026-W49.md) OPEN，main 0/7，proposal 1/7；November OPEN；以下日期化检查点为历史
 
