@@ -3,7 +3,7 @@
 ## Current observation / 当前观察 — 2026-12-14 AS_OF
 
 - [Latest integrated Daily](reports/daily/2026/12/2026-12-14.md)
-- [W50 current rolling report](reports/weekly/2026/2026-W50.md), OPEN
+- [W50 prior-week evidence](reports/weekly/2026/2026-W50.md): calendar closed; research settlement pending; W51 opening not yet recorded
 - [December current view](reports/monthly/2026/2026-12.md), OPEN
 
 Earlier dated handoffs below retain their own historical cuts; their candidate, NOT_DUE and latest-at-the-time statements are not the present inventory

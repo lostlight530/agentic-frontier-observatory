@@ -1,7 +1,7 @@
 # 2026-12 Global Daily Index
 
 ## Current retained coverage — 2026-12-14 AS_OF
-- [Latest integrated Daily](2026-12-14.md) · [facet pack](2026-12-14/README.md) · [Dec12 predecessor](2026-12-12.md)
+- [Latest integrated Daily](2026-12-14.md) · [facet pack](2026-12-14/README.md) · [Dec13 predecessor](2026-12-13.md)
 - Dec01–14: fourteen integrated Daily dates; facet views do not multiply producers or independent evidence
 - W50 calendar is closed, research settlement pending; December OPEN; Dec14 is a partial-day observation
 - Earlier handoffs below preserve original candidate/NOT_DUE wording, not current inventory
