@@ -36,7 +36,7 @@ test('canonical bullet index discovers November 30 without counting prose or ext
   assert.equal(context.dailyIndexDates('2026-12-01 [external](https://example.org/2026-12-01.md) [bad](2026-02-30.md)').length, 0);
 });
 test('canonical weekly settlement stays separate from hypothesis dispositions', () => {
-  for (const [week, status] of [[49, 'FINAL'], [50, 'OPEN']]) {
+  for (const [week, status] of [[49, 'FINAL'], [50, 'FINAL']]) {
     const text = fs.readFileSync(path.join(root, 'reports/weekly/2026/2026-W' + week + '.md'), 'utf8');
     assert.equal(context.parseWeeklyState(text), status);
     const hypotheses = context.parseHypotheses(text);
