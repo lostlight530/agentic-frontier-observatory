@@ -1,9 +1,9 @@
 # 2026-12 Global Daily Index
 
-## Current retained coverage — 2026-12-14 AS_OF
-- [Latest integrated Daily](2026-12-14.md) · [facet pack](2026-12-14/README.md) · [Dec13 predecessor](2026-12-13.md)
-- Dec01–14: fourteen integrated Daily dates; facet views do not multiply producers or independent evidence
-- W50 calendar is closed, research settlement pending; December OPEN; Dec14 is a partial-day observation
+## Current retained coverage — 2026-12-15 AS_OF
+- [Latest integrated Daily](2026-12-15.md) · [facet pack](2026-12-15/README.md) · [Dec14 predecessor](2026-12-14.md)
+- Dec01–15: fifteen integrated Daily dates; facet views do not multiply producers or independent evidence
+- W50 bounded settlement retained; W51 actual Dec15 opening is OPEN; December OPEN; Dec15 is a partial-day observation
 - Earlier handoffs below preserve original candidate/NOT_DUE wording, not current inventory
 
 - [2026-12-01 F1–F7 Native / PARTIAL](2026-12-01.md) · [pack](2026-12-01/) · [W49 OPEN](../../../weekly/2026/2026-W49.md)
@@ -88,3 +88,5 @@
 [Current integrated Daily](2026-12-12.md) — named source-object review and 7 facet handoffs, no new independent runtime evidence
 W50/December OPEN; twelve dated December Daily paths after acceptance, six W50 observation dates Dec07–12, not final settlement or independent replication count
 H50-3 unchanged/OPEN, no new registry ID or hypothesis promotion
+
+- [2026-12-15](2026-12-15.md) · [pack](2026-12-15/)
