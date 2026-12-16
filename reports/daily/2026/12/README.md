@@ -1,3 +1,8 @@
+# Current retained coverage — 2026-12-17 AS_OF
+
+- [Integrated Daily](2026-12-17.md) / [facets](2026-12-17/README.md)
+- Dec01–17:17 retained dates, W51:4/7, DecemberOPEN; today partial day, not full-day observation
+
 # 2026-12 Global Daily Index
 
 ## Current retained coverage — 2026-12-16 AS_OF
