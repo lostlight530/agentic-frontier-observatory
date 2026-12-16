@@ -4,7 +4,7 @@ Observation cutoff: 2026-12-16T02:07:02.106Z · Asia/Shanghai logical date
 
 ## Observation and boundary / 观察与边界
 
-新增方向是将低延迟决策与后台执行分开测；不把同一发布方的两篇材料当独立验证。下轮最小证据是同一任务的决策、启动、撤销、终态和接收端回执
+新增方向是将低延迟决策与后台执行分开测；不把同一发布方的两篇材料当独立验证.下轮最小证据是同一任务的决策、启动、撤销、终态和接收端回执
 
 Compare decisions and background completion separately, with a shared execution identity and receiver receipt. No same-publisher evidence promotion
 

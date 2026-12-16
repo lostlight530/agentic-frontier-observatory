@@ -4,7 +4,7 @@ Observation cutoff: 2026-12-16T02:07:02.106Z · Asia/Shanghai logical date
 
 ## Observation and boundary / 观察与边界
 
-将决定、执行、效果作为三个可单独复核的单位。模型可输出有限判断；执行仍需要拥有工具和生命周期的宿主
+将决定、执行、效果作为三个可单独复核的单位.模型可输出有限判断；执行仍需要拥有工具和生命周期的宿主
 
 Decision, execution and observed effect are distinct units; structured model choices do not make the model a runtime
 
