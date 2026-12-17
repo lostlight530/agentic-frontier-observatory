@@ -1,11 +1,12 @@
-# Current retained coverage — 2026-12-17 AS_OF
-
-- [Integrated Daily](2026-12-17.md) / [facets](2026-12-17/README.md)
-- Dec01–17:17 retained dates, W51:4/7, DecemberOPEN; today partial day, not full-day observation
-
 # 2026-12 Global Daily Index
 
-## Current retained coverage — 2026-12-16 AS_OF
+## Current retained coverage — 2026-12-17 AS_OF
+
+- [Integrated Daily](2026-12-17.md) / [facets](2026-12-17/README.md)
+- Dec 01–17: 17 retained dates; W51 OPEN (4/7 retained dates); December OPEN; Dec 17 is a partial-day observation
+- Restored navigation / 补回既有日报入口: [Dec 13](2026-12-13.md) / [facets](2026-12-13/README.md) · [Dec 14](2026-12-14.md) / [facets](2026-12-14/README.md)
+
+## Historical retained coverage — 2026-12-16 AS_OF
 - [Latest integrated Daily](2026-12-16.md) · [facet pack](2026-12-16/README.md) · [Dec15 predecessor](2026-12-15.md)
 - Dec01–16: sixteen integrated Daily dates; facets do not multiply producers or independent observations
 - W50 bounded settlement retained; W51 OPEN at 3/7 retained dates; December OPEN; Dec16 is a partial-day observation
