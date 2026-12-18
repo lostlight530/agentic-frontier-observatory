@@ -1,11 +1,11 @@
 # Agentic Frontier Observatory
 
 
-## Current observation / 当前观察 — 2026-12-17 AS_OF
+## Current observation / 当前观察 — 2026-12-18 AS_OF
 
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-17.md) · [分面入口](reports/daily/2026/12/2026-12-17/README.md)
-- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 OPEN, 4/7 retained dates](reports/weekly/2026/2026-W51.md)
-- [December current view](reports/monthly/2026/2026-12.md), OPEN; 17/31 retained dates
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-18.md) · [分面入口](reports/daily/2026/12/2026-12-18/README.md)
+- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 OPEN, 5/7 retained dates](reports/weekly/2026/2026-W51.md)
+- [December current view](reports/monthly/2026/2026-12.md), OPEN; 18/31 retained dates
 
 Earlier dated entries preserve evidence at their respective cutoffs
 
