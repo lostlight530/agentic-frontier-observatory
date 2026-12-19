@@ -4,6 +4,7 @@
 
 - [Integrated Daily](2026-12-19.md) / [facets](2026-12-19/README.md)
 - W51 6/7 integrated dates through Dec19; current date partial; Dec20 NOT_DUE; December OPEN
+- [12 月 19 日后继：监督研究分母及纳入条件复核 / Oversight study denominator correction](../../../../history/2026-12/2026-12-19-oversight-denominator-successor.md)
 
 ## Historical retained coverage — 2026-12-18 AS_OF
 
@@ -101,7 +102,7 @@
 
 
 ## 2026-12-12 AS_OF observation
-[Current integrated Daily](2026-12-12.md) — named source-object review and 7 facet handoffs, no new independent runtime evidence
+[Dec12 integrated Daily](2026-12-12.md) — named source-object review and 7 facet handoffs, no new independent runtime evidence
 W50/December OPEN; twelve dated December Daily paths after acceptance, six W50 observation dates Dec07–12, not final settlement or independent replication count
 H50-3 unchanged/OPEN, no new registry ID or hypothesis promotion
 
