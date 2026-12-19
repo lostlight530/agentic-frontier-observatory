@@ -7,11 +7,13 @@
 - [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 OPEN, 6/7 retained dates](reports/weekly/2026/2026-W51.md)
 - [December current view](reports/monthly/2026/2026-12.md), OPEN; 19/31 retained dates
 
+- [12 月 19 日后继：监督研究分母及纳入条件复核 / Oversight study denominator correction](history/2026-12/2026-12-19-oversight-denominator-successor.md)
+
 Earlier dated entries preserve evidence at their respective cutoffs
 
 
-## Current observation entry — 2026-12-09 AS_OF
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with F1–F7 coverage
+## Historical observation entry — 2026-12-09 AS_OF
+- [Dec09 integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with F1–F7 coverage
 - [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 bounded settlement](reports/weekly/2026/2026-W50.md)
 - [December rolling view](reports/monthly/2026/2026-12.md): nine integrated Daily dates retained, latest AS_OF; month OPEN
 - Dec09 Daily accepted in [#399](https://github.com/lostlight530/agentic-frontier-observatory/pull/399) at 2026-12-09 01:43:45 UTC; [merge `f37db11`](https://github.com/lostlight530/agentic-frontier-observatory/commit/f37db119e728937e4c4211be14f113f38d93c24c) records repository acceptance, not full-day closure or independent validation
@@ -148,6 +150,6 @@ MIT License
 
 
 ## 2026-12-12 AS_OF observation
-[Current integrated Daily](reports/daily/2026/12/2026-12-12.md) — named source-object review and 7 facet handoffs, no new independent runtime evidence
+[Dec12 integrated Daily](reports/daily/2026/12/2026-12-12.md) — named source-object review and 7 facet handoffs, no new independent runtime evidence
 W50/December OPEN; twelve dated December Daily paths after acceptance, six W50 observation dates Dec07–12, not final settlement or independent replication count
 H50-3 unchanged/OPEN, no new registry ID or hypothesis promotion
