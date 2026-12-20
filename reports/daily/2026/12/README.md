@@ -1,6 +1,11 @@
 # 2026-12 Global Daily Index
 
-## Current retained coverage — 2026-12-19 AS_OF
+## Current retained coverage — 2026-12-20 AS_OF
+
+- [Integrated Daily](2026-12-20.md) / [facets](2026-12-20/README.md)
+- W51 7/7 dated reports in this tree; Dec20 partial-day, W51 and December OPEN
+
+## Historical retained coverage — 2026-12-19 AS_OF
 
 - [Integrated Daily](2026-12-19.md) / [facets](2026-12-19/README.md)
 - W51 6/7 integrated dates through Dec19; current date partial; Dec20 NOT_DUE; December OPEN
