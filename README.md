@@ -3,9 +3,9 @@
 
 ## Current observation / 当前观察 — 2026-12-19 AS_OF
 
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-19.md) · [分面入口](reports/daily/2026/12/2026-12-19/README.md)
-- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 OPEN, 6/7 retained dates](reports/weekly/2026/2026-W51.md)
-- [December current view](reports/monthly/2026/2026-12.md), OPEN; 19/31 retained dates
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-20.md) · [分面入口](reports/daily/2026/12/2026-12-20/README.md)
+- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 OPEN, 7/7 retained dates](reports/weekly/2026/2026-W51.md)
+- [December current view](reports/monthly/2026/2026-12.md), OPEN; 20/31 retained dates
 
 - [12 月 19 日后继：监督研究分母及纳入条件复核 / Oversight study denominator correction](history/2026-12/2026-12-19-oversight-denominator-successor.md)
 
