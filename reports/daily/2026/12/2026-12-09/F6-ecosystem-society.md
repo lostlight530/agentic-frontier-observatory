@@ -24,4 +24,4 @@ Source review: 2026-12-09T15:42:21.696Z (2026-12-09T23:42:21.696+08:00 Asia/Shan
 
 The [study authors’ methods and Figure 5](https://www.anthropic.com/research/social-science-rct) separate 960 randomized non-users (400 offered two months of Claude Max, 560 controls) from 248 non-randomized early adopters. At six months, the randomized contrast was +14% self-reported empirical projects started; the estimate for papers posted or submitted was +4%, with a 95% interval crossing zero. The publication endpoint includes submissions, resubmissions and working-paper postings; it is not peer-reviewed acceptance or an equivalence test.
 
-复核的是研究团队正文与图 5，和原工作论文属同一证据谱系；不是独立复现。后续若要改判，应分开记录随机分配、实际使用、预注册终点及复访时限，不能把早期采用者的相关性替换成随机对照的因果结果。
+复核的是研究团队正文与图 5，和原工作论文属同一证据谱系；不是独立复现. 后续若要改判，应分开记录随机分配、实际使用、预注册终点及复访时限，不能把早期采用者的相关性替换成随机对照的因果结果. 

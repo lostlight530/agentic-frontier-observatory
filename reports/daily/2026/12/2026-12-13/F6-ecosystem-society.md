@@ -5,7 +5,7 @@ Producer: Relay / HUMAN_REQUESTED_MANUAL; source read cutoff 2026-12-13T12:25:27
 
 ## Observation / 可证实内容
 
-LobsterAI 的两个标签均在 12 月 11 日 UTC 发布，间隔 32 分 25 秒；九部门意见则是带未来时限的政策文件。项目活动与实际行业采用分别保留
+LobsterAI 的两个标签均在 12 月 11 日 UTC 发布，间隔 32 分 25 秒；九部门意见则是带未来时限的政策文件. 项目活动与实际行业采用分别保留
 
 ## Evidence boundary / 不支持的结论
 
