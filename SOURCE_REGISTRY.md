@@ -1,5 +1,10 @@
 > [!NOTE]
 
+## 2026-12-21｜Current AgentProto draft anchor / 当前工作组文稿
+
+- G-IETF-AGENTPROTO-UCREQ-01｜G1 WG metadata｜[version history](https://datatracker.ietf.org/doc/draft-ietf-agentproto-usecases-requirements/history/) records -01 available 2026-12-08; [versioned text](https://datatracker.ietf.org/doc/html/draft-ietf-agentproto-usecases-requirements-01) dated 2026-12-09; observed 2026-12-21 as Active Internet-Draft / WG Document / Intended Informational, not an RFC
+- -00 below is the retained dated observation, not the current revision. CMN-10 describes revocation notification along the delegation chain; the text is not an implementation or a conformance receipt
+
 ## 2026-12-01｜Current version/status anchors
 - G-OPENAI-AGENTS-PYTHON-V0261｜G2｜published 2026-11-30T18:53:08Z｜https://github.com/openai/openai-agents-python/releases/tag/v0.26.1 ｜first-party release, not independent SDK execution or adoption
 - G-IETF-AGENTPROTO-UCREQ-00｜G1 WG metadata｜document 2026-11-20, page updated 11-29, observed 12-01｜https://datatracker.ietf.org/doc/draft-ietf-agentproto-usecases-requirements/ ｜Active Internet-Draft / WG Document / Intended Informational；replaces individual draft-07, not RFC
