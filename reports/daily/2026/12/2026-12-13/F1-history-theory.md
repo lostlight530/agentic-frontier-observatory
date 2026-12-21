@@ -5,7 +5,7 @@ Producer: Relay / HUMAN_REQUESTED_MANUAL; source read cutoff 2026-12-13T12:25:27
 
 ## Observation / 可证实内容
 
-Qwen-SVG 的显式表示可以作为多模态表示比较对象，MCP 通过显式任务对象组织跨调用状态可作为另一个接口设计例子。异类对象不支持统一理论结论
+Qwen-SVG 的显式表示可以作为多模态表示比较对象，MCP 通过显式任务对象组织跨调用状态可作为另一个接口设计例子. 异类对象不支持统一理论结论
 
 ## Evidence boundary / 不支持的结论
 

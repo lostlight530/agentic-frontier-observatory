@@ -5,7 +5,7 @@ Producer: Relay / HUMAN_REQUESTED_MANUAL; source read cutoff 2026-12-13T12:25:27
 
 ## Observation / 可证实内容
 
-新取得的是既有对象的身份、时间和声明权限，不是当天外部事件数。中国与全球观察共享部分文档，按单一来源谱系计
+新取得的是既有对象的身份、时间和声明权限，不是当天外部事件数. 中国与全球观察共享部分文档，按单一来源谱系计
 
 ## Evidence boundary / 不支持的结论
 
