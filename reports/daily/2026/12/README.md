@@ -1,6 +1,11 @@
 # 2026-12 Global Daily Index
 
-## Current retained coverage — 2026-12-21 AS_OF
+## Current retained coverage — 2026-12-22 AS_OF
+
+- [Integrated Daily](2026-12-22.md) / [facets](2026-12-22/README.md)
+- December OPEN; 22/31 partial date coverage in candidate
+
+## Historical retained coverage — 2026-12-21 AS_OF
 
 - [Integrated Daily](2026-12-21.md) / [facets](2026-12-21/README.md)
 - December OPEN; 21/31 dated reports in this tree. Dec21 is a partial-day observation in W52, not W51 coverage
