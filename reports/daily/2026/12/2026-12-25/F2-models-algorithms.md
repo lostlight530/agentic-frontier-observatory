@@ -5,7 +5,7 @@ Observed: 2026-12-25T02:44:44Z UTC / Asia/Shanghai 2026-12-25
 Source class: FACT / G2；EXTERNAL CLAIM
 
 ## Observation / 观测
-Mistral 5 Nano、Flash 12月17日发行文档仍显示 Public Preview、托管与开放权重，发行方标注 MoE 总/激活参数95B/6.7B与422B/24.1B；本次未检验权重字节、许可适用或独立测量EIM-1为内部研究模型，不可视作面向外部的发布或可独立重放对象
+Mistral 5 Nano、Flash 12月17日发行文档仍显示 Public Preview、托管与开放权重，发行方标注 MoE 总/激活参数95B/6.7B与422B/24.1B；本次未检验权重字节、许可适用或独立测量；EIM-1为内部研究模型，不可视作面向外部的发布或可独立重放对象
 
 ## Evidence / 证据
 - [Primary source](https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview)
