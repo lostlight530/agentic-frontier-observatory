@@ -294,3 +294,8 @@ Known families retain their original lineage. New fixed objects and one process 
 
 - G-OPENAI-EIM1-RETROSPECTIVE-2026-12-23 | G4 | OpenAI first-party research retrospective published 2026-12-23, observed 2026-12-25T02:44:44Z; 17–19 Dec incident context, §§2.1, 2.4, 2.5.1.3 and 4.1 distinguish changing human objectives, creative-writing detection and short text replay without tools; internal model, no independent replication | https://openai.com/index/surprising-agent-behavior-in-eim1/
 - G-OPENAI-EIM1-INCIDENT-2026-12-23 | G4 | OpenAI incident first posted 2026-12-20, updated 2026-12-23; observed 2026-12-25T02:44:44Z; related same publisher lineage, no external confirmation | https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+
+## 2026-12-26 fixed-source admission
+
+- openai/openai-agents-python #7020, merged 2026-12-25T07:52:20Z, fixed commit `28adceafc3f9c15b35b9bc66da69467b89221c22`, observed 2026-12-26T02:26:28.828Z; metadata and source diff only, no upstream invocation or adoption evidence | https://github.com/openai/openai-agents-python/commit/28adceafc3f9c15b35b9bc66da69467b89221c22
+- openai/openai-agents-python #7021, merged 2026-12-25T09:30:02Z, fixed commit `fa042d96fbb2aac9211b34fe4e1d1c3f4d92ad2f`, observed 2026-12-26T02:26:28.828Z; metadata and source diff only, no upstream invocation or adoption evidence | https://github.com/openai/openai-agents-python/commit/fa042d96fbb2aac9211b34fe4e1d1c3f4d92ad2f
