@@ -355,10 +355,24 @@ async function renderWorkstreams(daily, revision) {
 }
 
 function renderWatchlist(markdown) {
+  const node = el('watchlist-table-wrap');
+  if (typeof markdown !== 'string') {
+    node.innerHTML = '<p class="error-note">UNAVAILABLE — Watchlist source could not be read. No state is inferred.</p>';
+    return;
+  }
   const table = parseMarkdownTable(markdown);
-  const rows = table.rows.filter(row => row.some(cell => /OPEN|STRENGTH/i.test(cell))).slice(0, 12);
+  const statusIndex = table.headers.findIndex(header => /^Status$/i.test(header));
+  if (statusIndex < 0) {
+    node.innerHTML = '<p class="error-note">UNAVAILABLE — Watchlist status column could not be parsed.</p>';
+    return;
+  }
+  const rows = table.rows.filter(row => {
+    const status = row[statusIndex];
+    return !/(?:^|[\s/])CLOSED(?=$|[\s/])/i.test(status)
+      && /(?:^|[\s/])(?:OPEN|STRENGTHENED)(?=$|[\s/])/i.test(status);
+  }).slice(0, 12);
   const headers = table.headers.slice(0, 4);
-  if (!headers.length || !rows.length) { el('watchlist-table-wrap').innerHTML = '<p class="empty-note">No open watchlist table rows were parsed.</p>'; return; }
+  if (!rows.length) { node.innerHTML = '<p class="empty-note">No open watchlist table rows were parsed.</p>'; return; }
   el('watchlist-table-wrap').innerHTML = `<table><thead><tr>${headers.map(h=>`<th scope="col">${escapeHtml(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.slice(0,4).map(cell=>`<td>${escapeHtml(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 }
 
@@ -390,7 +404,7 @@ async function buildContext(r, revision) {
     fetchText(r, weeklyPath, revision.sha).catch(()=>''),
     fetchText(r, monthlyPath, revision.sha).catch(()=>''),
     fetchText(r, 'SOURCE_REGISTRY.md', revision.sha),
-    fetchText(r, 'watchlist/ACTIVE.md', revision.sha).catch(()=> '')
+    fetchText(r, 'watchlist/ACTIVE.md', revision.sha).catch(()=> null)
   ]);
   return {
     daily, dailyPath, dailyMd,
@@ -409,7 +423,7 @@ function renderTwin(primary, twin, twinMode) {
   ];
   el('twin-grid').innerHTML = cards.map(([label, r, context, isPrimary]) => {
     const snapshotLink = context?.revision
-      ? `<a class="source-link" href="${githubCommit(r, context.revision.sha)}">main@${escapeHtml(context.revision.short)} ↗</a>`
+      ? `<a class="source-link" href="${githubCommit(r, context.revision.sha)}">${context.revision.source === 'fallback' ? 'fallback' : 'main'}@${escapeHtml(context.revision.short)} ↗</a>`
       : '<span class="status-chip unknown">UNAVAILABLE</span>';
     const destination = isPrimary ? githubRepo(r) : (twinHomepage || githubRepo(r));
     const destinationLabel = isPrimary ? 'Open repository ↗' : 'Open companion observatory ↗';
