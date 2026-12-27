@@ -4,6 +4,14 @@ Calibration: 2026-09-17
 
 This directory contains distinct repository-local governance surfaces. They are complementary and must not be collapsed into the research-production chain or into each other.
 
+## Read by role / 按职责阅读
+
+| Route / 路径 | Existing sections / 现有章节 |
+| --- | --- |
+| Current authorities / 当前权威 | [Entry points](#entry-points) · [Authority](#authority) |
+| Maintenance boundary / 维护边界 | [Maintenance-control rules](#maintenance-control-rules) · [Repository production vs governance](#repository-production-vs-governance) |
+| Delivery / 交付 | [Delivery boundary](#delivery-boundary) |
+
 ## Durable architecture context
 
 - [`TEN_REPOSITORY_CONTEXT.md`](TEN_REPOSITORY_CONTEXT.md) — cross-repository role and twin-observatory relationship; architecture interpretation, not production execution authority
