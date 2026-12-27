@@ -1,5 +1,9 @@
 # 2026 Monthly Canonical Index
 
+## 2026-12-28｜有界结算 / Bounded settlement
+
+[December](2026-12.md) OPEN：27/31 已保管日期；27日证据截止00:15:32上海时间；[W52](../../weekly/2026/2026-W52.md) FINAL with PARTIAL_DAY_GAPS；Dec28 当日尚未形成日度材料，29–31 NOT_DUE；未声明独立复现和外部验收
+
 ## 2026-12-27｜当前主干回读 / Current accepted readback
 
 [December](2026-12.md) OPEN：在 [91336f6d](https://github.com/lostlight530/agentic-frontier-observatory/commit/91336f6d04c94496f7183d03b5ccfb52abe1ef31) 留存27/31日期，27日部分日，28–31 NOT_DUE；W49–51有界结算，[W52](../../weekly/2026/2026-W52.md) OPEN；不是自然月最终结算或独立验收。下列截点保留历史
