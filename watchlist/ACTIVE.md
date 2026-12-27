@@ -1,5 +1,11 @@
 # Active Watchlist / 活跃观察清单
 
+## 2026-12-27｜Scoped forward reading / 有界后继阅读
+
+- The [Source Registry](../SOURCE_REGISTRY.md) now distinguishes the IETF individual draft's adoption-candidate history from the WG document family. WG `-01` remains the current visible revision; this is an identity/status recheck, not a new revision or implementation result
+- Retain G-W07/G-W14/G-W50/G-W73 at their earlier OPEN research scope. This scoped note is not a full watchlist census, hypothesis settlement, or new watch ID
+- 中文：保留 11 月及 12 月各有日期的原观察与未决状态；本次不增加观察编号或宣称互操作、授权、恢复及效果已验证
+
 ## 2026-12-01｜Current bounded follow-up
 - G-W07/G-W14/G-W50/G-W73 remain OPEN at their existing question scope；SDK v0.26.1 release and IETF successor metadata do not close conformance, authority/revocation or effect-recovery questions
 - Recheck exact accepted/released code against independent runtime receipts; archive old draft identity but follow WG successor for current document status
@@ -26,7 +32,7 @@
 
 - 2026-11-05 current-state successor: Poppy 0.3 发行方版本元数据已标记 published=2026-11-04，Git 证据提交于 2026-11-05T00:09:43Z，0.4 Draft；G-W73 的跨提供者 conformance、effect/recovery 仍 OPEN
 
-Updated: **2026-11-25 · IETF draft-07 and resumable SDK release evidence; W48-H1/H3 STRENGTHENED BUT OPEN**
+Historical checkpoint — Updated: **2026-11-25 · IETF draft-07 and resumable SDK release evidence; W48-H1/H3 STRENGTHENED BUT OPEN**
 
 > Historical `W35 PRIORITY`, `W36 PRIORITY` and the retained W38 active shortlist below are provenance of earlier research pressure, not an automatically promoted W40 ranking. The 2026-09-30 W40 calibration is appended explicitly rather than silently rewriting historical priorities.
 
