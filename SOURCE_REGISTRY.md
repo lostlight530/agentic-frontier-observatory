@@ -1,5 +1,13 @@
 > [!NOTE]
 
+## 2026-12-27｜Registry identity reconciliation / 来源身份对账
+
+Updated through: **2026-12-27** (scoped registry reconciliation on Asia/Shanghai date; not a full registry census, external-world cutoff, or state-transition timestamp)
+
+- Reread the first-party [individual-draft history](https://datatracker.ietf.org/doc/draft-agentic-ai-usecases-requirements/history/) and [WG history](https://datatracker.ietf.org/doc/draft-ietf-agentproto-usecases-requirements/history/) on December 27: individual `draft-agentic-ai-usecases-requirements-07` was posted November 2 and its November 7 WG state was Candidate for WG Adoption, not yet the separately named WG document. The WG family `draft-ietf-agentproto-usecases-requirements-00` was posted November 20; the November 29 history entry registers the replacement relation and Intended Informational status. WG `-01` was posted December 8, with December 9 text date, and remains the visible Active WG Internet-Draft on this retrieval; no new revision or RFC established
+- The November 25 row's working-group wording for individual `-07` is an imprecise historical identity label, not proof of WG adoption. Do not merge the two naming families or infer an exact status-transition timestamp beyond the dated publisher entries. The December 21 anchor below remains valid; the existing [entity card](entities/README.md) and [relation map](maps/README.md) retain the earlier bounded observation. One publisher lineage, no independent protocol conformance or runtime validation
+- 中文：12 月 27 日只复核上述个体草案与工作组草案的官方登记，11 月 7 日为候选采纳状态，不能把旧编号直接当作工作组正式文稿编号；11 月 20 日工作组 `-00` 发布、11 月 29 日正式登记替代关系，现行 `-01` 未变化；保留原历史读数与已收录的12月后继条目，不改写当时的观察
+
 ## 2026-12-21｜Current AgentProto draft anchor / 当前工作组文稿
 
 - G-IETF-AGENTPROTO-UCREQ-01｜G1 WG metadata｜[version history](https://datatracker.ietf.org/doc/draft-ietf-agentproto-usecases-requirements/history/) records -01 available 2026-12-08; [versioned text](https://datatracker.ietf.org/doc/html/draft-ietf-agentproto-usecases-requirements-01) dated 2026-12-09; observed 2026-12-21 as Active Internet-Draft / WG Document / Intended Informational, not an RFC
@@ -80,7 +88,7 @@
 - Release commit: https://github.com/personal-agent-protocol/personal-agent-protocol/commit/48039002795c9ebb390f1966fb70f82e4790efb6
 
 
-Updated through: **2026-11-25** (latest admitted Registry release first observed 2026-11-22 15:07:21 Asia/Shanghai; Nov21 ADK and Registry v1.8.10 admissions, earlier Poppy Draft and Demo-label records retain their own dated provenance; this is not independent external runtime or recovery evidence)
+Historical checkpoint — Updated through: **2026-11-25** (latest admitted Registry release first observed 2026-11-22 15:07:21 Asia/Shanghai; Nov21 ADK and Registry v1.8.10 admissions, earlier Poppy Draft and Demo-label records retain their own dated provenance; this is not independent external runtime or recovery evidence)
 
 | ID | Level | Source | Coverage | URL |
 |---|---|---|---|---|
