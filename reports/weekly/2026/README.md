@@ -1,5 +1,9 @@
 # 2026 Weekly Canonical Index / 2026 周报规范索引
 
+## 2026-12-28｜有界结算 / Bounded settlement
+
+[W52](2026-W52.md) FINAL with PARTIAL_DAY_GAPS：7/7 既有日期，Dec27 从00:15:32至自然周界未覆盖，原周一回执仍缺；四项 H OPEN；W53 等待本日 integrated Daily；不声明新增实测、独立验收或外部审计
+
 ## 2026-12-27｜当前主干回读 / Current accepted readback
 
 [W52](2026-W52.md) OPEN：在 [91336f6d](https://github.com/lostlight530/agentic-frontier-observatory/commit/91336f6d04c94496f7183d03b5ccfb52abe1ef31) 留存7/7日期，27日仍部分日；迟开与周一回执缺口保留；[W51](2026-W51.md) 有界结算不变，四项假设仍OPEN；以下日期化截点为历史，不提前结算

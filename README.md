@@ -1,5 +1,11 @@
 # Agentic Frontier Observatory
 
+## Current observation / 当前观察 — 2026-12-28 bounded settlement
+
+- [Latest retained Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
+- [W52 FINAL](reports/weekly/2026/2026-W52.md) with PARTIAL_DAY_GAPS: 7/7 dated artifacts, Dec27 cutoff 00:15:32 Asia/Shanghai; four H remain OPEN
+- [December OPEN](reports/monthly/2026/2026-12.md): 27/31 dated artifacts; Dec28 current day, 29–31 NOT_DUE. Bounded settlement does not imply new Daily, independent execution, external audit or accepted delivery
+
 ## Current observation / 当前观察 — 2026-12-27 accepted AS_OF
 
 - [Latest integrated Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
