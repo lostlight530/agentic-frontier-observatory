@@ -114,7 +114,8 @@ h1 { max-width: 930px; margin: 0; font-size: clamp(2.7rem, 6vw, 6rem); line-heig
 .workstream-card h3 { margin: .55rem 0 .8rem; font-size: 1.25rem; font-weight: 620; }
 .workstream-card p { margin: 0; color: var(--muted); font-size: .88rem; }
 .workstream-card .source-link { margin-top: auto; padding-top: 1rem; }
-.table-wrap { overflow-x: auto; }
+.table-wrap { min-inline-size: 0; overflow-x: auto; }
+.table-wrap:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 table { width: 100%; border-collapse: collapse; font-size: .84rem; }
 th, td { padding: .78rem .68rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 th { color: var(--faint); font: 700 .65rem/1.2 var(--mono); text-transform: uppercase; letter-spacing: .08em; }

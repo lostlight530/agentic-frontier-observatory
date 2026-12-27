@@ -152,3 +152,73 @@ test('all absent indexes remain unavailable', async () => {
   await assert.rejects(ctx.latestDailyContext(fixtureRepo, fixtureRef), /No canonical Daily rows/);
   assert.deepEqual(calls, ['12', '11']);
 });
+
+function projectionFixture() {
+  const nodes = {};
+  const ctx = {document: {
+    body: {dataset: {observatory: 'global', repo: 'agentic-frontier-observatory', twinRepo: 'china-agentic-observatory'}},
+    getElementById: id => nodes[id] ||= {innerHTML: ''}
+  }, console};
+  vm.createContext(ctx);
+  vm.runInContext(source, ctx);
+  return {ctx, nodes};
+}
+
+test('watchlist uses explicit Status column, not question or next evidence', () => {
+  const {ctx, nodes} = projectionFixture();
+  ctx.renderWatchlist('| ID | Question | Status | Next evidence |\n|---|---|---|---|\n| O-1 | actual open | OPEN | new evidence |\n| C-1 | open question | CLOSED 2026-08-31 | reopen only after new evidence |\n| S-1 | question | STRONGLY STRENGTHENED / monitor | evidence |\n| N-1 | question | NEW / W35 PRIORITY | Open source |');
+  const html = nodes['watchlist-table-wrap'].innerHTML;
+  assert.match(html, /O-1/);
+  assert.match(html, /S-1/);
+  assert.doesNotMatch(html, /C-1|N-1/);
+});
+
+test('actual canonical watchlist retains only open and strengthened status rows', () => {
+  const {ctx, nodes} = projectionFixture();
+  const md = fs.readFileSync(path.join(root, 'watchlist/ACTIVE.md'), 'utf8');
+  ctx.renderWatchlist(md);
+  const table = ctx.parseMarkdownTable(md);
+  const statusIndex = table.headers.indexOf('Status');
+  assert.ok(statusIndex >= 0);
+  const expected = table.rows.filter(row => !/^CLOSED\b/i.test(row[statusIndex]) && /(?:^|[\s/])(?:OPEN|STRENGTHENED)(?=$|[\s/])/i.test(row[statusIndex])).slice(0, 12).map(row => row[0]);
+  const actual = [...nodes['watchlist-table-wrap'].innerHTML.matchAll(/<tr><td>([^<]+)<\/td>/g)].map(match => match[1]);
+  assert.deepEqual(actual, Array.from(expected));
+});
+
+test('missing or unreadable Watchlist is distinguishable from no open rows', () => {
+  const {ctx, nodes} = projectionFixture();
+  ctx.renderWatchlist(null);
+  assert.match(nodes['watchlist-table-wrap'].innerHTML, /UNAVAILABLE/);
+  ctx.renderWatchlist('| ID | Question | Status | Next evidence |\n|---|---|---|---|\n| C-1 | question | CLOSED | evidence |');
+  assert.match(nodes['watchlist-table-wrap'].innerHTML, /No open watchlist/);
+  assert.doesNotMatch(nodes['watchlist-table-wrap'].innerHTML, /UNAVAILABLE/);
+});
+
+test('watchlist transport failure is retained separately in context', async () => {
+  const {ctx} = projectionFixture();
+  ctx.latestDailyContext = async () => ({latest: '2026-12-27'});
+  ctx.fetchText = async (repo, file) => {
+    if (file === 'watchlist/ACTIVE.md') throw new Error('HTTP 503');
+    return '# Evidence fixture';
+  };
+  const result = await ctx.buildContext('fixture', {sha: 'a'.repeat(40)});
+  assert.equal(result.watchlistMd, null);
+});
+
+test('Twin card distinguishes fallback snapshot from current main', () => {
+  const {ctx, nodes} = projectionFixture();
+  const record = source => ({revision: {source, sha: 'a'.repeat(40), short: 'aaaaaaa'}, daily: {latest: '2026-12-27'}, weeklyLabel: '2026-W52', weeklyState: 'OPEN', monthlyLabel: '2026-12', monthlyState: 'OPEN', registryCutoff: '2026-12-27'});
+  ctx.renderTwin(record('api'), record('fallback'), 'china');
+  const html = nodes['twin-grid'].innerHTML;
+  assert.match(html, /main@aaaaaaa/);
+  assert.match(html, /fallback@aaaaaaa/);
+});
+
+test('scrolling tables provide keyboard focus, names and a valid governance link', () => {
+  const html = fs.readFileSync(path.join(root, 'docs/index.html'), 'utf8');
+  const css = fs.readFileSync(path.join(root, 'docs/styles.css'), 'utf8');
+  assert.match(html, /id="watchlist-table-wrap"[^>]+role="region"[^>]+aria-labelledby="watchlist-title"[^>]+tabindex="0"/);
+  assert.match(html, /id="source-table-wrap"[^>]+role="region"[^>]+aria-labelledby="sources-title"[^>]+tabindex="0"/);
+  assert.match(css, /\.table-wrap:focus-visible\s*\{/);
+  assert.match(html, /\/blob\/main\/governance\/TEN_REPOSITORY_CONTEXT\.md/);
+});
