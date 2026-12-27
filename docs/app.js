@@ -110,10 +110,18 @@ async function resolveRevision(r) {
   }
 }
 
+class HttpFetchError extends Error {
+  constructor(path, ref, status) {
+    super(`${path}@${String(ref).slice(0, 7)}: HTTP ${status}`);
+    this.name = 'HttpFetchError';
+    this.status = status;
+  }
+}
+
 async function fetchText(r, path, ref) {
   if (!ref) throw new Error(`${path}: missing pinned revision`);
   const response = await fetch(`${rawBase(r, ref)}${path}`, {cache: 'no-store'});
-  if (!response.ok) throw new Error(`${path}@${String(ref).slice(0, 7)}: HTTP ${response.status}`);
+  if (!response.ok) throw new HttpFetchError(path, ref, response.status);
   return response.text();
 }
 
@@ -147,18 +155,37 @@ function dailyIndexDates(markdown) {
   return [...new Set(dates)].sort();
 }
 
+function isRecognizedDailyIndex(markdown, year, month, mm) {
+  const heading = markdown.match(/^#\s+([^\r\n]+)$/m)?.[1]?.trim() || '';
+  const monthName = new Date(Date.UTC(year, month - 1, 1)).toLocaleString('en-US', {month:'long', timeZone:'UTC'});
+  const expected = new RegExp(`^(?:${year}-${mm}(?:[ \t]+(?:Global|China))?|${monthName}[ \t]+${year})[ \t]+Daily Index(?:[ \t]|$)`, 'i');
+  return expected.test(heading);
+}
+
 async function latestDailyContext(r, ref) {
   for (const {year, month} of monthCandidates()) {
     const mm = String(month).padStart(2, '0');
     const indexPath = `reports/daily/${year}/${mm}/README.md`;
+    let index;
     try {
-      const index = await fetchText(r, indexPath, ref);
-      // Only canonical local Daily links count; prose dates are not Daily records.
-      const unique = dailyIndexDates(index);
-      if (!unique.length) continue;
-      const latest = unique.at(-1);
-      return {year, month:mm, latest, dates:unique, index, indexPath};
-    } catch (_) {}
+      index = await fetchText(r, indexPath, ref);
+    } catch (error) {
+      // A transport failure is not evidence that the newest index is absent.
+      if (error instanceof HttpFetchError && error.status === 404) continue;
+      throw error;
+    }
+    // Only canonical local Daily links count; prose dates are not Daily records.
+    const unique = dailyIndexDates(index);
+    if (!unique.length) {
+      // A successfully read, recognizable empty month is distinct from arbitrary content.
+      if (isRecognizedDailyIndex(index, year, month, mm)) continue;
+      throw new Error(`${indexPath}: unrecognized or malformed Daily index`);
+    }
+    if (unique.some(date => !date.startsWith(`${year}-${mm}-`))) {
+      throw new Error(`${indexPath}: Daily link outside its owning month`);
+    }
+    const latest = unique.at(-1);
+    return {year, month:mm, latest, dates:unique, index, indexPath};
   }
   throw new Error('No canonical Daily rows could be read from the current monthly indexes.');
 }
