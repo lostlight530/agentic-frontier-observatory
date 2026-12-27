@@ -1,8 +1,8 @@
 # Independent GPT Governance — Deep-Space Router
 
-Status: current public recovery kernel  
-Calibration: 2026-09-17  
-Scope: cold-start recovery, maintenance/audit handoff, bounded repair, and delivery into the existing external-audit governance ledger
+> **Status:** current public recovery kernel  
+> **Calibration:** 2026-09-17  
+> **Scope:** cold-start recovery, maintenance/audit handoff, bounded repair, and delivery into the existing external-audit governance ledger
 
 This directory is the public entry point for a memoryless independent maintainer/reviewer. It does not replace `governance/external-audit/`, does not create a second audit cadence, and does not become research evidence.
 
@@ -139,6 +139,9 @@ A Draft PR is a review boundary, not proof of mergeability, execution success, s
 
 This is a forward interpretation correction for the Nov01–11, 2026 window, not a change to Native production, periodic-audit, or historical original PR evidence. See the [Nov01–11 original PR acceptance ledger](../../historical-audits/2026-11/2026-11-11-a1a2-effective-pr-acceptance-reconciliation.md).
 
+<details>
+<summary>Dated clarification details / 日期化说明明细</summary>
+
 - Independent A1 reviews the complete applicable MonthStart..N−1 corpus, including a per-file source, evidence and disposition decision; it is not a yesterday-only summary.
 - Independent A2 starts only after its original A1 is merged and fresh-read from main, and updates the complete MonthStart..N source/evidence/relationship version, not a Day N note.
 - Valid A1/A2 maintenance content includes relevant individual file judgments, source/path/blob SHA custody, evidence-index references, lineage relationships, dated source-status transitions, real contradiction tests, historical state inheritance, qualified NO_FOLLOW_UP and necessary structured coverage matrices.
@@ -152,6 +155,8 @@ This is a forward interpretation correction for the Nov01–11, 2026 window, not
 - D7/D10/D14/D30 are a separate audit plane; no additional periodic audit or native run is implied by this record.
 - W45 is closed, W46 is open and November remains open at this evidence cut; do not infer natural month closure.
 - In this repository 20 original Nov02–11 independent A1/A2 PRs are merged, 17 with >=100 additions and 3 with numeric NOT_MET, subject to separately evidence-reviewed semantic validity.
+
+</details>
 
 ## Prospective ten-repository SOP vNext — repository-local execution bridge (2026-11-23)
 
