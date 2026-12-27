@@ -1,5 +1,12 @@
 # 2026-12 Global Daily Index
 
+## Current retained coverage — 2026-12-27 accepted AS_OF
+
+- [Integrated Daily](2026-12-27.md) / [facets](2026-12-27/README.md)
+- December OPEN; 27/31 dated artifacts retained at [91336f6d](https://github.com/lostlight530/agentic-frontier-observatory/commit/91336f6d04c94496f7183d03b5ccfb52abe1ef31), Dec27 partial; [W52 OPEN](../../../weekly/2026/2026-W52.md), 7/7 dated coverage only
+- Earlier checkpoints below remain historical, not the current projection
+
+
 ## Current retained coverage — 2026-12-26 AS_OF
 
 - [Integrated Daily](2026-12-26.md) / [facets](2026-12-26/README.md)
