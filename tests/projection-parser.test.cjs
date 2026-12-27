@@ -222,3 +222,51 @@ test('scrolling tables provide keyboard focus, names and a valid governance link
   assert.match(css, /\.table-wrap:focus-visible\s*\{/);
   assert.match(html, /\/blob\/main\/governance\/TEN_REPOSITORY_CONTEXT\.md/);
 });
+
+for (const useFallback of [false, true]) {
+  test('primary Daily transport failure keeps fixed source navigation and an explicit retry (fallback=' + useFallback + ')', async () => {
+    const html = fs.readFileSync(path.join(root, 'docs/index.html'), 'utf8');
+    const name = html.match(/data-repo="([^"]+)"/)[1];
+    const isChina = name === 'china-agentic-observatory';
+    const mode = isChina ? 'china' : 'global';
+    const twin = isChina ? 'agentic-frontier-observatory' : 'china-agentic-observatory';
+    const nodes = {};
+    const handlers = {};
+    const calls = [];
+    let reloaded = 0;
+    const sha = useFallback ? source.match(new RegExp("'" + name + "': '([a-f0-9]{40})'"))[1] : 'a'.repeat(40);
+    const ctx = {
+      document: {body: {dataset: {observatory: mode, repo: name, twinRepo: twin}},
+        getElementById: id => nodes[id] ||= {innerHTML: '', textContent: '', href: '#',
+          addEventListener: (type, handler) => {handlers[id + ':' + type] = handler;}}},
+      window: {location: {reload: () => {reloaded++;}}},
+      console: {error() {}, warn() {}},
+      fetch: async url => {
+        calls.push(url);
+        if (url.includes('api.github.com')) return useFallback ? {ok:false, status:503} : {ok:true, json: async () => ({commit: {sha}})};
+        if (url.endsWith('/2026/12/README.md')) return {ok:true, text: async () => '# 2026-12 Daily Index\n- [Fixture](2026-12-27.md)'};
+        if (url.endsWith('/2026-12-27.md')) return {ok:false, status:503};
+        return {ok:true, text: async () => '# Fixture'};
+      }
+    };
+    vm.createContext(ctx);
+    vm.runInContext(source, ctx);
+    ctx.monthCandidates = () => [{year:2026, month:12}];
+    await ctx.init();
+    const base = 'https://github.com/lostlight530/' + name;
+    assert.match(nodes['status-grid'].innerHTML, /UNAVAILABLE/);
+    assert.match(nodes['load-status'].innerHTML, /Primary projection unavailable/);
+    assert.ok(nodes['load-status'].innerHTML.includes(base + '/commit/' + sha));
+    assert.ok(nodes['load-status'].innerHTML.includes((useFallback ? 'fallback' : 'main') + '@' + sha.slice(0,7)));
+    assert.equal(nodes['latest-daily-link'].href, base + '/tree/' + sha + '/reports/daily');
+    assert.equal(nodes['weekly-link'].href, base + '/tree/' + sha + '/reports/weekly');
+    assert.equal(nodes['watchlist-link'].href, base + '/blob/' + sha + '/watchlist/ACTIVE.md');
+    assert.ok(nodes['latest-judgment'].innerHTML.includes(base + '/blob/' + sha + '/SOURCE_REGISTRY.md'));
+    assert.equal(nodes['source-search'].disabled, true);
+    assert.match(nodes['source-table-wrap'].innerHTML, /UNAVAILABLE/);
+    assert.ok(calls.filter(url => url.includes('raw.githubusercontent.com/lostlight530/' + name + '/')).every(url => url.includes('/' + sha + '/')));
+    assert.equal(typeof handlers['refresh-projection:click'], 'function');
+    handlers['refresh-projection:click']();
+    assert.equal(reloaded, 1);
+  });
+}
