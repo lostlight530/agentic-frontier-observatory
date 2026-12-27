@@ -1,5 +1,9 @@
 # 2026 Monthly Canonical Index
 
+## 2026-12-28｜月度迭代 / Monthly AS_OF
+
+[December](2026-12.md) OPEN：28/31候选日期、Dec28部分日；[W52](../../weekly/2026/2026-W52.md) FINAL with PARTIAL_DAY_GAPS，[W53](../../weekly/2026/2026-W53.md) OPEN 1/7；29–31 NOT_DUE
+
 ## 2026-12-28｜有界结算 / Bounded settlement
 
 [December](2026-12.md) OPEN：27/31 已保管日期；27日证据截止00:15:32上海时间；[W52](../../weekly/2026/2026-W52.md) FINAL with PARTIAL_DAY_GAPS；Dec28 当日尚未形成日度材料，29–31 NOT_DUE；未声明独立复现和外部验收

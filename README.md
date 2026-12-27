@@ -1,5 +1,11 @@
 # Agentic Frontier Observatory
 
+## Current observation / 当前观察 — 2026-12-28 AS_OF
+
+- [Integrated Daily](reports/daily/2026/12/2026-12-28.md) · [分面入口](reports/daily/2026/12/2026-12-28/README.md) — PARTIAL_DAY
+- [W52](reports/weekly/2026/2026-W52.md) FINAL with PARTIAL_DAY_GAPS; [W53](reports/weekly/2026/2026-W53.md) OPEN 1/7, four inherited H50 OPEN
+- [December](reports/monthly/2026/2026-12.md) OPEN 28/31 on candidate acceptance；29–31 NOT_DUE，不声明全日或独立验收
+
 ## Current observation / 当前观察 — 2026-12-28 bounded settlement
 
 - [Latest retained Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
