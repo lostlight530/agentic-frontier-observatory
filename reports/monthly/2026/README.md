@@ -1,5 +1,10 @@
 # 2026 Monthly Canonical Index
 
+## 2026-12-27｜当前主干回读 / Current accepted readback
+
+[December](2026-12.md) OPEN：在 [91336f6d](https://github.com/lostlight530/agentic-frontier-observatory/commit/91336f6d04c94496f7183d03b5ccfb52abe1ef31) 留存27/31日期，27日部分日，28–31 NOT_DUE；W49–51有界结算，[W52](../../weekly/2026/2026-W52.md) OPEN；不是自然月最终结算或独立验收。下列截点保留历史
+
+
 ## 2026-12-01｜当前月度路由
 - [November](2026-11.md): CLOSED_WITH_GAPS, 29 original dates + one retrospective content date；source/semantic quality limits remain
 - [December](2026-12.md): OPEN through Dec01 candidate；W49 crosses Nov30..Dec06 and remains OPEN
