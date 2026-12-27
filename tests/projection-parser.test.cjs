@@ -59,3 +59,96 @@ test('hypothesis summaries do not create rows or promote unknown statuses', () =
   assert.equal(item.status, 'UNVERIFIED');
   assert.equal(item.title, 'Named evidence gap');
 });
+
+function dailyContextFixture(responses) {
+  const calls = [];
+  const ctx = {
+    document: {body: {dataset: {observatory: 'global'}}},
+    console,
+    fetch: async url => {
+      const month = url.match(/reports\/daily\/2026\/(\d{2})\/README\.md$/)?.[1];
+      calls.push(month);
+      const item = responses[month];
+      if (!item) throw new Error('Unexpected monthly index request: ' + url);
+      if (item.error) throw item.error;
+      return {
+        ok: item.status === 200,
+        status: item.status,
+        text: async () => {
+          if (item.bodyError) throw item.bodyError;
+          return item.text || '';
+        }
+      };
+    }
+  };
+  vm.createContext(ctx);
+  vm.runInContext(source, ctx);
+  ctx.monthCandidates = () => [{year: 2026, month: 12}, {year: 2026, month: 11}];
+  return {ctx, calls};
+}
+
+const decemberIndex = fs.readFileSync(path.join(root, 'reports/daily/2026/12/README.md'), 'utf8');
+const novemberIndex = fs.readFileSync(path.join(root, 'reports/daily/2026/11/README.md'), 'utf8');
+const novemberSuccess = {status: 200, text: novemberIndex};
+const fixtureRepo = 'observatory-fixture';
+const fixtureRef = 'a'.repeat(40);
+
+test('the December 2026 index selects its latest canonical day without reading an older month', async () => {
+  const {ctx, calls} = dailyContextFixture({'12': {status: 200, text: decemberIndex}, '11': novemberSuccess});
+  const daily = await ctx.latestDailyContext(fixtureRepo, fixtureRef);
+  assert.equal(daily.latest, ctx.dailyIndexDates(decemberIndex).at(-1));
+  assert.ok(daily.dates.includes('2026-12-27'));
+  assert.deepEqual(calls, ['12']);
+});
+
+test('confirmed 404 allows fallback to the last retained canonical Daily', async () => {
+  const {ctx, calls} = dailyContextFixture({'12': {status: 404}, '11': novemberSuccess});
+  const daily = await ctx.latestDailyContext(fixtureRepo, fixtureRef);
+  assert.equal(daily.latest, '2026-11-30');
+  assert.deepEqual(calls, ['12', '11']);
+});
+
+for (const heading of ['# 2026-12 Global Daily Index', '# December 2026 Daily Index / 十二月日报索引']) {
+  test('a successfully read empty canonical index allows fallback: ' + heading, async () => {
+    const {ctx, calls} = dailyContextFixture({'12': {status: 200, text: heading + '\n'}, '11': novemberSuccess});
+    const daily = await ctx.latestDailyContext(fixtureRepo, fixtureRef);
+    assert.equal(daily.latest, '2026-11-30');
+    assert.deepEqual(calls, ['12', '11']);
+  });
+}
+
+for (const status of [403, 429, 500, 503]) {
+  test('HTTP ' + status + ' on the newest index is unavailable, not fallback', async () => {
+    const {ctx, calls} = dailyContextFixture({'12': {status}, '11': novemberSuccess});
+    await assert.rejects(ctx.latestDailyContext(fixtureRepo, fixtureRef), error => error.status === status);
+    assert.deepEqual(calls, ['12']);
+  });
+}
+
+test('network or response body failure on the newest index must not mask it with an older month', async () => {
+  for (const latest of [{error: new Error('network unavailable')}, {status: 200, bodyError: new Error('body interrupted')}]) {
+    const {ctx, calls} = dailyContextFixture({'12': latest, '11': novemberSuccess});
+    await assert.rejects(ctx.latestDailyContext(fixtureRepo, fixtureRef), /network unavailable|body interrupted/);
+    assert.deepEqual(calls, ['12']);
+  }
+});
+
+test('unrecognized successful response is not proof of an empty month', async () => {
+  for (const response of ['<html>service unavailable</html>', '# 2026-11 Global Daily Index\n']) {
+    const {ctx, calls} = dailyContextFixture({'12': {status: 200, text: response}, '11': novemberSuccess});
+    await assert.rejects(ctx.latestDailyContext(fixtureRepo, fixtureRef), /unrecognized or malformed Daily index/);
+    assert.deepEqual(calls, ['12']);
+  }
+});
+
+test('a local date in the wrong month cannot masquerade as the latest Daily', async () => {
+  const {ctx, calls} = dailyContextFixture({'12': {status: 200, text: '# 2026-12 Global Daily Index\n- [wrong month](2026-11-30.md)'}, '11': novemberSuccess});
+  await assert.rejects(ctx.latestDailyContext(fixtureRepo, fixtureRef), /Daily link outside its owning month/);
+  assert.deepEqual(calls, ['12']);
+});
+
+test('all absent indexes remain unavailable', async () => {
+  const {ctx, calls} = dailyContextFixture({'12': {status: 404}, '11': {status: 404}});
+  await assert.rejects(ctx.latestDailyContext(fixtureRepo, fixtureRef), /No canonical Daily rows/);
+  assert.deepEqual(calls, ['12', '11']);
+});
