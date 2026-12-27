@@ -531,10 +531,29 @@ async function init() {
     installHeadRecheck();
   } catch (error) {
     console.error(error);
-    el('load-status').textContent = 'Primary projection unavailable';
+    const revision = pinnedPrimaryHead;
+    const ref = revision?.sha || 'main';
+    const snapshot = revision
+      ? `<a href="${githubCommit(repo, ref)}">${revision.source === 'fallback' ? 'fallback' : 'main'}@${escapeHtml(revision.short)} ↗</a>`
+      : `<a href="${githubRepo(repo)}">Repository (unverified revision) ↗</a>`;
+    const archive = name => `${githubRepo(repo)}/tree/${ref}/reports/${name}`;
+    const status = el('load-status');
+    status.innerHTML = `Primary projection unavailable · ${snapshot} <button type="button" id="refresh-projection">Retry projection ↻</button>`;
+    el('refresh-projection').addEventListener('click', () => window.location.reload());
     el('status-grid').innerHTML = `<div class="status-cell"><div class="status-label">State</div><div class="status-value">UNAVAILABLE</div><div class="status-sub">The primary repository snapshot could not be read; no state is inferred.</div></div>`;
     el('latest-title').textContent = 'Current projection unavailable';
-    el('latest-judgment').innerHTML = '<p class="error-note">The frontend could not resolve or read one coherent primary repository snapshot. Use the canonical repository links below; this UI does not substitute guessed state.</p>';
+    el('latest-judgment').innerHTML = `<p class="error-note">No coherent primary projection was loaded. Browse the ${revision ? 'pinned' : 'live, unverified'} repository sources directly or retry. <a class="source-link" href="${githubFile(repo, 'SOURCE_REGISTRY.md', ref)}">Source Registry ↗</a></p>`;
+    el('latest-daily-link').href = archive('daily');
+    el('latest-daily-link').textContent = 'Daily archive ↗';
+    el('weekly-link').href = archive('weekly');
+    el('weekly-link').textContent = 'Weekly archive ↗';
+    el('watchlist-link').href = githubFile(repo, 'watchlist/ACTIVE.md', ref);
+    el('source-search').disabled = true;
+    el('timeline-list').innerHTML = '<li class="empty-note">UNAVAILABLE</li>';
+    for (const id of ['hypothesis-list', 'workstream-grid', 'watchlist-table-wrap', 'source-table-wrap']) {
+      el(id).innerHTML = '<p class="empty-note">UNAVAILABLE</p>';
+    }
+    renderTwin(null, null, mode === 'global' ? 'china' : 'global');
   }
 }
 
