@@ -1,5 +1,10 @@
 # 2026-12 Global Daily Index
 
+## Current retained coverage — 2026-12-28 AS_OF
+
+- [2026-12-28 Integrated Daily](2026-12-28.md) · [分面入口](2026-12-28/README.md) — PARTIAL_DAY, cutoff 2026-12-27T17:04:52Z UTC / 2026-12-28 01:04:52 Asia/Shanghai
+- [W52 FINAL](../../../weekly/2026/2026-W52.md) with original gaps; [W53 OPEN](../../../weekly/2026/2026-W53.md) 1/7, December OPEN 28/31 on candidate acceptance；29–31 NOT_DUE
+
 ## Current retained coverage — 2026-12-28 bounded settlement
 
 - [Integrated Daily](2026-12-27.md) / [facets](2026-12-27/README.md)
