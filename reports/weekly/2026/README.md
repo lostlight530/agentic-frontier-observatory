@@ -1,5 +1,9 @@
 # 2026 Weekly Canonical Index / 2026 周报规范索引
 
+## 2026-12-29｜周度进度 / Weekly AS_OF
+
+[W53](2026-W53.md) OPEN：2/7候选日期、Dec28与29部分日，四项 H50 OPEN；Dec30–Jan03 NOT_DUE，未自然周结算
+
 ## 2026-12-28｜周一开启 / Monday opening AS_OF
 
 [W53](2026-W53.md) OPEN：Dec28–Jan03，1/7候选日期，Dec28部分日；四项H50 OPEN；[W52](2026-W52.md) 有界 FINAL，保留原缺口
