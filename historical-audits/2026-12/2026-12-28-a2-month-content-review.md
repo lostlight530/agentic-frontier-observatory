@@ -361,3 +361,9 @@ The current review rechecks the accepted A1 and the relevant source relationship
 ## Acceptance boundary
 
 The numeric additions gate measures the original PR, not research quality. Delivery, service checks, execution validation and scientific acceptance remain separate. Missing evidence remains unknown; unchanged sources are inherited relationships, not repeated experiments.
+
+## Later evidence — 2026-12-28 Asia/Shanghai
+
+The integrated Daily distinguishes enumerating possible handoff targets for restoration from authorizing a resumed action. The separate empty-refresh-field comparator concerns retention, not permission. F1–F7 are facets of one observation; W52 settlement does not close W53 or December.
+
+Readback at `8ec8f0884da0a94b59bcb30c8c686983fdda4b3f`: [#489](https://github.com/lostlight530/agentic-frontier-observatory/pull/489), [#490](https://github.com/lostlight530/agentic-frontier-observatory/pull/490). These later deliveries extend the evidence available after the cutoff, not the original register or execution credit. The original ordering remains PARTIAL; no independent rerun is claimed.
