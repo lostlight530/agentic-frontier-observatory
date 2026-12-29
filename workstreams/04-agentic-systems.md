@@ -68,23 +68,17 @@ The [F4 runtime and protocol evidence cases](./evidence-cases/F4_AGENT_RUNTIME_I
 
 They are bounded **research methods**, not claims of observed current vendor behavior, future source/endpoint checks must retain revision-matched traces
 
-## Historical mechanism crosswalk / 历史机制比较：不同恢复对象
+## Source-bounded recovery objects / 恢复对象的证据边界
 
-A release can improve one recovery surface while leaving another untouched. Four archived Special studies expose different failure domains; a single "durable execution" score would conceal the differences
+The following retained Special records were rechecked on November 27, 2026 according to their original metadata. Their event attribution dates are not the date of this documentary comparison
 
-| Historical evidence (original observation boundary retained) | Recovery object | Support from the record | Separate evidence needed |
-| --- | --- | --- | --- |
-| [A2A JS 1.3.0, 2026-09-29](../reports/weekly/2026/2026-09-29-special-a2a-js-database-store-contract.md) | Database-backed task and push stores | SDK release notes identify storage implementations | Store transaction identity, crash/restart trace, external effect status |
-| [A2A Python 1.2.3, 2026-10-19](../reports/weekly/2026/2026-10-19-special-a2a-python-lifecycle-cleanup.md) | Stream producer, active task and push failure isolation | Release notes identify lifecycle cleanup changes | Cleanup versus pending effect/notification receipts; cross-SDK exchange |
-| [AgentCore Runtime V2, 2026-11-12](../reports/weekly/2026/2026-11-12-special-agentcore-v2-default-runtime.md) | Initialized runtime snapshot | Publisher describes default runtime and initialization snapshots | Per-task identity, runtime version, restart state and unresolved effects |
-| [Agents SDK alpha.2, 2026-11-23](../reports/weekly/2026/2026-11-23-special-agents-sdk-alpha2-checkpoint-approval.md) | RunState serialization and pending approval | Prerelease describes cross-worker recovery and asymmetric compatibility | Reader/writer version, restored decision scope/expiry, effect receipt and mixed-version failure trace |
+| Retained record | Object reported by issuer | Validation absent in original record |
+| --- | --- | --- |
+| [A2A JS v1.3.0](../reports/weekly/2026/2026-09-29-special-a2a-js-database-store-contract.md) · Sep 29 | Database-backed Task and push-notification stores, PR #756 | Database migration, fault injection, cross-SDK TCK, webhook idempotency |
+| [A2A Python v1.2.3](../reports/weekly/2026/2026-10-19-special-a2a-python-lifecycle-cleanup.md) · Oct 19 | Push failure isolation, stream producer and ActiveTask cleanup; notes mark Oct 17, GitHub publication Oct 19 | SDK run, fault injection, cross-language consistency |
+| [AgentCore V2](../reports/weekly/2026/2026-11-12-special-agentcore-v2-default-runtime.md) · Nov 12 | Default runtime for newly created runtimes and initialization snapshots; existing runtimes retain version until migration | Independent deployment, measured startup latency, migration of existing runtimes |
+| [OpenAI Agents SDK v1.0.0-alpha.2](../reports/weekly/2026/2026-11-23-special-agents-sdk-alpha2-checkpoint-approval.md) · Nov 23 | Prerelease describes cross-worker session/pending approval recovery; reads RunState 1.22, writes 1.24; alpha.1 cannot read new snapshot | Package install, mixed-worker execution or concurrent-failure reproduction |
 
-A snapshot may restart code without restoring task state; a task store may restore a pending write without knowing whether the external effect already committed; a restored approval object may have expired. Two independent SDK release notes are not a two-party interoperability trial, and the same producer's separate feature announcements are not independent measurements
+These are different published mechanism claims, not one measured recovery property. JS/Python SDK records concern distinct implementations within the A2A project; no cross-SDK interoperability is established. V2 initialization snapshot evidence does not establish durable task state; the approval prerelease's documented read/write version relation does not establish effects or completed migration. The four records remain source-bounded, and their original recheck date and no-run dispositions are preserved
 
-For comparison, retain `(runtime image/config, task/store identity, serialization reader+writer versions, approval decision+scope+expiry, effect operation id+sink receipt, delivery acknowledgement)`. Record continuity for each component; do not replace an unavailable component with a peer component's success. If a writer emits a new schema and an older worker cannot read it, the permissible conclusion is migration incompatibility, not proof of lost production data. If approval survives but the effect receipt does not, the task is unresolved until the authoritative sink can be reconciled
-
-**中文｜方法增量**：初始化环境快照、任务持久化、流生命周期清理、检查点和审批恢复是不同的技术对象；同一个系统可在某个层次保持连续，同时在另一层失去证据；比较必须保留运行时版本和配置、任务及存储身份、序列化读写版本、授权有效性、效果端操作身份及确认记录；不能用冷启动耗时评价任务恢复正确性，不能把 SDK 清理修复与另一语言的持久化特性合并成跨语言互操作结论
-
-若任务恢复而授权过期，状态连续性成立但继续执行待重新授权；若授权恢复而效果未知，应等待目标系统证据，不能从审批对象推出操作已完成；四份历史 Special 的证据时间、版本与原始结论不变，本节是可复用的比较方法，并非外部观察、测试、周报或历史补记
-
-**Evidence boundary:** retained records read at this repository baseline; external sources not freshly queried, endpoints not run, migration/interoperability tests `NOT_EXECUTED`
+四份历史材料分别对应存储、流及任务清理、初始化环境、检查点审批恢复；各自发布事件、证据日期和未执行验证范围独立保留，不从发布说明推断跨语言互操作、现有运行时迁移成功或实际效果完成，本次仅复核仓库保留的历史报告，未重新访问外部发行方或执行运行时
