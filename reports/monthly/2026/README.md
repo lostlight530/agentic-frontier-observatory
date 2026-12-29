@@ -70,6 +70,12 @@ That coverage count is repository observation coverage only. It does not imply 2
 September remains `OPEN`. Repository-native coverage is reconciled through 2026-09-27 with 27 real observation days. W39 is FINAL; 2026-09-28 through 2026-09-30 are future dates at this checkpoint and are not gaps.
 
 
+## October independent delivery reconciliation / 十月独立交付核对 — 2026-12-29
+
+- 2026-10-22 的原生 Daily 不等于当天独立 A1/A2：本次 GitHub PR 与留存路径检索未找到该日独立原始 PR 对，状态为 NOT_OBSERVED，不推断实际调度或执行结果
+- 2026-10-23 的独立 [A1 #181](https://github.com/lostlight530/agentic-frontier-observatory/pull/181) 已合并，其 N−1 截点为 10-22，包含 9 个该日新增原生源对象；随后 [A2 #182](https://github.com/lostlight530/agentic-frontier-observatory/pull/182) 已合并，映射截至 10-23 的 207 个源对象，并纳入 10-22 与 10-23 的材料
+- 两份实际原始记录：[A1 custody](../../../history/2026-10/2026-10-23-a1-native-evidence-custody.md) / [A2 relation](../../../history/2026-10/2026-10-23-a2-month-relation.md)；属于 10-23 交付，不能反算为 10-22 原始独立运行或双重计数，10 月原生覆盖、周度与月度结算不变
+
 ## 2026-10-01 natural-month successor calibration
 
 September current accounting state is `CLOSED_WITH_GAPS`: 29 retained same-day Dailies plus the explicit 2026-09-28 gap. The historical producer-native September Monthly file is not rewritten; its earlier OPEN wording remains point-in-time evidence under the merged A2 closure contract. October owns new observations from 2026-10-01 forward, while W40 continues independently across the month boundary.
