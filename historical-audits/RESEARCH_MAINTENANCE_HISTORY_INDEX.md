@@ -54,22 +54,20 @@
 
 ## 5. Historical collaboration and public product references / 历史协作与产品参考
 
-Historical research production outside the repository, independent maintenance, maintainer acceptance and automated publication remain separate roles / 外部科研生产、独立维护、维护者接受与自动发布是不同角色，产品名称不自动构成执行者身份证据
+- 本仓于2026-08-07成立，8月8日起形成F1–F7分面的综合日报；外部Agent周期科研与维护延续，9月起独立周审计、半月审计与后续A1/A2分开留存，维护者承担最终接受责任
+- 至少截至2026-10-14，GPT Web四组科研任务已明确包括双观察仓；该任务范围不同于逐次执行回执
 
-| Product or environment / 产品或环境 | Official entry and use case / 官方入口与案例 | Historical boundary / 历史归属 |
+| Product / 产品 | Official entry and use cases / 官方入口与案例 | Historical role / 历史职责 |
 | --- | --- | --- |
-| ChatGPT Web and Tasks | [ChatGPT](https://chatgpt.com/) · [Research use cases](https://openai.com/academy/research/) · [Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | 本仓外部科研与独立复核曾有公开登记，实际单次产品运行及调度身份仅按已留存证据判断 |
-| OpenAI Codex | [Codex](https://openai.com/codex/) · [How OpenAI uses Codex](https://openai.com/business/learn/how-openai-uses-codex/) | 独立工程协作产品参考，官方案例不构成特定历史PR的执行归属 |
-| ChatGPT Dot | [Introducing Dots](https://openai.com/index/introducing-dots/) · [Work and Codex handoff](https://developers.openai.com/training/walkthroughs/dots/work-and-codex) | ChatGPT中的协作与交接产品参考，不追溯赋予历史运行身份 |
-| GitHub Actions | [Official overview and examples](https://docs.github.com/en/actions/get-started/understand-github-actions) | 本仓历史真实自动化回执为Pages发布，非原生科研生产 |
-
-Official cases describe product capabilities, not independent verification of this repository / 官方案例仅为产品及用途参考，不作为本仓历史执行、科学验收或团队身份的替代证据
+| ChatGPT Web and Tasks | [ChatGPT](https://chatgpt.com/) · [Research use cases](https://openai.com/academy/research/) · [Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | 外部周期科研及独立维护；具体原始交付由历史记录确认 |
+| OpenAI Codex | [Codex](https://openai.com/codex/) · [How OpenAI uses Codex](https://openai.com/business/learn/how-openai-uses-codex/) | 官方工程协作参考，不追认未核实的历史执行者 |
+| ChatGPT Dot | [Introducing Dots](https://openai.com/index/introducing-dots/) · [Work and Codex handoff](https://developers.openai.com/training/walkthroughs/dots/work-and-codex) | 2026-12-29 在维护者授权下编制与交付本历史索引，属于后验维护，不计2–11月原始任务 |
+| GitHub Actions | [Official overview and examples](https://docs.github.com/en/actions/get-started/understand-github-actions) | 8–11月实际Pages运行359次（358成功、1取消），不是F1–F7科研生产 |
 
 ## 6. Execution environments and observed limitations / 执行环境与运行经验
 
-- Environment origin / 环境来源：ChatGPT Web/Tasks 由 OpenAI 托管对话与任务服务，按用户授权访问连接服务；Codex Web/Cloud 由 OpenAI 托管隔离项目工作区，仓库与工作环境由用户选择
-- Distinct execution surfaces / 独立执行环境：ChatGPT Dot 具有自己的云端计算机，并按用户授权使用连接服务；GitHub Actions 提供 GitHub 托管 runner，也支持自托管环境，不能凭产品能力反推本仓历史运行环境
-- Web research / 网页科研环境：历史记录保留网页访问与原始观察未核实范围；后续资料恢复不改变当时的证据截止点；不据此推断云端服务故障或产品根因
-- Cloud engineering / 云端工程环境：[Codex Cloud environment](https://help.openai.com/en/articles/20001545-using-codex-cloud)；连接、工具响应、执行、GitHub交付与验收为不同状态，无法获取原回执时保留 UNKNOWN 或 NOT_OBSERVED
-- GitHub access and delivery / GitHub连接与交付：读取或连接受限不能证明远端资料不存在，亦不证明历史任务未执行；仅以实际可核验的远端状态和公开回执确认交付
-- Historical evidence / 历史证据：无论云端或网页环境，不把超时、连接受限、未观察或后来恢复合并为相同状态；官方资料仅说明环境能力，不补写历史结果
+- Environment origin / 环境来源：ChatGPT Web/Tasks 为 OpenAI 托管对话与任务服务，按用户授权访问连接服务；Codex Web/[Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud) 提供 OpenAI 托管隔离项目工作区，仓库与环境由用户选择
+- Execution surfaces / 执行环境：ChatGPT Dot 具有自己的云端计算机与授权连接；GitHub Actions 提供 GitHub 托管 runner，也支持自托管环境，本仓已核公开自动化记录属于Pages发布
+- 原生科研恢复：9月28日、10月12日及11月16日后验恢复研究内容，未恢复对应原始执行证据；其中11月16日原始调度回执仍未知，11月原生日29/30
+- 网页科研超时或GitHub连接受限与报告交付是不同状态：后续读取或合并只能确认当时新取得的证据及远端交付，不反推原时点执行或故障根因
+- Scientific boundary / 科研边界：原始运行、事后修复、公开交付、独立验收分别判定；官方产品及案例不替代本仓实证
