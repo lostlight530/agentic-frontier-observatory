@@ -1,5 +1,10 @@
 # Agentic Frontier Observatory
 
+## 2026-12-30 AS_OF
+
+[Integrated Daily](reports/daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
+
+
 ## Current observation / 当前观察 — 2026-12-29 AS_OF
 
 - [Integrated Daily](reports/daily/2026/12/2026-12-29.md) · [分面入口](reports/daily/2026/12/2026-12-29/README.md) — PARTIAL_DAY

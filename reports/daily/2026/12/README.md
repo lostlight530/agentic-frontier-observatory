@@ -1,5 +1,10 @@
 # 2026-12 Global Daily Index
 
+## 2026-12-30 AS_OF
+
+[Integrated Daily](2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
+
+
 ## Current retained coverage — 2026-12-29 AS_OF
 
 - [Integrated Daily](2026-12-29.md) · [分面入口](2026-12-29/README.md) — PARTIAL_DAY；2026-12-28T16:18:41.775Z UTC / 2026-12-29 00:18:41 Asia/Shanghai

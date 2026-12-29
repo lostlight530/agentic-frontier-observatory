@@ -1,5 +1,10 @@
 # 2026 Monthly Canonical Index
 
+## 2026-12-30 AS_OF
+
+[Integrated Daily](../../daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
+
+
 ## 2026-12-29｜月度迭代 / Monthly AS_OF
 
 [December](2026-12.md) OPEN：29/31候选日期、Dec29部分日；[W53](../../weekly/2026/2026-W53.md) OPEN 2/7；30–31 NOT_DUE，原 W52 有界 FINAL 不变

@@ -1,5 +1,10 @@
 # 2026 Weekly Canonical Index / 2026 周报规范索引
 
+## 2026-12-30 AS_OF
+
+[Integrated Daily](../../daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
+
+
 ## 2026-12-29｜周度进度 / Weekly AS_OF
 
 [W53](2026-W53.md) OPEN：2/7候选日期、Dec28与29部分日，四项 H50 OPEN；Dec30–Jan03 NOT_DUE，未自然周结算
