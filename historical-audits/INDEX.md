@@ -1,5 +1,7 @@
 # Historical independent audit archive — agentic-frontier-observatory
 
+- [Research and Maintenance History Index / 科研与维护历史索引（2026-02–11）](RESEARCH_MAINTENANCE_HISTORY_INDEX.md)
+
 ## 2026-12-29 archive navigation — AS_OF
 
 29 logical dates of original independent A1/A2 documentary delivery (58 original records). The retained December 9 [A1 coverage successor](../history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a separate correction, not another original. Navigation only; no new execution, audit or scientific admission.
