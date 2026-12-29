@@ -67,6 +67,8 @@ Official cases describe product capabilities, not independent verification of th
 
 ## 6. Execution environments and observed limitations / 执行环境与运行经验
 
+- Environment origin / 环境来源：ChatGPT Web/Tasks 由 OpenAI 托管对话与任务服务，按用户授权访问连接服务；Codex Web/Cloud 由 OpenAI 托管隔离项目工作区，仓库与工作环境由用户选择
+- Distinct execution surfaces / 独立执行环境：ChatGPT Dot 具有自己的云端计算机，并按用户授权使用连接服务；GitHub Actions 提供 GitHub 托管 runner，也支持自托管环境，不能凭产品能力反推本仓历史运行环境
 - Web research / 网页科研环境：历史记录保留网页访问与原始观察未核实范围；后续资料恢复不改变当时的证据截止点；不据此推断云端服务故障或产品根因
 - Cloud engineering / 云端工程环境：[Codex Cloud environment](https://help.openai.com/en/articles/20001545-using-codex-cloud)；连接、工具响应、执行、GitHub交付与验收为不同状态，无法获取原回执时保留 UNKNOWN 或 NOT_OBSERVED
 - GitHub access and delivery / GitHub连接与交付：读取或连接受限不能证明远端资料不存在，亦不证明历史任务未执行；仅以实际可核验的远端状态和公开回执确认交付
