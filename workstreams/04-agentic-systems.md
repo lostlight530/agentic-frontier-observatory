@@ -67,3 +67,24 @@ Keep tool availability distinct from authorization to the resolved target, and r
 The [F4 runtime and protocol evidence cases](./evidence-cases/F4_AGENT_RUNTIME_INTEROP.md) specify concrete negative fixtures for discovery versus authorization, protocol handshake versus durable task state, effect-side idempotency, task cancellation versus compensation, version skew and source-repeated agreement
 
 They are bounded **research methods**, not claims of observed current vendor behavior, future source/endpoint checks must retain revision-matched traces
+
+## Historical mechanism crosswalk / 历史机制比较：不同恢复对象
+
+A release can improve one recovery surface while leaving another untouched. Four archived Special studies expose different failure domains; a single "durable execution" score would conceal the differences
+
+| Historical evidence (original observation boundary retained) | Recovery object | Support from the record | Separate evidence needed |
+| --- | --- | --- | --- |
+| [A2A JS 1.3.0, 2026-09-29](../reports/weekly/2026/2026-09-29-special-a2a-js-database-store-contract.md) | Database-backed task and push stores | SDK release notes identify storage implementations | Store transaction identity, crash/restart trace, external effect status |
+| [A2A Python 1.2.3, 2026-10-19](../reports/weekly/2026/2026-10-19-special-a2a-python-lifecycle-cleanup.md) | Stream producer, active task and push failure isolation | Release notes identify lifecycle cleanup changes | Cleanup versus pending effect/notification receipts; cross-SDK exchange |
+| [AgentCore Runtime V2, 2026-11-12](../reports/weekly/2026/2026-11-12-special-agentcore-v2-default-runtime.md) | Initialized runtime snapshot | Publisher describes default runtime and initialization snapshots | Per-task identity, runtime version, restart state and unresolved effects |
+| [Agents SDK alpha.2, 2026-11-23](../reports/weekly/2026/2026-11-23-special-agents-sdk-alpha2-checkpoint-approval.md) | RunState serialization and pending approval | Prerelease describes cross-worker recovery and asymmetric compatibility | Reader/writer version, restored decision scope/expiry, effect receipt and mixed-version failure trace |
+
+A snapshot may restart code without restoring task state; a task store may restore a pending write without knowing whether the external effect already committed; a restored approval object may have expired. Two independent SDK release notes are not a two-party interoperability trial, and the same producer's separate feature announcements are not independent measurements
+
+For comparison, retain `(runtime image/config, task/store identity, serialization reader+writer versions, approval decision+scope+expiry, effect operation id+sink receipt, delivery acknowledgement)`. Record continuity for each component; do not replace an unavailable component with a peer component's success. If a writer emits a new schema and an older worker cannot read it, the permissible conclusion is migration incompatibility, not proof of lost production data. If approval survives but the effect receipt does not, the task is unresolved until the authoritative sink can be reconciled
+
+**中文｜方法增量**：初始化环境快照、任务持久化、流生命周期清理、检查点和审批恢复是不同的技术对象；同一个系统可在某个层次保持连续，同时在另一层失去证据；比较必须保留运行时版本和配置、任务及存储身份、序列化读写版本、授权有效性、效果端操作身份及确认记录；不能用冷启动耗时评价任务恢复正确性，不能把 SDK 清理修复与另一语言的持久化特性合并成跨语言互操作结论
+
+若任务恢复而授权过期，状态连续性成立但继续执行待重新授权；若授权恢复而效果未知，应等待目标系统证据，不能从审批对象推出操作已完成；四份历史 Special 的证据时间、版本与原始结论不变，本节是可复用的比较方法，并非外部观察、测试、周报或历史补记
+
+**Evidence boundary:** retained records read at this repository baseline; external sources not freshly queried, endpoints not run, migration/interoperability tests `NOT_EXECUTED`
