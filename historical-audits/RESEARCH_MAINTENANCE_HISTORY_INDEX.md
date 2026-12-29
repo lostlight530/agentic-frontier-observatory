@@ -54,20 +54,12 @@
 
 ## 5. Historical collaboration and public product references / 历史协作与产品参考
 
-- 本仓于2026-08-07成立，8月8日起形成F1–F7分面的综合日报；外部Agent周期科研与维护延续，9月起独立周审计、半月审计与后续A1/A2分开留存，维护者承担最终接受责任 / Founded on 7 August 2026, the observatory adopted its integrated F1–F7 Daily format on 8 August. External Agent research and maintenance continued; weekly and semimonthly independent audits began in September, with subsequent A1/A2 records retained separately and acceptance reserved for the maintainer.
-- 至少截至2026-10-14，GPT Web四组科研任务已明确包括双观察仓；该任务范围不同于逐次执行回执 / By 14 October 2026 at the latest, the four ChatGPT Web research task groups included both observatories; task scope is not an individual execution receipt.
-
-| Product / 产品 | Official entry and use cases / 官方入口与案例 | Historical role / 历史职责 |
-| --- | --- | --- |
-| ChatGPT Web and Tasks | [ChatGPT](https://chatgpt.com/) · [Research use cases](https://openai.com/academy/research/) · [Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | 外部周期科研及独立维护；具体原始交付由历史记录确认 / External periodic research and independent maintenance; original deliveries are established by retained records. |
-| OpenAI Codex | [Codex](https://openai.com/codex/) · [How OpenAI uses Codex](https://openai.com/business/learn/how-openai-uses-codex/) | 官方工程协作参考，不追认未核实的历史执行者 / Official engineering collaboration reference, not retroactive attribution to an unverified historical executor. |
-| ChatGPT Dot | [Introducing Dots](https://openai.com/index/introducing-dots/) · [Work and Codex handoff](https://developers.openai.com/training/walkthroughs/dots/work-and-codex) | 2026-12-29 在维护者授权下编制与交付本历史索引，属于后验维护，不计2–11月原始任务 / On 29 December 2026, the Dot prepared and delivered this history index under maintainer authorization; this is retrospective maintenance, not an original February–November task. |
-| GitHub Actions | [Official overview and examples](https://docs.github.com/en/actions/get-started/understand-github-actions) | 8–11月实际Pages运行359次（358成功、1取消），不是F1–F7科研生产 / 359 Pages runs, 358 succeeded and one was cancelled from August to November; publication, not F1–F7 research production. |
+- 9月15日留存的W38独立审计登记 independent-gpt，未宣称原生生产已执行；至10月14日，GPT Web四组研究任务明确涵盖双观察仓，外部科研、独立维护与维护者接受分工明确 / The W38 audit retained on 15 September identifies independent-gpt without claiming Native execution; by 14 October, the four GPT Web research task groups included both observatories, with external research, independent maintenance and maintainer acceptance distinct.
+- [ChatGPT](https://chatgpt.com/) · [Research use cases](https://openai.com/academy/research/) · [Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
+- 12月29日经维护者授权，ChatGPT Dot 编制并交付本历史索引，属于后验维护，不计入2–11月生产 / On 29 December, the ChatGPT Dot prepared and delivered this index under maintainer authorization, outside the original February–November production period.
+- [Introducing Dots](https://openai.com/index/introducing-dots/) · [Official task handoff example](https://developers.openai.com/training/walkthroughs/dots/work-and-codex)
 
 ## 6. Execution environments and observed limitations / 执行环境与运行经验
 
-- Environment origin / 环境来源：ChatGPT Web/Tasks 为 OpenAI 托管对话与任务服务，按用户授权访问连接服务；Codex Web/[Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud) 提供 OpenAI 托管隔离项目工作区，仓库与环境由用户选择 / ChatGPT Web/Tasks uses OpenAI-hosted conversation and task services with user-authorized connections; Codex Web/Cloud provides an isolated OpenAI-hosted project workspace with user-selected repository and environment.
-- Execution surfaces / 执行环境：ChatGPT Dot 具有自己的云端计算机与授权连接；GitHub Actions 提供 GitHub 托管 runner，也支持自托管环境，本仓已核公开自动化记录属于Pages发布 / A ChatGPT Dot has its own cloud computer and authorized connections. GitHub Actions offers hosted runners and self-hosted alternatives; the verified public automation history here is Pages deployment.
-- 原生科研恢复：9月28日、10月12日及11月16日后验恢复研究内容，未恢复对应原始执行证据；其中11月16日原始调度回执仍未知，11月原生日29/30 / Research content for 28 September, 12 October and 16 November was recovered retrospectively, but original execution evidence was not recovered. The 16 November scheduler receipt remains unknown; November retains 29 of 30 original dates.
-- 网页科研超时或GitHub连接受限与报告交付是不同状态：后续读取或合并只能确认当时新取得的证据及远端交付，不反推原时点执行或故障根因 / Web research timeouts or limited GitHub connectivity are distinct from report delivery: later retrieval or merge supports only newly obtained evidence or the observed remote delivery, not prior execution or fault attribution.
-- Scientific boundary / 科研边界：原始运行、事后修复、公开交付、独立验收分别判定；官方产品及案例不替代本仓实证 / Original execution, retrospective repair, publication and independent acceptance are assessed separately; official products and use cases do not substitute for repository evidence.
+- 环境来源：OpenAI 托管 ChatGPT Web 对话及 Tasks 服务，借助用户授权连接；Dot 具有自有云端计算机，GitHub承载已交付研究记录 / ChatGPT Web and Tasks are OpenAI-hosted services with user-authorized connections; a Dot has its own cloud computer, while GitHub holds delivered research records.
+- 11月16日原生日报在11月19日形成事后完整研究包，原始调度回执仍未恢复，故11月原生日维持29/30；10月12日原生日缺口亦不因11月27日的文档重建而消失 / A complete Nov16 retrospective pack was produced on Nov19, but the original scheduler receipt remains unrecovered, so November retains 29/30 original dates. The Oct12 original gap likewise survives the Nov27 documentary reconstruction.
