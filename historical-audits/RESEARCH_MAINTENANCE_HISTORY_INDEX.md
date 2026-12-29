@@ -51,3 +51,15 @@
 - [D7 erratum](01-corrections-and-errata/2026-11-08--d7-observatory-contract--erratum.md) · [Periodic delivery reconciliation](01-corrections-and-errata/2026-11-30--periodic-delivery-and-cutoff--reconciliation.md)：维持实际日期、独立审计、AS_OF 与日终区别
 - File retention, producer declarations, observed execution, merge and scientific acceptance are separate / 文件留存、执行、合并与科研验收不能相互替代；本页不补未观察到的调度回执，不将缺失解释为零或失败
 - The current historical navigation owner is [INDEX.md](INDEX.md) / 返回原有历史档案入口，所有原始正文及修证记录保持原位置
+
+## 5. Historical collaboration and public product references / 历史协作与产品参考
+
+- 9月15日留存的W38独立审计登记 independent-gpt，未宣称原生生产已执行；至10月14日，GPT Web四组研究任务明确涵盖双观察仓，外部科研、独立维护与维护者接受分工明确 / The W38 audit retained on 15 September identifies independent-gpt without claiming Native execution; by 14 October, the four GPT Web research task groups included both observatories, with external research, independent maintenance and maintainer acceptance distinct.
+- [ChatGPT](https://chatgpt.com/) · [Research use cases](https://openai.com/academy/research/) · [Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
+- 12月29日经维护者授权，ChatGPT Dot 编制并交付本历史索引，属于后验维护，不计入2–11月生产 / On 29 December, the ChatGPT Dot prepared and delivered this index under maintainer authorization, outside the original February–November production period.
+- [Introducing Dots](https://openai.com/index/introducing-dots/) · [Official task handoff example](https://developers.openai.com/training/walkthroughs/dots/work-and-codex)
+
+## 6. Execution environments and observed limitations / 执行环境与运行经验
+
+- 环境来源：OpenAI 托管 ChatGPT Web 对话及 Tasks 服务，借助用户授权连接；Dot 具有自有云端计算机，GitHub承载已交付研究记录 / ChatGPT Web and Tasks are OpenAI-hosted services with user-authorized connections; a Dot has its own cloud computer, while GitHub holds delivered research records.
+- 11月16日原生日报在11月19日形成事后完整研究包，原始调度回执仍未恢复，故11月原生日维持29/30；10月12日原生日缺口亦不因11月27日的文档重建而消失 / A complete Nov16 retrospective pack was produced on Nov19, but the original scheduler receipt remains unrecovered, so November retains 29/30 original dates. The Oct12 original gap likewise survives the Nov27 documentary reconstruction.
