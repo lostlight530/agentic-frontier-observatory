@@ -2,6 +2,11 @@
 
 - [Research and Maintenance History Index / 科研与维护历史索引（2026-02–11）](RESEARCH_MAINTENANCE_HISTORY_INDEX.md)
 
+## 2026-12-31 archive navigation — AS_OF
+
+- Original dated [A1](2026-12/2026-12-31-a1-source-content-review.md) covers December 1–30 source content; [A2](2026-12/2026-12-31-a2-month-content-review.md) reviews December 1–31 retained record relationships. Both are separate from the earlier D30 phase audit and the Dec09 successor
+- December 31 is retained as a partial-day observation, W53 remains OPEN and December remains OPEN. Navigation does not add a new audit, execution or scientific admission
+
 ## 2026-12-30 archive navigation — AS_OF
 
 - Original dated [A1](2026-12/2026-12-30-a1-source-content-review.md) and [A2](2026-12/2026-12-30-a2-month-content-review.md); [D30 phase audit](2026-12/2026-12-30-d30-periodic-as-of.md) owns the bounded December 1–30 review at `2026-12-29T16:06:24.808Z` UTC
