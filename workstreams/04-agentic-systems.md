@@ -67,3 +67,18 @@ Keep tool availability distinct from authorization to the resolved target, and r
 The [F4 runtime and protocol evidence cases](./evidence-cases/F4_AGENT_RUNTIME_INTEROP.md) specify concrete negative fixtures for discovery versus authorization, protocol handshake versus durable task state, effect-side idempotency, task cancellation versus compensation, version skew and source-repeated agreement
 
 They are bounded **research methods**, not claims of observed current vendor behavior, future source/endpoint checks must retain revision-matched traces
+
+## Source-bounded recovery objects / 恢复对象的证据边界
+
+The following retained Special records were rechecked on November 27, 2026 according to their original metadata. Their event attribution dates are not the date of this documentary comparison
+
+| Retained record | Object reported by issuer | Validation absent in original record |
+| --- | --- | --- |
+| [A2A JS v1.3.0](../reports/weekly/2026/2026-09-29-special-a2a-js-database-store-contract.md) · Sep 29 | Database-backed Task and push-notification stores, PR #756 | Database migration, fault injection, cross-SDK TCK, webhook idempotency |
+| [A2A Python v1.2.3](../reports/weekly/2026/2026-10-19-special-a2a-python-lifecycle-cleanup.md) · Oct 19 | Push failure isolation, stream producer and ActiveTask cleanup; notes mark Oct 17, GitHub publication Oct 19 | SDK run, fault injection, cross-language consistency |
+| [AgentCore V2](../reports/weekly/2026/2026-11-12-special-agentcore-v2-default-runtime.md) · Nov 12 | Default runtime for newly created runtimes and initialization snapshots; existing runtimes retain version until migration | Independent deployment, measured startup latency, migration of existing runtimes |
+| [OpenAI Agents SDK v1.0.0-alpha.2](../reports/weekly/2026/2026-11-23-special-agents-sdk-alpha2-checkpoint-approval.md) · Nov 23 | Prerelease describes cross-worker session/pending approval recovery; reads RunState 1.22, writes 1.24; alpha.1 cannot read new snapshot | Package install, mixed-worker execution or concurrent-failure reproduction |
+
+These are different published mechanism claims, not one measured recovery property. JS/Python SDK records concern distinct implementations within the A2A project; no cross-SDK interoperability is established. V2 initialization snapshot evidence does not establish durable task state; the approval prerelease's documented read/write version relation does not establish effects or completed migration. The four records remain source-bounded, and their original recheck date and no-run dispositions are preserved
+
+四份历史材料分别对应存储、流及任务清理、初始化环境、检查点审批恢复；各自发布事件、证据日期和未执行验证范围独立保留，不从发布说明推断跨语言互操作、现有运行时迁移成功或实际效果完成，本次仅复核仓库保留的历史报告，未重新访问外部发行方或执行运行时
