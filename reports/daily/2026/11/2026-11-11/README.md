@@ -12,7 +12,7 @@
 
 - integrated_daily: [2026-11-11.md](../2026-11-11.md)
 - weekly_owner: [2026-W46 OPEN](../../../../weekly/2026/2026-W46.md)
-- monthly_owner: [2026-11 OPEN](../../../../monthly/2026-11.md)
+- monthly_owner: [2026-11 OPEN](../../../../monthly/2026/2026-11.md)
 - preflight_main_coverage: Nov01–10 ten merged native dates
 - current_proposal: Nov11 eleventh native date / not yet main
 - primary_delta: publisher-labeled Poppy 0.4 published release candidate，exact transition date UNVERIFIED

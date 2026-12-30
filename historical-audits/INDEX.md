@@ -2,6 +2,12 @@
 
 - [Research and Maintenance History Index / 科研与维护历史索引（2026-02–11）](RESEARCH_MAINTENANCE_HISTORY_INDEX.md)
 
+## 2026-12-30 archive navigation — AS_OF
+
+- Original dated [A1](2026-12/2026-12-30-a1-source-content-review.md) and [A2](2026-12/2026-12-30-a2-month-content-review.md); [D30 phase audit](2026-12/2026-12-30-d30-periodic-as-of.md) owns the bounded December 1–30 review at `2026-12-29T16:06:24.808Z` UTC
+- The D30 record retains 56 inherited and four freshly checked original A1/A2 receipts (60); the Dec09 successor remains separate. December 30/31 observed date coverage, W53 OPEN 3/7, December OPEN and Dec31 NOT_DUE at that cut
+- This is a navigation successor only; the December 29 AS_OF section below remains historical. Native execution, independent scientific acceptance and natural-month/year closure are not asserted
+
 ## 2026-12-29 archive navigation — AS_OF
 
 29 logical dates of original independent A1/A2 documentary delivery (58 original records). The retained December 9 [A1 coverage successor](../history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a separate correction, not another original. Navigation only; no new execution, audit or scientific admission.
