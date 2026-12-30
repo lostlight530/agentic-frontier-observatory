@@ -12,7 +12,7 @@
 
 - integrated_report: [2026-11-10.md](../2026-11-10.md)
 - weekly: [2026-W46 OPEN](../../../../weekly/2026/2026-W46.md)
-- monthly: [2026-11 OPEN](../../../../monthly/2026-11.md)
+- monthly: [2026-11 OPEN](../../../../monthly/2026/2026-11.md)
 - result: MATERIAL_DRAFT_SOURCE_REVISION / NO_INDEPENDENT_CONFORMANCE
 - delivery_state: producer proposal branch，NOT_MERGED until verified
 

@@ -14,7 +14,7 @@
 - integrated_report: [2026-11-09.md](../2026-11-09.md)
 - research_result: MATERIAL_RUNTIME_SOURCE_REVISION_AND_SCIENTIFIC_AGENT_DISCOVERY / NO_INDEPENDENT_CONFORMANCE
 - weekly_owner: [2026-W46 OPEN](../../../../weekly/2026/2026-W46.md)
-- monthly_owner: [2026-11 OPEN](../../../../monthly/2026-11.md)
+- monthly_owner: [2026-11 OPEN](../../../../monthly/2026/2026-11.md)
 
 | Workstream | Artifact | Observation |
 |---|---|---|

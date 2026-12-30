@@ -34,7 +34,7 @@ If a canonical source cannot be read, the interface shows `UNAVAILABLE` rather t
 
 ## Implementation
 
-The site is dependency-free static HTML/CSS/JavaScript. At bootstrap it resolves the current public `main` HEAD, pins every canonical Markdown read in that page session to that commit SHA, and renders one coherent bounded projection. Later `main` movement is detected with a throttled public HEAD recheck and is surfaced as a newer-snapshot notice; an already rendered snapshot is never hot-mutated across revisions.
+The site is dependency-free static HTML/CSS/JavaScript. At bootstrap it resolves the public `main` HEAD independently for the primary and twin repositories; a failed HEAD lookup may use that repository's configured pinned fallback revision, explicitly labelled as such. Canonical Markdown reads for each repository use its own resolved SHA; the two snapshots need not share a time or revision. The reader requires the integrated Daily and Source Registry for a repository context; unavailable Weekly, Monthly or Watchlist sources and missing primary workstream files retain their own unavailable states. An unavailable twin does not invalidate a readable primary context. The 15-minute minimum interval for HEAD rechecks limits polling; newer revisions are reported without hot-replacing the pinned projection. The existing [projection parser tests](../tests/projection-parser.test.cjs) cover the fallback label, watchlist failure and primary Daily failure, not live platform availability.
 
 No repository-specific GitHub Actions workflow is required by this presentation layer. For GitHub Pages, the intended publishing source is `main` + `/docs`; enabling or changing Pages is a repository setting and remains separate from research truth.
 

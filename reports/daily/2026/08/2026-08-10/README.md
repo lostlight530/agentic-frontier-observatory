@@ -15,4 +15,4 @@
 | F6 | [`F6-ecosystem-society.md`](./F6-ecosystem-society.md) | Consolidation and ecosystem plurality |
 | F7 | [`F7-synthesis.md`](./F7-synthesis.md) | Inward consolidation + outward standardization |
 
-Weekly task: [`2026-W33 Opening Brief`](../../weekly/2026/2026-W33.md)
+Weekly task: [`2026-W33 Opening Brief`](../../../../weekly/2026/2026-W33.md)

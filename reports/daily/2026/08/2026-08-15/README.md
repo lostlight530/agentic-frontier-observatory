@@ -15,4 +15,4 @@
 | F6 | [`F6-ecosystem-society.md`](./F6-ecosystem-society.md) | Organizational boundaries and accountability |
 | F7 | [`F7-synthesis.md`](./F7-synthesis.md) | W33 penultimate synthesis |
 
-Weekly task: [`2026-W33 Saturday Checkpoint`](../../../weekly/2026/2026-W33-2026-08-15-progress.md)
+Weekly task: [`2026-W33 Saturday Checkpoint`](../../../../weekly/2026/2026-W33-2026-08-15-progress.md)

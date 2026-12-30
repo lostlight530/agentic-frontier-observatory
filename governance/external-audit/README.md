@@ -2,7 +2,7 @@
 
 This directory is the repository-local governance ledger for independent external recovery, audit, counterevidence, reconciliation, and bounded repair.
 
-本目录是本仓库的外部独立治理证据层，用于恢复 current main、独立审计、反证、reconciliation 与有边界的最小修复。
+本目录是本仓库的外部独立治理证据层，用于恢复 current main、独立审计、反证、reconciliation 与有边界的最小修复
 
 It is **parallel to** the observatory research chain and does not become research evidence merely because it exists here.
 
