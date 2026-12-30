@@ -89,7 +89,7 @@ A read-only, Pages-ready research console lives under [`docs/`](./docs/). It pro
 
 The presentation layer does **not** own research state and does not create a second evidence database. Missing source data is shown as unavailable rather than inferred. See [`docs/README.md`](./docs/README.md) for the projection boundary and deployment notes.
 
-**Daily discovery / 日报发现边界：** the projection reader searches retained monthly indexes in order; a confirmed HTTP 404 or a successfully parsed empty canonical index permits fallback to an older index. HTTP 403/429/5xx, transport/body failure, an unrecognized index, or a date link outside its owning month do not permit fallback. These distinct paths are covered in [projection-parser.test.cjs](tests/projection-parser.test.cjs); they do not establish live GitHub availability
+**Daily discovery / 日报发现边界：** the projection reader searches at most four months starting with the current Asia/Shanghai month. A confirmed HTTP 404 or an empty index with a recognized monthly heading permits fallback. A nonempty index is evaluated by its canonical date links, not its heading; every extracted date must belong to that month. HTTP 403/429/5xx, transport/body failure, an empty index without a recognized heading, or a date link outside its owning month do not permit fallback. If all candidate indexes are absent or recognized-empty, discovery reports unavailable. See [projection-parser.test.cjs](tests/projection-parser.test.cjs) for the two-month fixture and error paths; it does not establish live GitHub availability
 
 仅在明确 404 或成功解析且无日报记录时回查较早月份；读取失败、索引格式异常及日期跨月时保留不可用状态，不能把旧日报误显示成当前最新日报
 
