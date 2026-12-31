@@ -89,7 +89,7 @@ Research outputs remain on their canonical time-ordered surfaces:
 - [Daily reports](./reports/daily/)
 - [Weekly research](./reports/weekly/)
 - [Monthly research](./reports/monthly/)
-- [Special research / 特殊事件专题](./reports/weekly/2026/README.md#special-research-inventory--2026-11-27-final-quantity-checkpoint) — 30 retained files as of Dec31: 23 individual topics and seven aggregate reconciliations; primary research month September 10, October 10, November 10
+- [Special research / 特殊事件专题](./reports/weekly/2026/README.md) — September–November retain 30 files (23 individual topics, seven aggregate reconciliations), ten per primary research month; December and subsequent inventory are maintained in the canonical index.
 - [Event ledger / 事件账本](./ledger/events/2026.jsonl) — structured event and observation records; not the Special file count
 
 ## Web Presentation / 展示层
