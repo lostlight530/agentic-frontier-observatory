@@ -74,3 +74,17 @@ The November 10 archived repository snapshot is `v2026.11-ten-day-evidence-check
 - Software-family concept DOI: [10.5281/zenodo.22791334](https://doi.org/10.5281/zenodo.22791334)
 
 The Zenodo version record identifies the exact GitHub tag as its source reference. This is an immutable 2026-11-10 snapshot; subsequent changes on `main` are not part of this archive. The concept DOI remains the software-family identifier and is intentionally distinct from the version DOI.
+
+## Additional verified archived versions — through 2026-12-20
+
+The five release identities below complete the ten version records currently linked from the [DataCite software-family record](https://api.datacite.org/dois/10.5281/zenodo.22791334). Each exact-version record identifies the family by `IsVersionOf`, and identifies its corresponding GitHub tag by `IsSupplementTo`; the remote tag refs were also checked. Dates below are DataCite Issued dates, not new research observation or deployment dates.
+
+| Tagged source release | DataCite Issued date | Version DOI |
+| --- | --- | --- |
+| [`v2026.10-30-evidence-snapshot`](https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.10-30-evidence-snapshot) | 2026-10-30 | [`10.5281/zenodo.23811387`](https://doi.org/10.5281/zenodo.23811387) |
+| [`v2026.11-twenty-day-evidence-checkpoint`](https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.11-twenty-day-evidence-checkpoint) | 2026-11-20 | [`10.5281/zenodo.24387220`](https://doi.org/10.5281/zenodo.24387220) |
+| [`v2026.11-30-evidence-checkpoint`](https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.11-30-evidence-checkpoint) | 2026-11-30 | [`10.5281/zenodo.24683503`](https://doi.org/10.5281/zenodo.24683503) |
+| [`v2026.12-10-d10-as-of-evidence-checkpoint`](https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint) | 2026-12-10 | [`10.5281/zenodo.25039002`](https://doi.org/10.5281/zenodo.25039002) |
+| [`v2026.12-20-d20-as-of-evidence-checkpoint`](https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.12-20-d20-as-of-evidence-checkpoint) | 2026-12-20 | [`10.5281/zenodo.25440796`](https://doi.org/10.5281/zenodo.25440796) |
+
+This is a documentation update to the release lineage, not a new archive, release, or claim that every intervening `main` revision has been archived.
