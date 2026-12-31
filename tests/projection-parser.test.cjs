@@ -270,3 +270,34 @@ for (const useFallback of [false, true]) {
     assert.equal(reloaded, 1);
   });
 }
+
+test('January first day retains ISO 2026-W53 and does not synthesize a monthly owner', async () => {
+  const {ctx} = projectionFixture();
+  const requests = [];
+  const ref = 'a'.repeat(40);
+  ctx.monthCandidates = () => [{year: 2027, month: 1}, {year: 2026, month: 12}];
+  const fixtures = new Map([
+    ['reports/daily/2027/01/README.md', '# 2027-01 Global Daily Index\\n- [January 1](2027-01-01.md)'],
+    ['reports/daily/2027/01/2027-01-01.md', '# January 1 partial-day research'],
+    ['reports/weekly/2026/2026-W53.md', '# 2026-W53 Global — Monday opening\\nWeekly state: OPEN\\n| Hypothesis | Status | Evidence/gap carried |\\n| --- | --- | --- |\\n| H50-1 | OPEN | Retained historical question |'],
+    ['SOURCE_REGISTRY.md', 'Updated through: **2026-12-27**'],
+    ['watchlist/ACTIVE.md', '# Active Watchlist']
+  ]);
+  ctx.fetchText = async (repo, file, requestedRef) => {
+    requests.push(file);
+    assert.equal(requestedRef, ref);
+    if (file === 'reports/monthly/2027/2027-01.md') throw new Error('HTTP 404');
+    assert.ok(fixtures.has(file), 'Unexpected source request: ' + file);
+    return fixtures.get(file);
+  };
+  const result = await ctx.buildContext('fixture', {sha: ref});
+  assert.equal(result.daily.latest, '2027-01-01');
+  assert.equal(result.weeklyPath, 'reports/weekly/2026/2026-W53.md');
+  assert.equal(result.weeklyLabel, '2026-W53');
+  assert.equal(result.weeklyState, 'OPEN');
+  assert.equal(result.monthlyLabel, '2027-01');
+  assert.equal(result.monthlyState, 'UNAVAILABLE');
+  assert.equal(ctx.parseHypotheses(result.weeklyMd)[0].status, 'OPEN');
+  assert.ok(!requests.includes('reports/daily/2026/12/README.md'));
+  assert.ok(!requests.includes('reports/weekly/2027/2027-W53.md'));
+});

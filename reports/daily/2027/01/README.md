@@ -6,7 +6,7 @@ January 2027 uses the existing canonical Daily and F1–F7 pack paths. This is a
 
 ## 2027-01-01 AS_OF
 
-- [Integrated Daily](2027-01-01.md) · [分面入口](2027-01-01/README.md) — PARTIAL_DAY; observation cutoff 2026-12-31T16:23:19Z UTC / 2027-01-01 00:23:19 Asia/Shanghai; W53 OPEN 5/7 candidate dates, no January monthly settlement; four H50 OPEN
+- [Integrated Daily](2027-01-01.md) · [分面入口](2027-01-01/README.md) — PARTIAL_DAY; observation cutoff 2026-12-31T16:23:19Z UTC / 2027-01-01 00:23:19 Asia/Shanghai; W53 OPEN 5/7 retained date identities after [Daily PR #521](https://github.com/lostlight530/agentic-frontier-observatory/pull/521) merged; no January monthly settlement; four H50 OPEN
 
 - [December 2026 Daily Index / 上月日报索引](../../2026/12/README.md)
 - [2026-W53 canonical weekly / 跨年周报](../../../weekly/2026/2026-W53.md) — January 1–3 belong to ISO week 2026-W53; continue the existing file without a duplicate

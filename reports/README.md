@@ -14,10 +14,11 @@ Monthly = long-horizon compression / correction
 
 Current navigation is maintained in the time-scoped canonical indexes instead of duplicated here:
 
-- [January 2027 Daily Index / 2027 年 1 月日报索引](./daily/2027/01/README.md) — directory handoff / 目录接续
+- [January 2027 Daily Index / 2027 年 1 月日报索引](./daily/2027/01/README.md) — retained Daily navigation / 日报导航
 - [2027 Weekly Canonical Index / 2027 周报规范索引](./weekly/2027/README.md)
 - [2027 Monthly Canonical Index / 2027 月报规范索引](./monthly/2027/README.md)
 - [December 2026 Daily Index / 2026 年 12 月日报索引](./daily/2026/12/README.md) — historical index / 历史索引
+- [November 2026 Daily Index / 2026 年 11 月日报索引](./daily/2026/11/README.md) · [October 2026](./daily/2026/10/README.md) · [August 2026](./daily/2026/08/README.md) — retained historical navigation
 - [`September 2026 Daily Index`](./daily/2026/09/README.md) — historical index / 历史索引
 - [`2026 Weekly Canonical Index`](./weekly/2026/README.md)
 - [`2026 Monthly Canonical Index`](./monthly/2026/README.md)
