@@ -4,7 +4,6 @@
 
 - [Integrated Daily](../../daily/2026/12/2026-12-31.md) — PARTIAL_DAY at original cutoff `2026-12-30T16:22:42Z` UTC
 - [W53](../../weekly/2026/2026-W53.md) OPEN 4/7 date identities, Jan01–03 NOT_DUE at that cutoff; [December](2026-12.md) OPEN 31/31 date identities, not complete days; four H50 remain OPEN
-- Earlier checkpoints retain their own recorded scope; no natural-week, natural-month or annual closure is implied
 
 ## 2026-12-30 AS_OF
 
