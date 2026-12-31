@@ -1,5 +1,12 @@
 # Agentic Frontier Observatory
 
+## 2026-12-31 AS_OF
+
+- [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
+- [W53](reports/weekly/2026/2026-W53.md) OPEN 4/7 candidate dates; Jan01–03 NOT_DUE at that cutoff; [W52](reports/weekly/2026/2026-W52.md) retains its bounded FINAL and gaps
+- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a natural-month/year settlement; four H50 remain OPEN
+- [Historical audit index](historical-audits/INDEX.md) — separate A1/A2 documentary coverage; earlier dated sections below retain their own cutoffs
+
 ## 2026-12-30 AS_OF
 
 [Integrated Daily](reports/daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
