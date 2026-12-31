@@ -1,5 +1,10 @@
 # 2026 Weekly Canonical Index / 2026 周报规范索引
 
+## 2026-12-31 AS_OF
+
+- [Integrated Daily](../../daily/2026/12/2026-12-31.md) — PARTIAL_DAY at original cutoff `2026-12-30T16:22:42Z` UTC
+- [W53](2026-W53.md) OPEN 4/7 date identities, Jan01–03 NOT_DUE at that cutoff; [December](../../monthly/2026/2026-12.md) OPEN 31/31 date identities, not complete days; four H50 remain OPEN
+
 ## 2026-12-30 AS_OF
 
 [Integrated Daily](../../daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
