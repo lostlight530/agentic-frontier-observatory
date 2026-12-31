@@ -38,6 +38,13 @@ The site is dependency-free static HTML/CSS/JavaScript. At bootstrap it resolves
 
 No repository-specific GitHub Actions workflow is required by this presentation layer. For GitHub Pages, the intended publishing source is `main` + `/docs`; enabling or changing Pages is a repository setting and remains separate from research truth.
 
+## Display bounds / 展示容量
+
+- **Timeline:** at most the 14 latest distinct local Daily date links from one discovered monthly index, shown in ascending date order and linked to the pinned repository revision; not a cross-month history or count of completed executions
+- **Watchlist:** in parsed row order, at most 12 rows whose `Status` contains OPEN or STRENGTHENED as a whitespace/slash-separated token, excluding any CLOSED token; only the first four columns are displayed
+- **Source Registry:** trim and lowercase the query, match the resulting text against the joined parsed cells, and display the first 40 matching rows in source order (empty query matches all parsed rows); the interface reports truncation when there are more. The Markdown parser treats the first pipe-delimited row as the header and admits later non-separator rows of equal width
+- These are display and parser boundaries, not research inclusion criteria: an omitted or unparsed row is not proof of absence or an evidence gap. Consult the linked [Daily indexes](../reports/daily/), [Watchlist](../watchlist/ACTIVE.md) and [Source Registry](../SOURCE_REGISTRY.md) for the actual records
+
 ## Accessibility
 
 The presentation uses native HTML landmarks and table semantics, visible keyboard focus, system light/dark preferences, and `prefers-reduced-motion`. Visual color is redundant with text labels for evidence and state.
