@@ -14,6 +14,10 @@
 
 - OpenAI: https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2
 
+## 2026-12-31 dated source clarification / 时间校准
+
+发行页当前显示 `2026-11-23T20:11:07Z`（Asia/Shanghai 11月24日04:11:07）；原文件11月23日归属对应 UTC 发行日期，仓内11月25日观察及账本记录使用独立时间面。固定 Special ID 与 W48/11月归属不变
+
 ## Bounded technical analysis / 系统机制
 
 审批与执行必须同时持久化并绑定版本、请求身份和决策作用域。读者先升级再升级写者可避免滚动部署的读失败；原子条件写入仍不等于外部效果exactly-once。
