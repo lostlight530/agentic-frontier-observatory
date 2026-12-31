@@ -1,64 +1,5 @@
 # Agentic Frontier Observatory
 
-## 2026-12-31 AS_OF
-
-- [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
-- [W53](reports/weekly/2026/2026-W53.md) OPEN 4/7 candidate dates; Jan01–03 NOT_DUE at that cutoff; [W52](reports/weekly/2026/2026-W52.md) retains its bounded FINAL and gaps
-- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a closed month; four H50 remain OPEN
-- [Historical audit index](historical-audits/INDEX.md) — separate A1/A2 documentary coverage; earlier dated sections below retain their own cutoffs
-
-## 2026-12-30 AS_OF
-
-[Integrated Daily](reports/daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
-
-
-## Current observation / 当前观察 — 2026-12-29 AS_OF
-
-- [Integrated Daily](reports/daily/2026/12/2026-12-29.md) · [分面入口](reports/daily/2026/12/2026-12-29/README.md) — PARTIAL_DAY
-- [W53](reports/weekly/2026/2026-W53.md) OPEN 2/7 on candidate acceptance，四项 H50 OPEN；[W52](reports/weekly/2026/2026-W52.md) 有界 FINAL 原缺口保留
-- [December](reports/monthly/2026/2026-12.md) OPEN 29/31 on candidate acceptance；30–31 NOT_DUE
-
-## Current observation / 当前观察 — 2026-12-28 AS_OF
-
-- [Integrated Daily](reports/daily/2026/12/2026-12-28.md) · [分面入口](reports/daily/2026/12/2026-12-28/README.md) — PARTIAL_DAY
-- [W52](reports/weekly/2026/2026-W52.md) FINAL with PARTIAL_DAY_GAPS; [W53](reports/weekly/2026/2026-W53.md) OPEN 1/7, four inherited H50 OPEN
-- [December](reports/monthly/2026/2026-12.md) OPEN 28/31 on candidate acceptance；29–31 NOT_DUE，不声明全日或独立验收
-
-## Current observation / 当前观察 — 2026-12-28 bounded settlement
-
-- [Latest retained Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
-- [W52 FINAL](reports/weekly/2026/2026-W52.md) with PARTIAL_DAY_GAPS: 7/7 dated artifacts, Dec27 cutoff 00:15:32 Asia/Shanghai; four H remain OPEN
-- [December OPEN](reports/monthly/2026/2026-12.md): 27/31 dated artifacts; Dec28 current day, 29–31 NOT_DUE. Bounded settlement does not imply new Daily, independent execution, external audit or accepted delivery
-
-## Current observation / 当前观察 — 2026-12-27 accepted AS_OF
-
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
-- [W51 bounded settlement](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md): 7/7 dated artifacts, Dec27 partial
-- [December current view](reports/monthly/2026/2026-12.md): 27/31 retained dated artifacts at [91336f6d](https://github.com/lostlight530/agentic-frontier-observatory/commit/91336f6d04c94496f7183d03b5ccfb52abe1ef31); Dec28–31 NOT_DUE; not a final settlement
-- Earlier dated checkpoints below retain their original observation and delivery states; subsequent presentation repairs do not change fixed original source identities
-
-
-
-## Current observation / 当前观察 — 2026-12-26 AS_OF
-
-- [Latest integrated Daily](reports/daily/2026/12/2026-12-26.md) · [分面入口](reports/daily/2026/12/2026-12-26/README.md)
-- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 FINAL, 7/7 dated records with partial-day gaps](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md)
-- [December current view](reports/monthly/2026/2026-12.md), OPEN; 26/31 retained dates in candidate tree, partial Dec26
-
-- [12 月 19 日后继：监督研究分母及纳入条件复核 / Oversight study denominator correction](history/2026-12/2026-12-19-oversight-denominator-successor.md)
-
-Earlier dated entries preserve evidence at their respective cutoffs
-
-
-## Historical observation entry — 2026-12-09 AS_OF
-- [Dec09 integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with F1–F7 coverage
-- [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 bounded settlement](reports/weekly/2026/2026-W50.md)
-- [December rolling view](reports/monthly/2026/2026-12.md): nine integrated Daily dates retained, latest AS_OF; month OPEN
-- Dec09 Daily accepted in [#399](https://github.com/lostlight530/agentic-frontier-observatory/pull/399) at 2026-12-09 01:43:45 UTC; [merge `f37db11`](https://github.com/lostlight530/agentic-frontier-observatory/commit/f37db119e728937e4c4211be14f113f38d93c24c) records repository acceptance, not full-day closure or independent validation
-- [Current source/index coverage successor](history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a correction, not Native production
-- Current routing does not retroactively alter old source or execution observations
-
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22791334.svg)](https://doi.org/10.5281/zenodo.22791334)
 
 ### 全球人工智能与智能体前沿观察站
@@ -69,6 +10,13 @@ Earlier dated entries preserve evidence at their respective cutoffs
 A bilingual, source-grounded observatory tracing artificial intelligence from its intellectual and computational roots to the agentic frontier across models, protocols, runtimes, evaluation, safety, governance, and ecosystems.
 
 This repository is an observatory, not a benchmark, deployment platform, product test bed, or capability-certification service.
+
+## 2026-12-31 AS_OF
+
+- [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
+- [W53](reports/weekly/2026/2026-W53.md) OPEN 4/7 retained date identities; Jan01–03 NOT_DUE at that cutoff; [W52](reports/weekly/2026/2026-W52.md) retains its bounded FINAL and gaps
+- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 retained date identities, not 31 complete days or a closed month; four H50 remain OPEN
+- [Historical audit index](historical-audits/INDEX.md) — separate A1/A2 documentary coverage; earlier dated sections below retain their own cutoffs
 
 ## Stable Research Entry Points / 长期研究入口
 
@@ -103,7 +51,7 @@ The presentation layer does **not** own research state and does not create a sec
 仅在明确 404 或成功解析且无日报记录时回查较早月份；读取失败、索引格式异常及日期跨月时保留不可用状态，不能把旧日报误显示成当前最新日报
 
 
-The web console discovers the current month and owning ISO week at runtime. Dated README checkpoints above preserve their observation cutoffs; the canonical report indexes, Source Registry and Watchlist own current research state.
+The web console discovers the current month and owning ISO week at runtime. Dated README checkpoints preserve their observation cutoffs; the canonical report indexes, Source Registry and Watchlist own current research state.
 
 ### Longitudinal display evidence / 长期研究阶段展示依据
 
@@ -189,12 +137,65 @@ MIT License
 
 [v2026.10-fourteen-day-evidence-checkpoint](https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.10-fourteen-day-evidence-checkpoint) is archived as [10.5281/zenodo.23365543](https://doi.org/10.5281/zenodo.23365543). For the software-family concept DOI, earlier versions and exact-checkpoint citation, see [Release and Archival Policy](RELEASE_POLICY.md).
 
-## 2026-12-10 current handoff
+## Historical observation checkpoints / 历史观察截点
+
+### 2026-12-30 AS_OF
+
+[Integrated Daily](reports/daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
+
+
+### Current observation / 当前观察 — 2026-12-29 AS_OF
+
+- [Integrated Daily](reports/daily/2026/12/2026-12-29.md) · [分面入口](reports/daily/2026/12/2026-12-29/README.md) — PARTIAL_DAY
+- [W53](reports/weekly/2026/2026-W53.md) OPEN 2/7 on candidate acceptance，四项 H50 OPEN；[W52](reports/weekly/2026/2026-W52.md) 有界 FINAL 原缺口保留
+- [December](reports/monthly/2026/2026-12.md) OPEN 29/31 on candidate acceptance；30–31 NOT_DUE
+
+### Current observation / 当前观察 — 2026-12-28 AS_OF
+
+- [Integrated Daily](reports/daily/2026/12/2026-12-28.md) · [分面入口](reports/daily/2026/12/2026-12-28/README.md) — PARTIAL_DAY
+- [W52](reports/weekly/2026/2026-W52.md) FINAL with PARTIAL_DAY_GAPS; [W53](reports/weekly/2026/2026-W53.md) OPEN 1/7, four inherited H50 OPEN
+- [December](reports/monthly/2026/2026-12.md) OPEN 28/31 on candidate acceptance；29–31 NOT_DUE，不声明全日或独立验收
+
+### Current observation / 当前观察 — 2026-12-28 bounded settlement
+
+- [Latest retained Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
+- [W52 FINAL](reports/weekly/2026/2026-W52.md) with PARTIAL_DAY_GAPS: 7/7 dated artifacts, Dec27 cutoff 00:15:32 Asia/Shanghai; four H remain OPEN
+- [December OPEN](reports/monthly/2026/2026-12.md): 27/31 dated artifacts; Dec28 current day, 29–31 NOT_DUE. Bounded settlement does not imply new Daily, independent execution, external audit or accepted delivery
+
+### Current observation / 当前观察 — 2026-12-27 accepted AS_OF
+
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-27.md) · [分面入口](reports/daily/2026/12/2026-12-27/README.md)
+- [W51 bounded settlement](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md): 7/7 dated artifacts, Dec27 partial
+- [December current view](reports/monthly/2026/2026-12.md): 27/31 retained dated artifacts at [91336f6d](https://github.com/lostlight530/agentic-frontier-observatory/commit/91336f6d04c94496f7183d03b5ccfb52abe1ef31); Dec28–31 NOT_DUE; not a final settlement
+- Earlier dated checkpoints below retain their original observation and delivery states; subsequent presentation repairs do not change fixed original source identities
+
+
+
+### Current observation / 当前观察 — 2026-12-26 AS_OF
+
+- [Latest integrated Daily](reports/daily/2026/12/2026-12-26.md) · [分面入口](reports/daily/2026/12/2026-12-26/README.md)
+- [W50 bounded settlement](reports/weekly/2026/2026-W50.md) · [W51 FINAL, 7/7 dated records with partial-day gaps](reports/weekly/2026/2026-W51.md) · [W52 OPEN](reports/weekly/2026/2026-W52.md)
+- [December current view](reports/monthly/2026/2026-12.md), OPEN; 26/31 retained dates in candidate tree, partial Dec26
+
+- [12 月 19 日后继：监督研究分母及纳入条件复核 / Oversight study denominator correction](history/2026-12/2026-12-19-oversight-denominator-successor.md)
+
+Earlier dated entries preserve evidence at their respective cutoffs
+
+
+### Historical observation entry — 2026-12-09 AS_OF
+- [Dec09 integrated Daily](reports/daily/2026/12/2026-12-09.md), one producer with F1–F7 coverage
+- [W49 settlement with OPEN gaps](reports/weekly/2026/2026-W49.md) · [W50 bounded settlement](reports/weekly/2026/2026-W50.md)
+- [December rolling view](reports/monthly/2026/2026-12.md): nine integrated Daily dates retained, latest AS_OF; month OPEN
+- Dec09 Daily accepted in [#399](https://github.com/lostlight530/agentic-frontier-observatory/pull/399) at 2026-12-09 01:43:45 UTC; [merge `f37db11`](https://github.com/lostlight530/agentic-frontier-observatory/commit/f37db119e728937e4c4211be14f113f38d93c24c) records repository acceptance, not full-day closure or independent validation
+- [Current source/index coverage successor](history/2026-12/2026-12-09-a1-index-coverage-successor.md) is a correction, not Native production
+- Current routing does not retroactively alter old source or execution observations
+
+### 2026-12-10 current handoff
 
 [Dec10 integrated Daily](reports/daily/2026/12/2026-12-10.md) retains F1–F7 coverage. One Daily; W50/December OPEN. Earlier dated routing remains its original cut.
 
 
-## 2026-12-12 AS_OF observation
+### 2026-12-12 AS_OF observation
 [Dec12 integrated Daily](reports/daily/2026/12/2026-12-12.md) — named source-object review and 7 facet handoffs, no new independent runtime evidence
 W50/December OPEN; twelve dated December Daily paths after acceptance, six W50 observation dates Dec07–12, not final settlement or independent replication count
 H50-3 unchanged/OPEN, no new registry ID or hypothesis promotion
