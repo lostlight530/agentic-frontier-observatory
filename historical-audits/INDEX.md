@@ -10,7 +10,8 @@
 ## 2027-01-01 archive navigation — AS_OF
 
 - Original [A1](2027-01/2027-01-01-a1-source-content-review.md): MONTH_START_EXCEPTION; January prior-day primary 0, 381 December register identities compared, 7 changed entries reread at `2026-12-31T16:29:57.892Z` UTC; current day excluded from primary admission
-- This navigation links the actual new audit; historical records and original cutoffs are unchanged
+- Original [A2](2027-01/2027-01-01-a2-month-content-review.md): January 1 PARTIAL_DAY, 7/7 canonical facet links, W53 OPEN 5/7, monthly navigation only; relation review `2026-12-31T16:32:06.748Z` UTC
+- This navigation links the actual new audits; historical records and original cutoffs are unchanged
 
 ## 2026-12-31 archive navigation — AS_OF
 
