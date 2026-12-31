@@ -277,9 +277,9 @@ test('January first day retains ISO 2026-W53 and does not synthesize a monthly o
   const ref = 'a'.repeat(40);
   ctx.monthCandidates = () => [{year: 2027, month: 1}, {year: 2026, month: 12}];
   const fixtures = new Map([
-    ['reports/daily/2027/01/README.md', '# 2027-01 Global Daily Index\\n- [January 1](2027-01-01.md)'],
+    ['reports/daily/2027/01/README.md', '# 2027-01 Global Daily Index\n- [January 1](2027-01-01.md)'],
     ['reports/daily/2027/01/2027-01-01.md', '# January 1 partial-day research'],
-    ['reports/weekly/2026/2026-W53.md', '# 2026-W53 Global — Monday opening\\nWeekly state: OPEN\\n| Hypothesis | Status | Evidence/gap carried |\\n| --- | --- | --- |\\n| H50-1 | OPEN | Retained historical question |'],
+    ['reports/weekly/2026/2026-W53.md', '# 2026-W53 Global — Monday opening\nWeekly state: OPEN\n| Hypothesis | Status | Evidence/gap carried |\n| --- | --- | --- |\n| H50-1 | OPEN | Retained historical question |'],
     ['SOURCE_REGISTRY.md', 'Updated through: **2026-12-27**'],
     ['watchlist/ACTIVE.md', '# Active Watchlist']
   ]);
