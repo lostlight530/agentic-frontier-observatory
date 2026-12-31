@@ -2,6 +2,11 @@
 
 - [Research and Maintenance History Index / 科研与维护历史索引（2026-02–11）](RESEARCH_MAINTENANCE_HISTORY_INDEX.md)
 
+## 2027-01 directory handoff / 2027 年 1 月目录接续
+
+- [January independent audit directory](2027-01/README.md) — navigation only; no A1/A2 or D-series audit result is created by this handoff
+- All historical cutoffs and original 2026 audit records below retain their identities and paths
+
 ## 2026-12-31 archive navigation — AS_OF
 
 - Original dated [A1](2026-12/2026-12-31-a1-source-content-review.md) / [#509](https://github.com/lostlight530/agentic-frontier-observatory/pull/509) covers December 1–30 source content (direct byte inspection `2026-12-30T16:27:26Z UTC`); [A2](2026-12/2026-12-31-a2-month-content-review.md) / [#510](https://github.com/lostlight530/agentic-frontier-observatory/pull/510) reviews December 1–31 retained record relationships (relation check `2026-12-30T16:30:06Z` UTC). Both are separate from the [D30 phase audit](2026-12/2026-12-30-d30-periodic-as-of.md) and [Dec09 successor](../history/2026-12/2026-12-09-a1-index-coverage-successor.md)
