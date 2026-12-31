@@ -141,7 +141,7 @@ These distinctions are research boundaries, not rankings or predictions.
 
 ## Publication and Citation / 出版与引用
 
-The DOI above identifies an archived software publication of this observatory. It provides a stable citation target for that archived publication.
+The DOI above is the software-family concept DOI, not the identifier of a single archived version or the current `main`. For an exact archived version, use the version DOI and corresponding tag/commit recorded in [Release Policy](RELEASE_POLICY.md).
 
 The repository's own DOI is **not** an observed-world source and is not independent corroboration for an external technology, organization, standard, product, or policy claim.
 
