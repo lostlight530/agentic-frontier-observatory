@@ -5,6 +5,23 @@
 - [Integrated Daily](../../daily/2026/12/2026-12-31.md) — PARTIAL_DAY at original cutoff `2026-12-30T16:22:42Z` UTC
 - [W53](2026-W53.md) OPEN 4/7 date identities, Jan01–03 NOT_DUE at that cutoff; [December](../../monthly/2026/2026-12.md) OPEN 31/31 date identities, not complete days; four H50 remain OPEN
 
+## Special research inventory — 2026-12-31 AS_OF
+
+December: 10 Special research files (5 individually anchored to fixed upstream changes plus 5 weekly-window aggregates). The December primary-month inventory extends the September–November 30-file inventory to 40 on this branch. Actual source recheck for all December Specials: 2026-12-31 Asia/Shanghai; publish/commit dates and Native Daily observation dates remain separate. W53 and December remain OPEN.
+
+| Event date / aggregation window (Asia/Shanghai) | Type | Special | Canonical weekly relation |
+| --- | --- | --- | --- |
+| 2026-12-05 | Individual | [ADK 中断恢复：节点输入的身份、位置与作用域](./2026-12-05-special-adk-resume-node-input.md) | [W49](2026-W49.md) |
+| 2026-12-06 | Individual | [Agents SDK 工具批次持久化：快路径与成员关系](./2026-12-06-special-agents-session-batch-membership.md) | [W49](2026-W49.md) |
+| 2026-12-24 | Individual | [ADK FunctionTool：预绑定参数与模型可控制的调用边界](./2026-12-24-special-adk-bound-tool-arguments.md) | [W52](2026-W52.md) |
+| 2026-12-27 | Individual | [vLLM Embedding：批次不变性、归一化精度与计算可复现](./2026-12-27-special-vllm-batch-invariant-pooling.md) | [W52](2026-W52.md) |
+| 2026-12-29 | Individual | [ADK 评测分母：非文本回合与显式空字符串的区别](./2026-12-29-special-adk-nontext-evaluation.md) | [W53](2026-W53.md) |
+| 2026-12-01..2026-12-06 | Aggregate | [W49聚合专题：沙箱归档容量、资源归属与写入完成](./2026-W49-2026-12-31-special-sandbox-resource-lifecycle-aggregate.md) | [W49](2026-W49.md) |
+| 2026-12-07..2026-12-13 | Aggregate | [W50聚合专题：待办状态、恢复资格与文件路径的权威性](./2026-W50-2026-12-31-special-pending-state-path-aggregate.md) | [W50](2026-W50.md) |
+| 2026-12-14..2026-12-20 | Aggregate | [W51聚合专题：工具调用合同、响应身份与客户端支持矩阵](./2026-W51-2026-12-31-special-tool-contract-client-support-aggregate.md) | [W51](2026-W51.md) |
+| 2026-12-21..2026-12-27 | Aggregate | [W52聚合专题：Wire 容量、会话保管、取消与用量口径](./2026-W52-2026-12-31-special-wire-session-outcome-accounting-aggregate.md) | [W52](2026-W52.md) |
+| 2026-12-28..2026-12-31 AS_OF | Aggregate | [W53聚合专题：可恢复状态、回放先后与设备测试适用性](./2026-W53-2026-12-31-special-replay-state-device-applicability-aggregate.md) | [W53](2026-W53.md) |
+
 ## 2026-12-30 AS_OF
 
 [Integrated Daily](../../daily/2026/12/2026-12-30.md) — PARTIAL_DAY 2026-12-29T16:04:40.809Z UTC; W53 OPEN 3/7 candidate dates; December OPEN 30/31; Dec31 NOT_DUE; four H50 OPEN, prior W52 bounded FINAL unchanged
@@ -46,7 +63,7 @@
 
 2026-11-27 post-merge projection: Native [PR #341](https://github.com/lostlight530/agentic-frontier-observatory/pull/341) actually merged at `25a02637b646cb3ee75695c073abccdb71090635`; current inspected main `a7796901cabe0cf4df3c0abfcfe149e72d9ef118`. W48 = 5/7 original Native, 28–29 NOT_DUE; November = 26/27 original Native, 28–30 NOT_DUE, OPEN. November 16 remains retrospective with zero original Native credit. Earlier proposed/NOT_MERGED wording below is retained solely as a historical producer checkpoint.
 
-Current proposal Special inventory: 10 September + 10 October + 10 November = 30; no extra canonical weekly files. Earlier index rows are historical checkpoints.
+Special inventory on this branch: September 10, October 10, November 10, December 10 = 40 files (not 40 external events). The November 27 baseline and earlier dated index rows remain historical checkpoints.
 
 ---
 
