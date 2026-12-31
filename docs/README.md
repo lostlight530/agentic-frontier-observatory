@@ -40,7 +40,10 @@ No repository-specific GitHub Actions workflow is required by this presentation 
 
 ## Display bounds / 展示容量
 
-The timeline shows at most the 14 latest date links from the discovered monthly index, not a cross-month history or a count of completed executions. The Watchlist shows at most 12 matching OPEN or STRENGTHENED table rows and excludes rows marked CLOSED. The Source Registry search matches text in parsed rows and displays at most 40 matches; the remaining matches are not evidence gaps. Follow the linked canonical sources for the complete records; these display limits are not research inclusion criteria.
+- **Timeline:** at most the 14 latest distinct local Daily date links from one discovered monthly index, shown in ascending date order and linked to the pinned repository revision; not a cross-month history or count of completed executions
+- **Watchlist:** in parsed row order, at most 12 rows whose `Status` contains OPEN or STRENGTHENED as a whitespace/slash-separated token, excluding any CLOSED token; only the first four columns are displayed
+- **Source Registry:** trim and lowercase the query, match the resulting text against the joined parsed cells, and display the first 40 matching rows in source order (empty query matches all parsed rows); the interface reports truncation when there are more. The Markdown parser treats the first pipe-delimited row as the header and admits later non-separator rows of equal width
+- These are display and parser boundaries, not research inclusion criteria: an omitted or unparsed row is not proof of absence or an evidence gap. Consult the linked [Daily indexes](../reports/daily/), [Watchlist](../watchlist/ACTIVE.md) and [Source Registry](../SOURCE_REGISTRY.md) for the actual records
 
 ## Accessibility
 
