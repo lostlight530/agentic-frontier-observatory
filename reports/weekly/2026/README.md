@@ -7,7 +7,7 @@
 
 ## Special research inventory — 2026-12-31 AS_OF
 
-December: 10 Special research files (5 individually anchored to fixed upstream changes plus 5 weekly-window aggregates). The December primary-month inventory extends the September–November 30-file inventory to 40 on this branch. Actual source recheck for all December Specials: 2026-12-31 Asia/Shanghai; publish/commit dates and Native Daily observation dates remain separate. W53 and December remain OPEN.
+December: 10 Special research files (5 individually anchored to fixed upstream changes plus 5 weekly-window aggregates). The December primary-month inventory extends the September–November 30-file inventory to 40 retained files. Actual source recheck for all December Specials: 2026-12-31 Asia/Shanghai; publish/commit dates and Native Daily observation dates remain separate. W53 and December remain OPEN.
 
 | Event date / aggregation window (Asia/Shanghai) | Type | Special | Canonical weekly relation |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ December: 10 Special research files (5 individually anchored to fixed upstream c
 
 2026-11-27 post-merge projection: Native [PR #341](https://github.com/lostlight530/agentic-frontier-observatory/pull/341) actually merged at `25a02637b646cb3ee75695c073abccdb71090635`; current inspected main `a7796901cabe0cf4df3c0abfcfe149e72d9ef118`. W48 = 5/7 original Native, 28–29 NOT_DUE; November = 26/27 original Native, 28–30 NOT_DUE, OPEN. November 16 remains retrospective with zero original Native credit. Earlier proposed/NOT_MERGED wording below is retained solely as a historical producer checkpoint.
 
-Special inventory on this branch: September 10, October 10, November 10, December 10 = 40 files (not 40 external events). The November 27 baseline and earlier dated index rows remain historical checkpoints.
+Current retained Special inventory: September 10, October 10, November 10, December 10 = 40 files (not 40 external events). The November 27 baseline and earlier dated index rows remain historical checkpoints.
 
 ---
 
