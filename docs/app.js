@@ -45,8 +45,8 @@ const cfg = CONFIG[mode];
 const el = id => document.getElementById(id);
 const API_BASE = `https://api.github.com/repos/${OWNER}`;
 const FALLBACK_REVISIONS = Object.freeze({
-  'china-agentic-observatory': '4cfde84041921eef8bee106e4bd1823509db0754',
-  'agentic-frontier-observatory': '98b84716243fbbcbe850a57376d337dcfde446a7'
+  'china-agentic-observatory': '8a510e0421fa3715f2ef067b439828d4c95090ca',
+  'agentic-frontier-observatory': '288eb16c213a2925c21c28b864820a3c1f225819'
 });
 const rawBase = (r, ref) => `https://raw.githubusercontent.com/${OWNER}/${r}/${ref}/`;
 const githubFile = (r, path, ref = 'main') => `https://github.com/${OWNER}/${r}/blob/${ref}/${path}`;

@@ -227,3 +227,14 @@ Current primary-month file count: September 10, October 10, November 10 = 30. 7 
 ## 2026-12-10 current handoff
 
 [Dec10 integrated Daily](../../daily/2026/12/2026-12-10.md) retains F1–F7 coverage. One Daily; W50/December OPEN. Earlier dated routing remains its original cut.
+
+## Retained canonical weekly files / 规范周报文件导航
+
+The list links the 22 existing ISO weekly owners W32–W53. It is a path inventory, not a new weekly settlement or a reinterpretation of any dated state; the 40 Special files remain separate.
+
+- [2026-W32](2026-W32.md) · [2026-W33](2026-W33.md) · [2026-W34](2026-W34.md) · [2026-W35](2026-W35.md)
+- [2026-W36](2026-W36.md) · [2026-W37](2026-W37.md) · [2026-W38](2026-W38.md) · [2026-W39](2026-W39.md)
+- [2026-W40](2026-W40.md) · [2026-W41](2026-W41.md) · [2026-W42](2026-W42.md) · [2026-W43](2026-W43.md)
+- [2026-W44](2026-W44.md) · [2026-W45](2026-W45.md) · [2026-W46](2026-W46.md) · [2026-W47](2026-W47.md)
+- [2026-W48](2026-W48.md) · [2026-W49](2026-W49.md) · [2026-W50](2026-W50.md) · [2026-W51](2026-W51.md)
+- [2026-W52](2026-W52.md) · [2026-W53](2026-W53.md)

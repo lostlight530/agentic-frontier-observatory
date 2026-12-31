@@ -121,3 +121,9 @@ Twelve native F1–F7 Daily packs are present for 2026-10-01..11 and 2026-10-13.
 ## 2026-12-10 current handoff
 
 [Dec10 integrated Daily](../../daily/2026/12/2026-12-10.md) retains F1–F7 coverage. One Daily; W50/December OPEN. Earlier dated routing remains its original cut.
+
+## Retained canonical monthly files / 规范月报文件导航
+
+These are the five existing 2026 month owners; the direct navigation does not add observations or change their recorded settlement states.
+
+- [2026-08](2026-08.md) · [2026-09](2026-09.md) · [2026-10](2026-10.md) · [2026-11](2026-11.md) · [2026-12](2026-12.md)
