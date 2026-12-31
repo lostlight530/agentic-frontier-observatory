@@ -12,8 +12,10 @@
 
 发行说明日期11月24日，GitHub/PyPI分发记录11月25日；版本说明聚焦模型采样、agent-to-agent streaming、工具调用校验和指令路由的稳定性修复。
 
-- Google ADK；PyPI: https://github.com/google/adk-python/releases/tag/v2.15.1
-- Google ADK；PyPI: https://pypi.org/project/google-adk/2.15.1/
+- Google ADK GitHub release: https://github.com/google/adk-python/releases/tag/v2.15.1
+- PyPI package: https://pypi.org/project/google-adk/2.15.1/
+
+2026-12-31 复核：发行页发布时点 `2026-11-25T01:01:43Z`；[PyPI version JSON](https://pypi.org/pypi/google-adk/2.15.1/json) 两个分发文件的 upload_time 分别为 `2026-11-25T01:45:19.649534Z` 与 `2026-11-25T01:45:21.621058Z`，发行及分发活动均发生在11月25日 UTC / Shanghai，与上文发行说明日期11月24日不同。
 
 ## Bounded technical analysis / 系统机制
 
