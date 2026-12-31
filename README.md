@@ -11,6 +11,12 @@ A bilingual, source-grounded observatory tracing artificial intelligence from it
 
 This repository is an observatory, not a benchmark, deployment platform, product test bed, or capability-certification service.
 
+## 2027 research directory handoff / 2027 科研目录接续
+
+- [Canonical report navigation / 规范报告索引](reports/README.md) · [January Daily / 1 月日报索引](reports/daily/2027/01/README.md) · [2027 Weekly / 周报索引](reports/weekly/2027/README.md) · [2027 Monthly / 月报索引](reports/monthly/2027/README.md)
+- [January independent audit directory / 1 月独立审计目录](historical-audits/2027-01/README.md); January 1–3 remain in [2026-W53](reports/weekly/2026/2026-W53.md)
+- Navigation only; no 2027 report, audit, execution, or settlement is asserted. The dated 2026 checkpoint below retains its original evidence boundary
+
 ## 2026-12-31 AS_OF
 
 - [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
@@ -37,8 +43,8 @@ Research outputs remain on their canonical time-ordered surfaces:
 - [Daily reports](./reports/daily/)
 - [Weekly research](./reports/weekly/)
 - [Monthly research](./reports/monthly/)
-- [Special research / 特殊事件专题](./reports/weekly/2026/README.md) — September–November retain 30 files (23 individual topics, seven aggregate reconciliations), ten per primary research month; December and subsequent inventory are maintained in the canonical index.
-- [Event ledger / 事件账本](./ledger/events/2026.jsonl) — structured event and observation records; not the Special file count
+- [2026 Special research / 2026 特殊事件专题](./reports/weekly/2026/README.md) — September–November retain 30 files (23 individual topics, seven aggregate reconciliations), ten per primary research month; December inventory remains in that year's index; 2027 special studies are registered on actual delivery in the new index.
+- [2026 event ledger / 2026 事件账本](./ledger/events/2026.jsonl) — structured event and observation records; not the Special file count
 
 ## Web Presentation / 展示层
 
