@@ -4,7 +4,7 @@
 
 - [Integrated Daily](reports/daily/2026/12/2026-12-31.md) · [Daily pack](reports/daily/2026/12/2026-12-31/README.md) — PARTIAL_DAY, observation cutoff `2026-12-30T16:22:42Z` UTC / Dec31 Asia/Shanghai
 - [W53](reports/weekly/2026/2026-W53.md) OPEN 4/7 candidate dates; Jan01–03 NOT_DUE at that cutoff; [W52](reports/weekly/2026/2026-W52.md) retains its bounded FINAL and gaps
-- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a natural-month/year settlement; four H50 remain OPEN
+- [December](reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a closed month; four H50 remain OPEN
 - [Historical audit index](historical-audits/INDEX.md) — separate A1/A2 documentary coverage; earlier dated sections below retain their own cutoffs
 
 ## 2026-12-30 AS_OF
@@ -89,10 +89,12 @@ Research outputs remain on their canonical time-ordered surfaces:
 - [Daily reports](./reports/daily/)
 - [Weekly research](./reports/weekly/)
 - [Monthly research](./reports/monthly/)
+- [Special research / 特殊事件专题](./reports/weekly/2026/README.md#special-research-inventory--2026-11-27-final-quantity-checkpoint) — 30 retained files as of Dec31: 23 individual topics and seven aggregate reconciliations; primary research month September 10, October 10, November 10
+- [Event ledger / 事件账本](./ledger/events/2026.jsonl) — structured event and observation records; not the Special file count
 
 ## Web Presentation / 展示层
 
-A read-only, Pages-ready research console lives under [`docs/`](./docs/). It projects the latest repository-native Daily, canonical Weekly/Monthly state, F1–F7 handoffs, Watchlist, Source Registry, and a bounded Twin Observatory lens from current `main`.
+The [live research console](https://lostlight530.github.io/agentic-frontier-observatory/) is a read-only GitHub Pages site sourced from [`docs/`](./docs/). It projects the latest repository-native Daily, canonical Weekly/Monthly state, F1–F7 handoffs, Watchlist, Source Registry, and a bounded Twin Observatory lens from a resolved `main` revision or explicitly labelled pinned fallback.
 
 The presentation layer does **not** own research state and does not create a second evidence database. Missing source data is shown as unavailable rather than inferred. See [`docs/README.md`](./docs/README.md) for the projection boundary and deployment notes.
 
@@ -101,7 +103,7 @@ The presentation layer does **not** own research state and does not create a sec
 仅在明确 404 或成功解析且无日报记录时回查较早月份；读取失败、索引格式异常及日期跨月时保留不可用状态，不能把旧日报误显示成当前最新日报
 
 
-The front page intentionally does not hard-code a current month, week, or latest conclusion. Current research state belongs to the canonical report indexes, Source Registry, and Watchlist so this README can remain a durable repository entry point.
+The web console discovers the current month and owning ISO week at runtime. Dated README checkpoints above preserve their observation cutoffs; the canonical report indexes, Source Registry and Watchlist own current research state.
 
 ### Longitudinal display evidence / 长期研究阶段展示依据
 
