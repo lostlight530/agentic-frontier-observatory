@@ -4,8 +4,9 @@
 
 ## 2026-12-31 archive navigation — AS_OF
 
-- Original dated [A1](2026-12/2026-12-31-a1-source-content-review.md) covers December 1–30 source content; [A2](2026-12/2026-12-31-a2-month-content-review.md) reviews December 1–31 retained record relationships. Both are separate from the earlier D30 phase audit and the Dec09 successor
-- December 31 is retained as a partial-day observation, W53 remains OPEN and December remains OPEN. Navigation does not add a new audit, execution or scientific admission
+- Original dated [A1](2026-12/2026-12-31-a1-source-content-review.md) / [#509](https://github.com/lostlight530/agentic-frontier-observatory/pull/509) covers December 1–30 source content (direct byte inspection `2026-12-30T16:27:26Z UTC`); [A2](2026-12/2026-12-31-a2-month-content-review.md) / [#510](https://github.com/lostlight530/agentic-frontier-observatory/pull/510) reviews December 1–31 retained record relationships (relation check `2026-12-30T16:30:06Z` UTC). Both are separate from the [D30 phase audit](2026-12/2026-12-30-d30-periodic-as-of.md) and [Dec09 successor](../history/2026-12/2026-12-09-a1-index-coverage-successor.md)
+- Owning surfaces: [Dec31 integrated Daily](../reports/daily/2026/12/2026-12-31.md) PARTIAL_DAY; [W53](../reports/weekly/2026/2026-W53.md) OPEN 4/7 candidate dates, Jan01–03 NOT_DUE at that cutoff; [December](../reports/monthly/2026/2026-12.md) OPEN 31/31 candidate date identities, not 31 complete days or a natural-month/year settlement
+- This is archive navigation only; no new audit, execution or scientific admission. Older AS_OF sections retain their originally recorded cutoffs
 
 ## 2026-12-30 archive navigation — AS_OF
 
