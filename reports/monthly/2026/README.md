@@ -1,5 +1,10 @@
 # 2026 Monthly Canonical Index
 
+## 2027-01-01｜December calendar/delivery settlement
+
+- [December](2026-12.md) CLOSED_WITH_GAPS: 31/31 retained dated records and packs, Dec31 partial-day observation cutoff; no full scientific coverage claim
+- [W53](../../weekly/2026/2026-W53.md) remains OPEN 5/7 at January 1; January dates are excluded from December; the original OPEN checkpoints below remain historical
+
 ## 2026-12-31 AS_OF
 
 - [Integrated Daily](../../daily/2026/12/2026-12-31.md) — PARTIAL_DAY at original cutoff `2026-12-30T16:22:42Z` UTC

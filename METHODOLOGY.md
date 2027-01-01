@@ -167,6 +167,12 @@ Durable doctrine becomes baseline only after surviving the applicable evidence a
 
 Aggregation does not create independent evidence by itself.
 
+### Selective event ledger / 选择性事件账本
+
+The [2026 event ledger](ledger/events/2026.jsonl) registers selected durable events and observations supported by a named source; it is not a complete Daily inventory or a requirement to create one row per day. An entry retains its unique event identifier, category, source, status and observation time; event, publication and effective dates remain separate when established. Unknown event dates are not inferred. Partition by observation year, creating a new annual ledger only when a qualifying observation is retained. Preserve existing rows and identify later corrections explicitly, rather than rewriting historical observations
+
+事件账本只纳入具名信源支持的具有长期定位意义的事件或观察，不承担逐日报告覆盖率；按观察年份分区，存在合格新记录时才建立对应年度账本，未知事件日期不补造
+
 ## 9. Correction and historical-record discipline / 修正与历史纪律
 
 - factual errors are corrected explicitly;

@@ -3,6 +3,10 @@
 > This is a living historical baseline, not a claim of exhaustive coverage.  
 > 这是一份持续更新的历史基线，不宣称穷尽全部人工智能史。
 
+**Scope clarification / 范围说明（2027-01-01）** — This is the August 2026 historical baseline; later observations belong to the [canonical reports](../reports/README.md) and [Source Registry](../SOURCE_REGISTRY.md). Dated factual corrections may be appended without extending the original historical window
+
+本文件保留截至2026年8月的历史基线，后续观察由规范报告与信源登记承载，不把后续记录回填为原历史观察
+
 ## 0｜Before the field had a name / 在“人工智能”命名之前
 
 ### 中文

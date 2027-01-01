@@ -29,10 +29,10 @@ The semimonthly audit independently refreshes GitHub truth and checks the weekly
 
 - root `README.md`;
 - `SCOPE.md`;
-- `ORIGIN.md`;
+- `history/ORIGIN.md`;
 - `METHODOLOGY.md`;
 - `TAXONOMY.md`;
-- `TEN_REPOSITORY_CONTEXT.md`;
+- `governance/TEN_REPOSITORY_CONTEXT.md`;
 - `CONTRIBUTING.md` and `SECURITY.md`;
 - Daily/Weekly/Monthly SOP surfaces for consistency with actual canonical paths and state.
 

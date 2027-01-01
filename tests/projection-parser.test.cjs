@@ -45,10 +45,11 @@ test('canonical weekly settlement stays separate from hypothesis dispositions', 
     assert.ok(hypotheses.every(item => item.status === 'OPEN'));
   }
 });
-test('December monthly is OPEN and historical November checkpoint does not mask settlement', () => {
-  for (const [month, status] of [['11', 'CLOSED_WITH_GAPS'], ['12', 'OPEN']]) {
+test('December calendar closure retains gaps and earlier OPEN checkpoints', () => {
+  for (const [month, status] of [['11', 'CLOSED_WITH_GAPS'], ['12', 'CLOSED_WITH_GAPS']]) {
     const text = fs.readFileSync(path.join(root, 'reports/monthly/2026/2026-' + month + '.md'), 'utf8');
     assert.equal(context.parseMonthlyState(text), status);
+    if (month === '12') assert.match(text, /Monthly state: OPEN/);
   }
   assert.equal(context.parseMonthlyState('## Monthly research\nDecember is an open question.'), 'UNVERIFIED');
 });
@@ -261,6 +262,7 @@ for (const useFallback of [false, true]) {
     assert.equal(nodes['latest-daily-link'].href, base + '/tree/' + sha + '/reports/daily');
     assert.equal(nodes['weekly-link'].href, base + '/tree/' + sha + '/reports/weekly');
     assert.equal(nodes['watchlist-link'].href, base + '/blob/' + sha + '/watchlist/ACTIVE.md');
+    assert.equal(nodes['registry-link'].href, base + '/blob/' + sha + '/SOURCE_REGISTRY.md');
     assert.ok(nodes['latest-judgment'].innerHTML.includes(base + '/blob/' + sha + '/SOURCE_REGISTRY.md'));
     assert.equal(nodes['source-search'].disabled, true);
     assert.match(nodes['source-table-wrap'].innerHTML, /UNAVAILABLE/);
