@@ -12,7 +12,7 @@
 ## 2027-01-02 archive navigation — AS_OF
 
 - Original [A1](2027-01/2027-01-02-a1-source-content-review.md) reviews Jan1 prior-day documentary unit, 9 primary blobs and inherited register custody; current Jan2 Daily explicitly excluded from A1 primary population.
-- A2 original pending fresh accepted A1 main; W53 OPEN, no January monthly settlement. Earlier records preserve original cutoffs.
+- Original [A2](2027-01/2027-01-02-a2-month-content-review.md) follows merged original A1 #530, fresh main and two January documentary units; all 7/7 facet relations per date checked. W53 OPEN, no January monthly settlement. Earlier records preserve original cutoffs.
 
 ## 2027-01-01 archive navigation — AS_OF
 

@@ -13,3 +13,5 @@ This is a navigation-only handoff to the existing month-scoped independent audit
 ## January 2 independent A1 / 1月2日独立 A1
 
 - [Original A1](2027-01-02-a1-source-content-review.md) — prior-day Jan1 primary content and exact historical identity review; current-day primary excluded. A2 requires accepted predecessor and fresh main.
+
+- [Original A2](2027-01-02-a2-month-content-review.md) — both January dates with accepted A1 #530 and fresh-main relation review; W53 OPEN 6/7, January monthly navigation only.
