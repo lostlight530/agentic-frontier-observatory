@@ -9,3 +9,7 @@ This is a navigation-only handoff to the existing month-scoped independent audit
 - [Original A1](2027-01-01-a1-source-content-review.md) · [PR #522](https://github.com/lostlight530/agentic-frontier-observatory/pull/522) — MONTH_START_EXCEPTION; January prior-day primary population 0; December source custody kept historical
 - [Original A2](2027-01-01-a2-month-content-review.md) · [PR #523](https://github.com/lostlight530/agentic-frontier-observatory/pull/523) — January 1 PARTIAL_DAY, 7/7 canonical facet relations, W53 OPEN 5/7 and no January monthly owner
 - This index links evidence already accepted; it is not an additional audit, D-series task, monthly settlement, or scientific execution receipt
+
+## January 2 independent A1 / 1月2日独立 A1
+
+- [Original A1](2027-01-02-a1-source-content-review.md) — prior-day Jan1 primary content and exact historical identity review; current-day primary excluded. A2 requires accepted predecessor and fresh main.

@@ -9,6 +9,11 @@
 - [January independent audit directory](2027-01/README.md) — navigation only; no A1/A2 or D-series audit result is created by this handoff
 - All historical cutoffs and original 2026 audit records below retain their identities and paths
 
+## 2027-01-02 archive navigation — AS_OF
+
+- Original [A1](2027-01/2027-01-02-a1-source-content-review.md) reviews Jan1 prior-day documentary unit, 9 primary blobs and inherited register custody; current Jan2 Daily explicitly excluded from A1 primary population.
+- A2 original pending fresh accepted A1 main; W53 OPEN, no January monthly settlement. Earlier records preserve original cutoffs.
+
 ## 2027-01-01 archive navigation — AS_OF
 
 - Original [A1](2027-01/2027-01-01-a1-source-content-review.md): MONTH_START_EXCEPTION; January prior-day primary 0, 381 December register identities compared, 7 changed entries reread at `2026-12-31T16:29:57.892Z` UTC; current day excluded from primary admission
