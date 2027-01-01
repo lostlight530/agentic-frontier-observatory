@@ -11,6 +11,12 @@ A bilingual, source-grounded observatory tracing artificial intelligence from it
 
 This repository is an observatory, not a benchmark, deployment platform, product test bed, or capability-certification service.
 
+## 2027-01-02 AS_OF
+
+- [Integrated Daily](reports/daily/2027/01/2027-01-02.md) · [Daily pack](reports/daily/2027/01/2027-01-02/README.md) — PARTIAL_DAY, observation cutoff `2027-01-01T16:02:09Z UTC / 2027-01-02 00:02:09 Asia/Shanghai`
+- [W53](reports/weekly/2026/2026-W53.md) OPEN 6/7 candidate date identities upon acceptance; Jan03 not due at this cutoff; H50 remain OPEN
+- [January monthly navigation](reports/monthly/2027/README.md) is navigation-only; December CLOSED_WITH_GAPS remains independent
+
 ## 2027-01-01 AS_OF
 
 - [Integrated Daily](reports/daily/2027/01/2027-01-01.md) · [Daily pack](reports/daily/2027/01/2027-01-01/README.md) — PARTIAL_DAY, observation cutoff `2026-12-31T16:23:19Z UTC / 2027-01-01 00:23:19 Asia/Shanghai`
