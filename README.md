@@ -57,6 +57,8 @@ Research outputs remain on their canonical time-ordered surfaces:
 
 The [live research console](https://lostlight530.github.io/agentic-frontier-observatory/) is a read-only GitHub Pages site sourced from [`docs/`](./docs/). It projects the latest repository-native Daily, canonical Weekly/Monthly state, F1–F7 handoffs, Watchlist, Source Registry, and a bounded Twin Observatory lens from a resolved `main` revision or explicitly labelled pinned fallback.
 
+The compact observation entry exposes the latest Daily and its cutoff, owning Weekly/Monthly state, and pinned source revision. An ISO-week evidence calendar and selectable F1–F7 reader lead to the underlying records. 所属周日历与分面选择只导航既有证据，不推断执行完成或改变科研状态
+
 The presentation layer does **not** own research state and does not create a second evidence database. Missing source data is shown as unavailable rather than inferred. See [`docs/README.md`](./docs/README.md) for the projection boundary and deployment notes.
 
 **Daily discovery / 日报发现边界：** the projection reader searches at most four months starting with the current Asia/Shanghai month. A confirmed HTTP 404 or an empty index with a recognized monthly heading permits fallback. A nonempty index is evaluated by its canonical date links, not its heading; every extracted date must belong to that month. HTTP 403/429/5xx, transport/body failure, an empty index without a recognized heading, or a date link outside its owning month do not permit fallback. If all candidate indexes are absent or recognized-empty, discovery reports unavailable. See [projection-parser.test.cjs](tests/projection-parser.test.cjs) for the two-month fixture and error paths; it does not establish live GitHub availability

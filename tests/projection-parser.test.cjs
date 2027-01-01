@@ -344,3 +344,64 @@ test('monthly projection links only a loaded source at its own pinned revision',
   assert.ok(!nodes['twin-grid'].innerHTML.includes(januaryPath));
   assert.ok(nodes['twin-grid'].innerHTML.includes(sourceUrl(twinRepo, twinRef)));
 });
+
+
+test('owning-week calendar preserves cross-year explicit statuses without inferring from missing dates', () => {
+  const weekly = '# 2026-W53\nRetained date coverage: 5/7 candidate dates; Dec28–31 retain original partial-day gaps, Jan1 PARTIAL_DAY and Jan2–3 NOT_DUE at this cutoff\n\n' +
+    '| Date and facets | Original UTC cutoff | Status | Evidence boundary |\n| --- | --- | --- | --- |\n' +
+    '| [2026-12-28](../../daily/2026/12/2026-12-28.md) | 2026-12-27T16:00:00Z | PARTIAL_DAY | bounded |\n' +
+    '| [2026-12-31](../../daily/2026/12/2026-12-31.md) | 2026-12-30T16:00:00Z | PARTIAL_DAY | bounded |\n\n' +
+    'Retained date coverage: Jan1–3 NOT_DUE at earlier cutoff';
+  const daily = {latest:'2027-01-01', dates:['2027-01-01']};
+  const calendar = context.owningWeekCalendar({daily, dailyMd:'Status: BOUNDED_DOCUMENTARY_REVIEW / PARTIAL_DAY', weeklyMd:weekly});
+  assert.equal(calendar.days.map(d=>d.date).join(','), '2026-12-28,2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03');
+  assert.equal(calendar.days.map(d=>d.state).join(','), 'PARTIAL_DAY,,,PARTIAL_DAY,PARTIAL_DAY,NOT_DUE,NOT_DUE');
+  assert.equal(calendar.days.map(d=>String(d.linked)).join(','), 'true,false,false,true,true,false,false');
+  assert.equal(calendar.days.filter(d=>d.current).length, 1);
+  const noWeekly = context.owningWeekCalendar({daily, dailyMd:'A future day may be NOT_DUE'});
+  assert.ok(noWeekly.days.every(d=>!d.state));
+});
+
+test('calendar links only discovered source identities and renders explicit retained coverage', () => {
+  const {ctx, nodes} = projectionFixture();
+  ctx.renderTimeline({
+    daily:{latest:'2027-01-01', dates:['2027-01-01']},
+    dailyMd:'Status: PARTIAL_DAY\nObservation cutoff: 2026-12-31T16:00:00Z',
+    weeklyMd:'Retained date coverage: Jan1 PARTIAL_DAY and Jan2–3 NOT_DUE',
+    revision:{sha:'a'.repeat(40)}
+  });
+  const html = nodes['week-calendar'].innerHTML;
+  assert.match(html, /PARTIAL_DAY/);
+  assert.match(html, /NOT_DUE/);
+  assert.equal((html.match(/<a href=/g)||[]).length,1);
+  assert.ok(html.includes('/blob/'+'a'.repeat(40)+'/reports/daily/2027/01/2027-01-01.md'));
+  assert.match(nodes['week-coverage'].textContent,/Jan2–3 NOT_DUE/);
+  assert.equal(ctx.observationCutoff('Observation cutoff: 2026-12-31T16:00:00Z'),'2026-12-31T16:00:00Z');
+});
+
+test('workstream selection keeps pinned source links, unavailable state, and native selection semantics', async () => {
+  const {ctx,nodes} = projectionFixture();
+  const ids = ['F1','F2','F3','F4','F5','F6','F7'];
+  const handlers = {};
+  const buttons = ids.map((id,i)=>({dataset:{workstream:id}, pressed:i===0, addEventListener(type,fn){handlers[id+':'+type]=fn},setAttribute(name,value){if(name==='aria-pressed')this.pressed=value==='true'}}));
+  nodes['workstream-grid'] = {innerHTML:'',querySelectorAll(){return buttons}};
+  ctx.fetchText = async (_repo,path,ref)=>{
+    assert.equal(ref,'b'.repeat(40));
+    if (path.endsWith('F2-models-algorithms.md')) throw new Error('source unavailable');
+    return '# F1 — Fixture\n\n## 0｜Bounded handoff\n\nRetained excerpt';
+  };
+  await ctx.renderWorkstreams({year:'2027',month:'01',latest:'2027-01-01'},{sha:'b'.repeat(40)});
+  const initial = nodes['workstream-grid'].innerHTML;
+  assert.equal((initial.match(/data-workstream=/g)||[]).length,7);
+  assert.match(initial,/aria-controls="workstream-detail"/);
+  assert.match(initial,/Retained excerpt/);
+  handlers['F2:click']();
+  assert.ok(buttons[1].pressed && buttons.filter(b=>b.pressed).length===1);
+  const missing = nodes['workstream-detail'].innerHTML;
+  assert.match(missing,/UNAVAILABLE/);
+  assert.match(missing,/No finding is inferred/);
+  assert.ok(missing.includes('/blob/'+'b'.repeat(40)+'/reports/daily/2027/01/2027-01-01/F2-models-algorithms.md'));
+  handlers['F3:click']();
+  assert.ok(buttons[2].pressed && buttons.filter(b=>b.pressed).length===1);
+  assert.match(nodes['workstream-detail'].innerHTML,/Retained excerpt/);
+});
