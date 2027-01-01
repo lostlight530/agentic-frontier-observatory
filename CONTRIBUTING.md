@@ -1,5 +1,9 @@
 # Contributing / 贡献指南
 
+## GitHub template directory boundary
+
+[Pull request template](.github/pull_request_template.md), [bug report](.github/ISSUE_TEMPLATE/bug_report.md), [feature request](.github/ISSUE_TEMPLATE/feature_request.md) and [governance issue](.github/ISSUE_TEMPLATE/governance.md) are platform-consumed contribution configuration rather than standalone research artifacts. These machine-facing directories intentionally omit local README files, especially ISSUE_TEMPLATE, where additional Markdown may be interpreted as a selectable issue template. Change templates only when the actual contribution contract changes; this documentation is not approval to run tasks or modify historical records
+
 Agentic Frontier Observatory welcomes contributions that improve factual accuracy, source quality, temporal calibration, taxonomy, methodology, durable research assets, repository documentation, or public metadata.
 
 ## 中文

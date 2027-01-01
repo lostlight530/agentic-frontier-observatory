@@ -1,5 +1,7 @@
 # Historical independent audit archive — agentic-frontier-observatory
 
+[Directory-local archive navigation](README.md) — links the existing class and month entry points; README files are navigation, not original A1/A2, D-series, or evidence receipts. Counts in historical snapshots below retain their original inspected-tree boundaries
+
 - [Research and Maintenance History Index / 科研与维护历史索引（2026-02–11）](RESEARCH_MAINTENANCE_HISTORY_INDEX.md)
 
 ## 2027-01 directory handoff / 2027 年 1 月目录接续
