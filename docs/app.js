@@ -310,15 +310,21 @@ function isoWeekLabel(date) {
   return `${year}-W${String(week).padStart(2, '0')}`;
 }
 
+// A monthly path is only a navigation target after the pinned source read succeeds.
+function monthlySourceLink(r, context) {
+  if (!context.monthlyMd || !context.monthlyPath || !context.revision?.sha) return '';
+  return ` <a class="source-link" href="${escapeHtml(githubFile(r, context.monthlyPath, context.revision.sha))}">Open monthly source ↗</a>`;
+}
+
 function renderStatus(context) {
   const cells = [
     ['Latest Daily', context.daily.latest, 'Asia/Shanghai observation'],
     ['Canonical Weekly', context.weeklyState, context.weeklyLabel],
-    ['Monthly', context.monthlyState, context.monthlyLabel],
+    ['Monthly', context.monthlyState, context.monthlyLabel, monthlySourceLink(repo, context)],
     ['Source Registry', context.registryCutoff, 'scoped registry checkpoint'],
     ['Snapshot', `${context.revision.source === 'fallback' ? 'fallback' : 'main'}@${context.revision.short}`, context.revision.source === 'fallback' ? 'last verified pinned snapshot' : 'all canonical reads pinned']
   ];
-  el('status-grid').innerHTML = cells.map(([label, value, sub]) => `<div class="status-cell"><div class="status-label">${escapeHtml(label)}</div><div class="status-value">${escapeHtml(value)}</div><div class="status-sub">${escapeHtml(sub)}</div></div>`).join('');
+  el('status-grid').innerHTML = cells.map(([label, value, sub, link = '']) => `<div class="status-cell"><div class="status-label">${escapeHtml(label)}</div><div class="status-value">${escapeHtml(value)}</div><div class="status-sub">${escapeHtml(sub)}${link}</div></div>`).join('');
 }
 
 function renderEvidenceLegend() {
@@ -428,7 +434,7 @@ function renderTwin(primary, twin, twinMode) {
     const destination = isPrimary ? githubRepo(r) : (twinHomepage || githubRepo(r));
     const destinationLabel = isPrimary ? 'Open repository ↗' : 'Open companion observatory ↗';
     const metrics = context
-      ? `<div class="twin-metric"><dt>Latest Daily</dt><dd>${escapeHtml(context.daily.latest)}</dd></div><div class="twin-metric"><dt>Weekly</dt><dd>${escapeHtml(context.weeklyLabel)} · ${escapeHtml(context.weeklyState)}</dd></div><div class="twin-metric"><dt>Monthly</dt><dd>${escapeHtml(context.monthlyLabel)} · ${escapeHtml(context.monthlyState)}</dd></div><div class="twin-metric"><dt>Registry cutoff</dt><dd>${escapeHtml(context.registryCutoff)}</dd></div>`
+      ? `<div class="twin-metric"><dt>Latest Daily</dt><dd>${escapeHtml(context.daily.latest)}</dd></div><div class="twin-metric"><dt>Weekly</dt><dd>${escapeHtml(context.weeklyLabel)} · ${escapeHtml(context.weeklyState)}</dd></div><div class="twin-metric"><dt>Monthly</dt><dd>${escapeHtml(context.monthlyLabel)} · ${escapeHtml(context.monthlyState)}${monthlySourceLink(r, context)}</dd></div><div class="twin-metric"><dt>Scoped registry checkpoint</dt><dd>${escapeHtml(context.registryCutoff)}</dd></div>`
       : '<div class="twin-metric"><dt>Projection</dt><dd>UNAVAILABLE</dd></div>';
     return `<article class="twin-card"><div class="panel-heading"><p class="panel-kicker">${escapeHtml(label)}</p>${snapshotLink}</div><dl class="twin-metrics">${metrics}</dl><a class="source-link" href="${escapeHtml(destination)}">${destinationLabel}</a></article>`;
   }).join('');
