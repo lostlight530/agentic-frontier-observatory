@@ -36,7 +36,7 @@ test('an explicitly linked canonical Daily missing from the tree fails, but futu
   assert.deepEqual(inspect({[index]: '# January index\nNo data yet'}, [index]).errors, []);
 });
 test('a new explicit unmarked canonical day must agree with its path', () => {
-  const e = {[day + '.md']: '# New research\n### 2027-01-05'};
+  const e = {[day + '.md']: '# New research\n\n## Global AI Daily Research Report / 全球人工智能每日研究报告\n### 2027-01-05'};
   assert.ok(inspect(e, [day + '.md']).errors.some(x => /declared date/.test(x)));
 });
 test('a declared pack facet with no target fails without requiring fixed workstream counts', () => {
@@ -70,4 +70,15 @@ test('different explicitly recorded facet status or cutoff produces an advisory,
   const result = inspect(e, Object.keys(e));
   assert.deepEqual(result.errors, []);
   assert.ok(result.advisories.some(x => /metadata differs/.test(x)));
+});
+
+test('inline literal, fenced historical examples and blockquote links are not navigation', () => {
+  const e = {[index]: '# January index\nHistorical example: `[Example](2027-01-31.md)`\n> [Quoted example](2027-01-30.md)\n```markdown\n[Example](2027-01-29.md)\n```\n'};
+  assert.deepEqual(inspect(e, [index]).errors, []);
+});
+test('later dated subsections and an unfamiliar Daily heading do not declare owner identity', () => {
+  const e = {[day + '.md']: '# New research\n## China AI Daily Research Report / 中国人工智能每日研究报告\n### 2027-01-04\n\n## Prior context\n### 2026-12-31\n'};
+  assert.deepEqual(inspect(e, [day + '.md']).errors, []);
+  const unfamiliar = {[day + '.md']: '# New research format\n\n## Historical chronology\n### 2026-12-31\n'};
+  assert.deepEqual(inspect(unfamiliar, [day + '.md']).errors, []);
 });

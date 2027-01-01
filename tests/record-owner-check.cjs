@@ -22,11 +22,33 @@ function yearWeekIsValid(value) {
   const max = Math.ceil(((dec28 - start) / 86400000 + 1) / 7);
   return +m[2] >= 1 && +m[2] <= max;
 }
+function visibleLines(markdown) {
+  // Deliberately limited to ordinary Markdown prose. Fenced code, quoted
+  // examples, indented code and matched inline-code spans are not navigation.
+  let fence = null;
+  return markdown.split(/\r?\n/).map(line => {
+    if (fence) {
+      const close = /^ {0,3}(\x60{3,}|~{3,})[ \t]*$/.exec(line);
+      if (close && close[1][0] === fence[0] && close[1].length >= fence.length) fence = null;
+      return '';
+    }
+    if (/^(?: {0,3}>| {4}|\t)/.test(line)) return '';
+    const opening = /^ {0,3}(\x60{3,}|~{3,})/.exec(line);
+    if (opening) {
+      fence = opening[1];
+      return '';
+    }
+    return line.replace(/(?<!\x60)(\x60+)[^\r\n]*?\1(?!\x60)/g, ' ');
+  });
+}
 function plainLinks(markdown) {
-  // Keep the scope to conventional literal Markdown links; code fences and
-  // unfamiliar link formats are intentionally outside this check.
-  const withoutFences = markdown.replace(/^\s*(\x60{3,}|~{3,})[^\r\n]*\r?\n[\s\S]*?^\s*\1[ \t]*$/gm, '');
-  return Array.from(withoutFences.matchAll(/\[[^\]\n]*\]\(([^)\s]+)\)/g), m => m[1].split('#')[0]);
+  return Array.from(visibleLines(markdown).join('\n').matchAll(/(?<!\\)\[[^\]\n]*\]\(([^)\s]+)\)/g), m => m[1].split('#')[0]);
+}
+function leadingOwnerDate(markdown, pack) {
+  const header = visibleLines(markdown).filter(line => line.trim()).slice(0, 3);
+  if (pack) return header[0]?.match(/^#\s+(\d{4}-\d{2}-\d{2})\b.*\bDaily Pack\b/i)?.[1] || null;
+  if (!/^#\s+/.test(header[0] || '') || !/^##\s+(?:China|Global) AI Daily Research Report\b/.test(header[1] || '')) return null;
+  return header[2]?.match(/^###\s+(\d{4}-\d{2}-\d{2})\s*$/)?.[1] || null;
 }
 function localTarget(owner, link) {
   if (!link || /^(?:[A-Za-z][A-Za-z\d+.-]*:|\/)/.test(link) || link.includes('\\')) return null;
@@ -79,15 +101,18 @@ function validateChangedOwners(changed, read, exists) {
       const date = daily[3];
       if (!dayIsValid(date)) err(owner, 'invalid calendar date ' + date);
       if (!date.startsWith(daily[1] + '-' + daily[2] + '-')) err(owner, 'date path mismatch ' + date);
-      const heading = md.match(/^###\s+(\d{4}-\d{2}-\d{2})\s*$/m) ||
-        (owner.endsWith('/README.md') ? md.match(/^#\s+(\d{4}-\d{2}-\d{2})\b/m) : null);
-      if (heading && heading[1] !== date) err(owner, 'declared date ' + heading[1] + ' does not match ' + date);
+      const isPack = owner.endsWith('/README.md'), isIntegrated = owner.endsWith('/' + date + '.md');
+      if (isPack || isIntegrated) {
+        const declared = leadingOwnerDate(md, isPack);
+        if (declared && declared !== date) err(owner, 'declared date ' + declared + ' does not match ' + date);
+        else if (!declared) note(owner, 'unrecognized leading Daily header; declared date not checked');
+      }
     }
     if (period) {
       const identity = period[3];
       const valid = period[1] === 'weekly' ? yearWeekIsValid(identity) : dayIsValid(identity + '-01');
       if (!valid || !identity.startsWith(period[2] + '-')) err(owner, 'invalid canonical period ' + identity);
-      const heading = md.match(/^#\s+(\d{4}-(?:W\d{2}|\d{2}))\b/m);
+      const heading = (visibleLines(md).find(line => line.trim()) || '').match(/^#\s+(\d{4}-(?:W\d{2}|\d{2}))\b/);
       if (heading && heading[1] !== identity) err(owner, 'declared owner ' + heading[1] + ' does not match ' + identity);
     }
     for (const link of plainLinks(md)) {
