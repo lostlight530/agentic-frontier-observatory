@@ -315,7 +315,7 @@ function renderStatus(context) {
     ['Latest Daily', context.daily.latest, 'Asia/Shanghai observation'],
     ['Canonical Weekly', context.weeklyState, context.weeklyLabel],
     ['Monthly', context.monthlyState, context.monthlyLabel],
-    ['Source Registry', context.registryCutoff, 'registry cutoff'],
+    ['Source Registry', context.registryCutoff, 'scoped registry checkpoint'],
     ['Snapshot', `${context.revision.source === 'fallback' ? 'fallback' : 'main'}@${context.revision.short}`, context.revision.source === 'fallback' ? 'last verified pinned snapshot' : 'all canonical reads pinned']
   ];
   el('status-grid').innerHTML = cells.map(([label, value, sub]) => `<div class="status-cell"><div class="status-label">${escapeHtml(label)}</div><div class="status-value">${escapeHtml(value)}</div><div class="status-sub">${escapeHtml(sub)}</div></div>`).join('');
@@ -519,6 +519,7 @@ async function init() {
     el('latest-daily-link').href = githubFile(repo, ctx.dailyPath, ctx.revision.sha);
     el('weekly-link').href = githubFile(repo, ctx.weeklyPath, ctx.revision.sha);
     el('watchlist-link').href = githubFile(repo, 'watchlist/ACTIVE.md', ctx.revision.sha);
+    el('registry-link').href = githubFile(repo, 'SOURCE_REGISTRY.md', ctx.revision.sha);
     renderTimeline(ctx);
     renderHypotheses(parseHypotheses(ctx.weeklyMd));
     await renderWorkstreams(ctx.daily, ctx.revision);
@@ -548,6 +549,8 @@ async function init() {
     el('weekly-link').href = archive('weekly');
     el('weekly-link').textContent = 'Weekly archive ↗';
     el('watchlist-link').href = githubFile(repo, 'watchlist/ACTIVE.md', ref);
+    el('registry-link').href = githubFile(repo, 'SOURCE_REGISTRY.md', ref);
+    if (!revision) el('registry-link').textContent = 'Open Registry (live, unverified) ↗';
     el('source-search').disabled = true;
     el('timeline-list').innerHTML = '<li class="empty-note">UNAVAILABLE</li>';
     for (const id of ['hypothesis-list', 'workstream-grid', 'watchlist-table-wrap', 'source-table-wrap']) {

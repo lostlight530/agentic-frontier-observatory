@@ -15,7 +15,7 @@ This repository is an observatory, not a benchmark, deployment platform, product
 
 - [Integrated Daily](reports/daily/2027/01/2027-01-01.md) · [Daily pack](reports/daily/2027/01/2027-01-01/README.md) — PARTIAL_DAY, observation cutoff `2026-12-31T16:23:19Z UTC / 2027-01-01 00:23:19 Asia/Shanghai`
 - [W53](reports/weekly/2026/2026-W53.md) OPEN 5/7 retained date identities after the accepted Daily; Jan02–03 NOT_DUE at this cutoff; H50 remain OPEN
-- [January monthly navigation](reports/monthly/2027/README.md) is not a monthly report or settlement; historical December and W52 original states preserved
+- [January monthly navigation](reports/monthly/2027/README.md) is not a monthly report or settlement; December original checkpoints and W52 original state preserved; [December calendar/delivery settlement](reports/monthly/2026/2026-12.md) is CLOSED_WITH_GAPS
 - [January independent A1](historical-audits/2027-01/2027-01-01-a1-source-content-review.md) and [A2](historical-audits/2027-01/2027-01-01-a2-month-content-review.md) are accepted documentary reviews; A1 prior-day January primary scope is empty, A2 admits one PARTIAL_DAY unit
 
 ## 2027 research directory handoff / 2027 科研目录接续
@@ -51,7 +51,7 @@ Research outputs remain on their canonical time-ordered surfaces:
 - [Weekly research](./reports/weekly/)
 - [Monthly research](./reports/monthly/)
 - [2026 Special research / 2026 特殊事件专题](./reports/weekly/2026/README.md) — September–November retain 30 files (23 individual topics, seven aggregate reconciliations), ten per primary research month; December inventory remains in that year's index; 2027 special studies are registered on actual delivery in the new index.
-- [2026 event ledger / 2026 事件账本](./ledger/events/2026.jsonl) — structured event and observation records; not the Special file count
+- [2026 event ledger / 2026 事件账本](./ledger/events/2026.jsonl) — structured event and observation records; not the Special file count; selective admission under [methodology](METHODOLOGY.md#selective-event-ledger--选择性事件账本)
 
 ## Web Presentation / 展示层
 

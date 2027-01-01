@@ -5,6 +5,11 @@
 - Calibration / 后验校准：2026-12-29 · [fixed inspection main](https://github.com/lostlight530/agentic-frontier-observatory/tree/ed162930e8cb6700d3aab500aceb2855527e23bd)，只用于定位已留存历史，不算原历史运行
 - This is navigation, not a new audit, SOP, research result or runtime receipt / 本页仅为历史导航，不增加科研、任务、验收或执行信用；原始记录保留
 
+## Historical reference documents / 历史参考文档
+
+- [August 2026 historical baseline](../history/AI_FROM_ZERO_TO_2026-08.md) — fixed historical window; later observation belongs to the canonical reports
+- [October 28 CS commemoration](../history/2026-10/CS_COMMEMORATION_2026-10-28_GLOBAL_TECHNOLOGY_OBSERVATION.md) and [ChatGPT fourth-anniversary commemoration](../CHATGPT_4TH_ANNIVERSARY.md) — dated commemorative records, not recurring research tasks or additional research results
+
 ## 1｜Historical phases / 历史阶段
 
 | Period / 阶段 | Repository development / 本仓演进 | Public evidence / 证据 |
