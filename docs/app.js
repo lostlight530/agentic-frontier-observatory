@@ -318,11 +318,11 @@ function monthlySourceLink(r, context) {
 
 function renderStatus(context) {
   const cells = [
-    ['Latest Daily', context.daily.latest, 'Asia/Shanghai observation'],
-    ['Canonical Weekly', context.weeklyState, context.weeklyLabel],
+    ['Latest Daily', context.daily.latest, [dailyRecordedState(context.dailyMd), observationCutoff(context.dailyMd) || 'Asia/Shanghai observation'].filter(Boolean).join(' · '), context.revision?.sha && context.dailyPath ? ` <a class="source-link" href="${escapeHtml(githubFile(repo, context.dailyPath, context.revision.sha))}">Open Daily ↗</a>` : ''],
+    ['Canonical Weekly', context.weeklyState, context.weeklyLabel, context.weeklyMd && context.revision?.sha ? ` <a class="source-link" href="${escapeHtml(githubFile(repo, context.weeklyPath, context.revision.sha))}">Open Weekly ↗</a>` : ''],
     ['Monthly', context.monthlyState, context.monthlyLabel, monthlySourceLink(repo, context)],
     ['Source Registry', context.registryCutoff, 'scoped registry checkpoint'],
-    ['Snapshot', `${context.revision.source === 'fallback' ? 'fallback' : 'main'}@${context.revision.short}`, context.revision.source === 'fallback' ? 'last verified pinned snapshot' : 'all canonical reads pinned']
+    ['Snapshot', `${context.revision.source === 'fallback' ? 'fallback' : 'main'}@${context.revision.short}`, context.revision.source === 'fallback' ? 'last verified pinned snapshot' : 'all canonical reads pinned', ` <a class="source-link" href="${escapeHtml(githubCommit(repo, context.revision.sha))}">Inspect revision ↗</a>`]
   ];
   el('status-grid').innerHTML = cells.map(([label, value, sub, link = '']) => `<div class="status-cell"><div class="status-label">${escapeHtml(label)}</div><div class="status-value">${escapeHtml(value)}</div><div class="status-sub">${escapeHtml(sub)}${link}</div></div>`).join('');
 }
@@ -331,33 +331,124 @@ function renderEvidenceLegend() {
   el('evidence-legend').innerHTML = cfg.evidence.map(([label, kind]) => `<span class="evidence-chip ${kind}">${escapeHtml(label)}</span>`).join('');
 }
 
+// Read-only date navigator. The owning report, never today's calendar, determines state.
+function dailyRecordedState(markdown = '') {
+  const row = markdown.match(/^\s*(?:\*\*)?Status(?:\*\*)?\s*[:：]\s*([^\r\n]+)/im)?.[1] || '';
+  const tokens = row.match(/\b(?:PARTIAL_DAY|NOT_DUE|UNAVAILABLE|BLOCKED)\b/g);
+  return tokens ? [...new Set(tokens)].join(' / ') : '';
+}
+
+function observationCutoff(markdown = '') {
+  return markdown.match(/^\s*(?:\*\*)?Observation cutoff(?:\*\*)?\s*[:：]\s*([^\r\n]+)/im)?.[1]?.replace(/\*\*/g, '').trim() || '';
+}
+
+function owningWeekCalendar(ctx) {
+  const selected = new Date(ctx.daily.latest + 'T00:00:00Z');
+  const weekday = selected.getUTCDay() || 7;
+  selected.setUTCDate(selected.getUTCDate() - weekday + 1);
+  const weekDates = Array.from({length:7}, (_, i) => {
+    const d = new Date(selected);
+    d.setUTCDate(d.getUTCDate() + i);
+    return d.toISOString().slice(0, 10);
+  });
+  const linked = new Set(ctx.daily.dates || []);
+  const weekly = ctx.weeklyMd || '';
+  for (const match of weekly.matchAll(/\[[^\]\n]*\]\(\.\.\/\.\.\/daily\/(\d{4})\/(\d{2})\/(\d{4}-\d{2}-\d{2})\.md(?:#[^)]*)?\)/g)) {
+    if (match[3].startsWith(match[1] + '-' + match[2] + '-')) linked.add(match[3]);
+  }
+  // Only the first explicit retained-coverage field describes the current checkpoint.
+  const coverage = weekly.match(/^\s*(?:\*\*)?Retained date coverage(?:\*\*)?\s*:\s*([^\r\n]+)/im)?.[1]?.trim() || '';
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const explicit = new Map();
+  for (const match of coverage.matchAll(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s*(\d{1,2})(?:\s*[–—-]\s*(\d{1,2}))?\s+(NOT_DUE|PARTIAL_DAY)\b/g)) {
+    const month = months.indexOf(match[1]) + 1;
+    const start = Number(match[2]), end = Number(match[3] || match[2]);
+    for (const date of weekDates) {
+      const [, m, d] = date.split('-').map(Number);
+      if (m === month && d >= start && d <= end) explicit.set(date, match[4]);
+    }
+  }
+  // A retained date/facet row has its own explicit original status. Ignore unrelated tables.
+  let dateTable = null;
+  for (const line of weekly.split(/\r?\n/)) {
+    if (!/^\s*\|.*\|\s*$/.test(line)) { dateTable = null; continue; }
+    const cells = line.trim().slice(1,-1).split('|').map(cell => cell.trim());
+    if (/^Date and facets$/i.test(cells[0])) {
+      const stateIndex = cells.findIndex(cell => /^Status$/i.test(cell));
+      dateTable = stateIndex > 0 ? {stateIndex, width:cells.length} : null;
+      continue;
+    }
+    if (!dateTable || cells.length !== dateTable.width) continue;
+    const dateLink = cells[0].match(/\[(\d{4}-\d{2}-\d{2})\]\(\.\.\/\.\.\/daily\/(\d{4})\/(\d{2})\/\1\.md\)/);
+    const date = dateLink?.[1]?.startsWith(dateLink[2] + '-' + dateLink[3] + '-') ? dateLink[1] : '';
+    const state = cells[dateTable.stateIndex].replace(/[*`]/g, '').trim();
+    if (date && weekDates.includes(date) && !explicit.has(date) && /^(PARTIAL_DAY|NOT_DUE|UNAVAILABLE|BLOCKED)$/.test(state)) explicit.set(date, state);
+  }
+  const latestState = dailyRecordedState(ctx.dailyMd || '');
+  if (latestState) explicit.set(ctx.daily.latest, latestState);
+  return {
+    coverage,
+    days: weekDates.map(date => ({
+      date,
+      linked: linked.has(date),
+      current: date === ctx.daily.latest,
+      // A date link is navigation evidence, not a completion or maturity state.
+      state: explicit.get(date) || ''
+    }))
+  };
+}
+
 function renderTimeline(ctx) {
   const dates = ctx.daily.dates.slice(-14);
-  el('timeline-list').innerHTML = dates.map(date => {
+  const ref = ctx.revision.sha;
+  const dailyUrl = date => {
     const [y,m] = date.split('-');
-    const path = `reports/daily/${y}/${m}/${date}.md`;
-    return `<li><a href="${githubFile(repo, path, ctx.revision.sha)}"><span class="timeline-date">${date}</span><span class="timeline-week">${isoWeekLabel(date)}</span></a></li>`;
-  }).join('');
+    return githubFile(repo, `reports/daily/${y}/${m}/${date}.md`, ref);
+  };
+  const calendar = owningWeekCalendar(ctx);
+  const weekNode = el('week-calendar');
+  if (weekNode) {
+    weekNode.innerHTML = calendar.days.map(day => {
+      const content = `<span class="calendar-date">${day.date}</span><span class="calendar-state">${escapeHtml(day.state || (day.linked ? 'Indexed source' : 'No linked record'))}</span>`;
+      return `<li class="${day.current ? 'current-day ' : ''}${day.state.includes('NOT_DUE') ? 'not-due' : ''}">${day.linked ? `<a href="${dailyUrl(day.date)}"${day.current ? ' aria-current="date"' : ''}>${content}</a>` : `<div>${content}</div>`}</li>`;
+    }).join('');
+    el('week-coverage').textContent = calendar.coverage || 'No explicit retained-date coverage field was parsed from the owning Weekly.';
+  }
+  el('timeline-list').innerHTML = dates.map(date => `<li><a href="${dailyUrl(date)}"${date === ctx.daily.latest ? ' aria-current="date"' : ''}><span class="timeline-date">${date}</span><span class="timeline-week">${isoWeekLabel(date)}</span></a></li>`).join('');
 }
 
 function renderHypotheses(hypotheses) {
   el('hypothesis-list').innerHTML = hypotheses.length ? hypotheses.map(h => `<article class="hypothesis"><span class="status-chip ${statusClass(h.status)}">${escapeHtml(h.status)}</span><div><h3>${escapeHtml(h.id)} · ${escapeHtml(h.title)}</h3><p>Weekly hypothesis state projected from the canonical Weekly.</p></div></article>`).join('') : '<p class="empty-note">No explicit hypothesis records were parsed from the current Weekly.</p>';
 }
 
+function workstreamDetail(card) {
+  const label = card.available ? 'LATEST PACK' : 'UNAVAILABLE';
+  return `<div class="workstream-top"><span class="workstream-id">${card.id}</span><span class="status-chip ${card.available ? 'open' : 'unknown'}">${label}</span></div><h3>${escapeHtml(card.title)}</h3>${card.available ? `<div class="source-excerpt">${sourceExcerpt(card.body, 600)}</div>` : '<p>Latest pack source could not be read. No finding is inferred.</p>'}<a class="source-link" href="${card.url}">${card.available ? 'Open ' + card.id + ' source' : 'Inspect expected source'} ↗</a>`;
+}
+
 async function renderWorkstreams(daily, revision) {
   const pathBase = `reports/daily/${daily.year}/${daily.month}/${daily.latest}`;
   const cards = await Promise.all(cfg.workstreams.map(async ([id, label, filename]) => {
     const path = `${pathBase}/${filename}`;
+    const url = githubFile(repo, path, revision.sha);
     try {
       const md = await fetchText(repo, path, revision.sha);
       const title = firstHeading(md).replace(new RegExp(`^${id}\\s*[—–:-]?\\s*`, 'i'), '') || label;
       const body = section(md, '## 0') || md.split('\n').slice(1).join('\n');
-      return `<article class="workstream-card"><div class="workstream-top"><span class="workstream-id">${id}</span><span class="status-chip open">LATEST PACK</span></div><h3>${escapeHtml(title)}</h3><div class="source-excerpt">${sourceExcerpt(body, 600)}</div><a class="source-link" href="${githubFile(repo, path, revision.sha)}">Open ${id} source ↗</a></article>`;
+      return {id, label, title, body, url, available:true};
     } catch (error) {
-      return `<article class="workstream-card"><div class="workstream-top"><span class="workstream-id">${id}</span><span class="status-chip unknown">UNAVAILABLE</span></div><h3>${escapeHtml(label)}</h3><p>Latest pack source could not be read. No finding is inferred.</p><a class="source-link" href="${githubFile(repo, path, revision.sha)}">Inspect expected source ↗</a></article>`;
+      return {id, label, title:label, body:'', url, available:false};
     }
   }));
-  el('workstream-grid').innerHTML = cards.join('');
+  const node = el('workstream-grid');
+  node.innerHTML = `<nav class="workstream-selector" aria-label="Select a workstream">${cards.map((card,i) => `<button type="button" data-workstream="${card.id}" aria-pressed="${i === 0}" aria-controls="workstream-detail"><span class="workstream-id">${card.id}</span><span>${escapeHtml(card.label)}</span><span class="workstream-availability">${card.available ? 'SOURCE' : 'UNAVAILABLE'}</span></button>`).join('')}</nav><article id="workstream-detail" class="workstream-detail" aria-live="polite">${workstreamDetail(cards[0])}</article>`;
+  const selectors = node.querySelectorAll('[data-workstream]');
+  selectors.forEach(button => button.addEventListener('click', () => {
+    const card = cards.find(item => item.id === button.dataset.workstream);
+    if (!card) return;
+    selectors.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    el('workstream-detail').innerHTML = workstreamDetail(card);
+  }));
 }
 
 function renderWatchlist(markdown) {
@@ -559,6 +650,8 @@ async function init() {
     if (!revision) el('registry-link').textContent = 'Open Registry (live, unverified) ↗';
     el('source-search').disabled = true;
     el('timeline-list').innerHTML = '<li class="empty-note">UNAVAILABLE</li>';
+    el('week-calendar').innerHTML = '<li class="empty-note">UNAVAILABLE</li>';
+    el('week-coverage').textContent = 'Owning Weekly projection unavailable.';
     for (const id of ['hypothesis-list', 'workstream-grid', 'watchlist-table-wrap', 'source-table-wrap']) {
       el(id).innerHTML = '<p class="empty-note">UNAVAILABLE</p>';
     }

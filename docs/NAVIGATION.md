@@ -21,6 +21,8 @@ This is a finite navigation map, not a second research database or an authority 
 - [Governance](../governance/README.md) — repository governance and review surfaces
 - [Historical independent audit index](../historical-audits/INDEX.md) — separate accepted audit and correction navigation
 
+- [Live evidence calendar and workstream reader](https://lostlight530.github.io/agentic-frontier-observatory/#timeline) — owning-week navigation, pinned date links and selectable F1–F7 reading; display only / 仅展示导航
+
 ## Presentation boundary
 
 - [Presentation-layer contract](README.md) — read-only projection, revision coherence, and accessibility constraints
