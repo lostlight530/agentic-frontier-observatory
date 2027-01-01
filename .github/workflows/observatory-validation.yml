@@ -1,0 +1,38 @@
+name: Observatory documentary validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/observatory-validation.yml'
+      - 'docs/**'
+      - 'tests/**'
+      - 'reports/**'
+      - 'README.md'
+      - 'SOURCE_REGISTRY.md'
+      - 'watchlist/**'
+      - 'governance/**'
+      - '*_SOP.md'
+      - 'METHODOLOGY.md'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out candidate and base history
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Run local projection and owner regression tests
+        run: |
+          node --version
+          node --test tests/projection-parser.test.cjs tests/record-owner-check.test.cjs
+      - name: Check changed canonical documentary relations
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node tests/record-owner-check.cjs "$BASE_SHA"
