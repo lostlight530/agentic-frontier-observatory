@@ -303,3 +303,44 @@ test('January first day retains ISO 2026-W53 and does not synthesize a monthly o
   assert.ok(!requests.includes('reports/daily/2026/12/README.md'));
   assert.ok(!requests.includes('reports/weekly/2027/2027-W53.md'));
 });
+
+
+test('monthly projection links only a loaded source at its own pinned revision', async () => {
+  const {ctx, nodes} = projectionFixture();
+  const primaryRef = 'a'.repeat(40);
+  const twinRef = 'b'.repeat(40);
+  const missingRef = 'c'.repeat(40);
+  const monthPath = 'reports/monthly/2026/2026-12.md';
+  const januaryPath = 'reports/monthly/2027/2027-01.md';
+  const primaryRepo = 'agentic-frontier-observatory';
+  const twinRepo = 'china-agentic-observatory';
+  const loadedMonthly = fs.readFileSync(path.join(root, monthPath), 'utf8');
+  ctx.latestDailyContext = async (_repo, ref) => ({latest: ref === missingRef ? '2027-01-01' : '2026-12-31'});
+  ctx.fetchText = async (_repo, file, ref) => {
+    if (file === januaryPath) throw new Error('HTTP 404');
+    if (file === monthPath) return loadedMonthly;
+    return '# Evidence fixture';
+  };
+  const revision = (sha, source) => ({sha, source, short: sha.slice(0, 7)});
+  const primary = await ctx.buildContext(primaryRepo, revision(primaryRef, 'api'));
+  const twin = await ctx.buildContext(twinRepo, revision(twinRef, 'fallback'));
+  const missing = await ctx.buildContext(primaryRepo, revision(missingRef, 'api'));
+  const sourceUrl = (repo, sha) => 'https://github.com/lostlight530/' + repo + '/blob/' + sha + '/' + monthPath;
+
+  assert.equal(primary.monthlyState, 'CLOSED_WITH_GAPS');
+  ctx.renderStatus(primary);
+  assert.ok(nodes['status-grid'].innerHTML.includes(sourceUrl(primaryRepo, primaryRef)));
+  ctx.renderTwin(primary, twin, 'china');
+  assert.ok(nodes['twin-grid'].innerHTML.includes(sourceUrl(primaryRepo, primaryRef)));
+  assert.ok(nodes['twin-grid'].innerHTML.includes(sourceUrl(twinRepo, twinRef)));
+  assert.match(nodes['twin-grid'].innerHTML, /Scoped registry checkpoint/);
+
+  assert.equal(missing.monthlyState, 'UNAVAILABLE');
+  ctx.renderStatus(missing);
+  assert.match(nodes['status-grid'].innerHTML, /UNAVAILABLE/);
+  assert.ok(!nodes['status-grid'].innerHTML.includes(januaryPath));
+  assert.doesNotMatch(nodes['status-grid'].innerHTML, /Open monthly source/);
+  ctx.renderTwin(missing, twin, 'china');
+  assert.ok(!nodes['twin-grid'].innerHTML.includes(januaryPath));
+  assert.ok(nodes['twin-grid'].innerHTML.includes(sourceUrl(twinRepo, twinRef)));
+});
