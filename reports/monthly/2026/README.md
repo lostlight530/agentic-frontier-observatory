@@ -1,5 +1,9 @@
 # 2026 Monthly Canonical Index
 
+## Directory role
+
+The [Monthly SOP](../../../MONTHLY_SOP.md) owns closure; this archive links August–December actual monthly records and retains original checkpoints. The current [December settlement](2026-12.md) is CLOSED_WITH_GAPS; only a dated evidenced correction changes historical state
+
 ## 2027-01-01｜December calendar/delivery settlement
 
 - [December](2026-12.md) CLOSED_WITH_GAPS: 31/31 retained dated records and packs, Dec31 partial-day observation cutoff; no full scientific coverage claim

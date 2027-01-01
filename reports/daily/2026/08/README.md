@@ -1,5 +1,11 @@
 # August 2026 Daily Index / 2026 年 8 月日报索引
 
+## Retained daily-pack navigation
+
+The original dated pack index and facet files remain unchanged. This route links only actual retained pack directories (24), not a second Daily count. The [Daily SOP](../../../../DAILY_SOP.md) owns cutoff, date identity and coverage; update this navigation only when an accepted evidence correction or real custody change warrants it
+
+[08](2026-08-08/README.md) · [09](2026-08-09/README.md) · [10](2026-08-10/README.md) · [11](2026-08-11/README.md) · [12](2026-08-12/README.md) · [13](2026-08-13/README.md) · [14](2026-08-14/README.md) · [15](2026-08-15/README.md) · [16](2026-08-16/README.md) · [17](2026-08-17/README.md) · [18](2026-08-18/README.md) · [19](2026-08-19/README.md) · [20](2026-08-20/README.md) · [21](2026-08-21/README.md) · [22](2026-08-22/README.md) · [23](2026-08-23/README.md) · [24](2026-08-24/README.md) · [25](2026-08-25/README.md) · [26](2026-08-26/README.md) · [27](2026-08-27/README.md) · [28](2026-08-28/README.md) · [29](2026-08-29/README.md) · [30](2026-08-30/README.md) · [31](2026-08-31/README.md)
+
 ## Closure state
 
 **CLOSED for repository-native August coverage**

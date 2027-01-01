@@ -1,5 +1,11 @@
 # September 2026 Daily Index
 
+## Retained daily-pack navigation
+
+The original dated pack index and facet files remain unchanged. This route links only actual retained pack directories (30), not a second Daily count. The [Daily SOP](../../../../DAILY_SOP.md) owns cutoff, date identity and coverage; update this navigation only when an accepted evidence correction or real custody change warrants it
+
+[01](2026-09-01/README.md) · [02](2026-09-02/README.md) · [03](2026-09-03/README.md) · [04](2026-09-04/README.md) · [05](2026-09-05/README.md) · [06](2026-09-06/README.md) · [07](2026-09-07/README.md) · [08](2026-09-08/README.md) · [09](2026-09-09/README.md) · [10](2026-09-10/README.md) · [11](2026-09-11/README.md) · [12](2026-09-12/README.md) · [13](2026-09-13/README.md) · [14](2026-09-14/README.md) · [15](2026-09-15/README.md) · [16](2026-09-16/README.md) · [17](2026-09-17/README.md) · [18](2026-09-18/README.md) · [19](2026-09-19/README.md) · [20](2026-09-20/README.md) · [21](2026-09-21/README.md) · [22](2026-09-22/README.md) · [23](2026-09-23/README.md) · [24](2026-09-24/README.md) · [25](2026-09-25/README.md) · [26](2026-09-26/README.md) · [27](2026-09-27/README.md) · [28](2026-09-28/README.md) · [29](2026-09-29/README.md) · [30](2026-09-30/README.md)
+
 ## 2026-11-27 forward reconciliation / current reading
 
 2026-11-27 structural successor: 22–24 September missing facet files restored from the original integrated reports; new files are derived navigation, not new historical observations. [September 28 integrated successor](./2026-09-28.md) now prepends a correct Global F1–F7 synthesis, preserves the historical erroneous China text, and retains zero original Native credit. September original Native 29/30.
