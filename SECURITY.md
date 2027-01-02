@@ -11,10 +11,10 @@
 - 未公开漏洞利用细节
 - 受版权保护材料的完整复制
 
-发现仓库本身存在敏感信息泄露或供应链问题时，请使用 GitHub 私密安全报告渠道；
+发现仓库本身存在敏感信息泄露或供应链问题时，请使用 [GitHub 私密漏洞报告](https://github.com/lostlight530/agentic-frontier-observatory/security/advisories/new)；
 
 ## English
 
 This repository stores public research material. GitHub Pages publishes a read-only static interface that reads the public GitHub API and pinned-revision Markdown in the browser. The repository does not host secrets, provide a custom backend, or run external projects.
 
-Do not submit credentials, private communications, unauthorized personal data, unpublished exploit details, or full copies of copyrighted material. Use GitHub's private security reporting channel for repository-level disclosure.
+Do not submit credentials, private communications, unauthorized personal data, unpublished exploit details, or full copies of copyrighted material. Use [GitHub Private Vulnerability Reporting](https://github.com/lostlight530/agentic-frontier-observatory/security/advisories/new) for repository-level disclosure.
